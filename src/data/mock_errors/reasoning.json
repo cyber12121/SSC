@@ -3670,6 +3670,134 @@
           "conceptTested": "Deduction of relative positions in a circular seating arrangement facing the centre based on directional clues.",
           "difficulty": "hard"
         }
+      },
+      {
+        "id": "reas_9056a5ec33",
+        "q_num": 117,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "A",
+        "correctOption": "A",
+        "userTime": "01:42",
+        "avgTime": "01:01",
+        "question": "Rahul is preparing for SSC and must choose a place to stay for the next 10 months. One room is cheap but takes 90 minutes one-way to reach the library and coaching. The other is costlier but is 15 minutes away and includes reliable electricity for night study. Rahul's family budget is tight, but he can reduce non-essential spending to manage a slightly higher rent. Which choice is most appropriate?",
+        "options": {
+          "a": "Costlier room near study place",
+          "b": "Cheaper room with a long commute",
+          "c": "Take both rooms alternately monthly",
+          "d": "Wait and decide after a month"
+        },
+        "answer": "a",
+        "solution": "Rahul's main goal is consistent study time and routine for 10 months. Option A saves 2.5 hours daily in commuting time, potentially increasing study time and reducing fatigue. The budget issue is manageable by cutting non - essential spending, so the trade - off is realistic. Option B looks cheaper but silently costs Rahul daily time, energy, and regularity. Option C adds shifting stress and wastes money on overlap. Option D delays a decision while the time loss continues each day.",
+        "image": null,
+        "topic": "Arithmetical Reasoning",
+        "subtopic": "Calculation Reasoning",
+        "conceptTested": "Logical decision making and practical problem-solving optimization based on constraints.",
+        "tags": {
+          "topic": "Arithmetical Reasoning",
+          "subtopic": "Calculation Reasoning",
+          "conceptTested": "Logical decision making and practical problem-solving optimization based on constraints.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "reas_e32fa9734e",
+        "q_num": 118,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "C",
+        "correctOption": "C",
+        "userTime": "01:10",
+        "avgTime": "00:38",
+        "question": "When separate supervisors demand simultaneous compliance updates, what is the most appropriate response from the reporting assistant?",
+        "options": {
+          "a": "Send whichever update has fewer pages first",
+          "b": "Ignore one supervisor until the other replies",
+          "c": "Inform both supervisors and seek a clear order of urgency",
+          "d": "Complete the more familiar update and mention it later"
+        },
+        "answer": "c",
+        "solution": "The correct response is to communicate with both supervisors and clarify urgency. Simultaneous demands create a conflict of order, so the assistant should not guess. Option A uses length as the basis, option B is neglect, and option D is convenience - driven. Hence, option C is the most appropriate response.",
+        "image": null,
+        "topic": "Arithmetical Reasoning",
+        "subtopic": "Calculation Reasoning",
+        "conceptTested": "Workplace situational judgment and effective prioritization of tasks.",
+        "tags": {
+          "topic": "Arithmetical Reasoning",
+          "subtopic": "Calculation Reasoning",
+          "conceptTested": "Workplace situational judgment and effective prioritization of tasks.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "reas_b5f05d7e68",
+        "q_num": 119,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "B",
+        "correctOption": "B",
+        "userTime": "00:51",
+        "avgTime": "00:38",
+        "question": "Which two numbers should be interchanged to make the given equation correct?\n\n$147 \\div 7 + 51 \\times 2 - 16 = 23$",
+        "options": {
+          "a": "51 and 7",
+          "b": "23 and 51",
+          "c": "2 and 16",
+          "d": "23 and 7"
+        },
+        "answer": "b",
+        "solution": "We have: $147 \\div 7 + 51 \\times 2 - 16 = 23$\nChecking option (B): Interchanging 23 and 51, we get: $147 \\div 7 + 23 \\times 2 - 16 = 51$\n\n$21 + 46 - 16 = 51$\n\n$21 + 30 = 51$\n\n$51 = 51$ (LHS = RHS).\n\nThus, interchanging 23 and 51 makes the equation correct.",
+        "image": null,
+        "topic": "Mathematical Operations",
+        "subtopic": "Interchange of Signs & Numbers",
+        "conceptTested": "Balancing equations by interchanging numbers and applying BODMAS rule",
+        "tags": {
+          "topic": "Mathematical Operations",
+          "subtopic": "Interchange of Signs & Numbers",
+          "conceptTested": "Balancing equations by interchanging numbers and applying BODMAS rule",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "reas_acffa25926",
+        "q_num": 120,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "A",
+        "correctOption": "A",
+        "userTime": "01:58",
+        "avgTime": "00:41",
+        "question": "35 is related to PB³ following a certain logic. Following the same logic, 65 is related to LE5. Which of the following numbers is related to JN7 using the same logic?",
+        "options": {
+          "a": "147",
+          "b": "177",
+          "c": "167",
+          "d": "154"
+        },
+        "answer": "a",
+        "solution": "Here, the pattern is based on the alphabetical place values of the letters multiplied and added by the trailing number: $P \\times B + 3 = 16 \\times 2 + 3 = 35$\n\n$L \\times E + 5 = 12 \\times 5 + 5 = 65$\n\nFollowing the same logic: $J \\times N + 7 = 10 \\times 14 + 7 = 140 + 7 = 147$",
+        "image": null,
+        "topic": "Coding-Decoding",
+        "subtopic": "Number & Value Coding",
+        "conceptTested": "Letter-to-number mapping and arithmetic operations on positional values",
+        "tags": {
+          "topic": "Coding-Decoding",
+          "subtopic": "Number & Value Coding",
+          "conceptTested": "Letter-to-number mapping and arithmetic operations on positional values",
+          "difficulty": "hard"
+        }
       }
     ]
   },
@@ -8352,6 +8480,38 @@
           "topic": "Statement & Conclusion",
           "subtopic": "Statement & Conclusions",
           "conceptTested": "Logical deduction and inference validation based strictly on the provided passage without assuming extraneous details.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "reas_390600709a",
+        "q_num": 106,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "A",
+        "userTime": "00:23",
+        "avgTime": "00:47",
+        "question": "Each of the letters in the word 'GLORIES' is arranged in the reverse alphabetical order from left to right. The positions of how many letters remain unchanged?",
+        "options": {
+          "a": "Two",
+          "b": "Three",
+          "c": "More than three",
+          "d": "One"
+        },
+        "answer": "a",
+        "solution": "Original word: G L O R I E S\nArranged in reverse alphabetical order: S R O L I G E\nComparing original and rearranged: Position 1: G -> S\nPosition 2: L -> R\nPosition 3: O -> O (Unchanged)\nPosition 4: R -> L\nPosition 5: I -> I (Unchanged)\nPosition 6: E -> G\nPosition 7: S -> E\n\nThus, the position of 2 letters ('O' and 'I') remain unchanged.",
+        "image": null,
+        "topic": "Alphabet Test",
+        "subtopic": "Vowel & Consonant Operations",
+        "conceptTested": "Letter rearrangement and invariance of positions under alphabetical sorting",
+        "tags": {
+          "topic": "Alphabet Test",
+          "subtopic": "Vowel & Consonant Operations",
+          "conceptTested": "Letter rearrangement and invariance of positions under alphabetical sorting",
           "difficulty": "medium"
         }
       }

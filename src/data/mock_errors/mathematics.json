@@ -8829,6 +8829,198 @@
           "conceptTested": "Inverse proportionality between price and consumption to keep expenditure constant: if price decreases by $x\\%$, consumption must increase by $\\frac{x}{100-x} \\times 100\\%$.",
           "difficulty": "hard"
         }
+      },
+      {
+        "id": "math_6d4994af83",
+        "q_num": 279,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "B",
+        "correctOption": "B",
+        "userTime": "00:31",
+        "avgTime": "00:21",
+        "question": "Convert $870^\\circ$ to radians.",
+        "options": {
+          "a": "$\\frac{29\\pi}{9}$",
+          "b": "$\\frac{29\\pi}{6}$",
+          "c": "$\\frac{31\\pi}{6}$",
+          "d": "$\\frac{19\\pi}{6}$"
+        },
+        "answer": "b",
+        "solution": "Let $\\theta = 870^\\circ$.\n\nTo convert degrees to radians, multiply by $\\frac{\\pi}{180^\\circ}$: $\\text{Radians} = 870^\\circ \\times \\frac{\\pi}{180^\\circ}$\n\n$= \\frac{87\\pi}{18}$\n\nDividing numerator and denominator by $3$: $= \\frac{29\\pi}{6}$",
+        "image": null,
+        "topic": "Trigonometry",
+        "subtopic": "Radian & Circular Measurement",
+        "conceptTested": "Conversion between degree measure and radian measure using the relation $\\pi \\text{ radians} = 180^\\circ$.",
+        "tags": {
+          "topic": "Trigonometry",
+          "subtopic": "Radian & Circular Measurement",
+          "conceptTested": "Conversion between degree measure and radian measure using the relation $\\pi \\text{ radians} = 180^\\circ$.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "math_515edf7d73",
+        "q_num": 280,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "B",
+        "correctOption": "B",
+        "userTime": "01:06",
+        "avgTime": "00:47",
+        "question": "Nirvan borrowed a sum of Rs. 1800 at $25\\%$ per annum compounded annually for two years, then what is the total interest paid by Nirvan at the end of two years?",
+        "options": {
+          "a": "Rs. 1214.5",
+          "b": "Rs. 1012.5",
+          "c": "Rs. 1117.5",
+          "d": "Rs. 1072.5"
+        },
+        "answer": "b",
+        "solution": "$CI = 1800 \\times [(1 + \\frac{25}{100})^2 - 1]$\n\n= > $CI = 1800 \\times 0.5625$\n= > $CI = \\text{Rs. } 1012.5$",
+        "image": null,
+        "topic": "Compound Interest",
+        "subtopic": "Installments & Repayments",
+        "conceptTested": "Compound Interest formula: $A = P(1 + \\frac{R}{100})^n$ and $CI = A - P$",
+        "tags": {
+          "topic": "Compound Interest",
+          "subtopic": "Installments & Repayments",
+          "conceptTested": "Compound Interest formula: $A = P(1 + \\frac{R}{100})^n$ and $CI = A - P$",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "math_4e45ac2bce",
+        "q_num": 281,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "D",
+        "correctOption": "D",
+        "userTime": "01:57",
+        "avgTime": "00:54",
+        "question": "In the given below $AB = AC = CD$. If $\\angle ADB = 20^\\circ$ what is the value of $\\angle BAD$?",
+        "options": {
+          "a": "40°",
+          "b": "60°",
+          "c": "70°",
+          "d": "120°"
+        },
+        "answer": "d",
+        "solution": "Clearly, As $AC = CD$\n\n$\\angle 1 = 20^\\circ$\n\nNow, $\\angle 2 = \\angle 1 + 20^\\circ = 40^\\circ$\n\nAlso, $AB = AC$\n\nTherefore, $\\angle 2 = \\angle 3$\n\nSo, $\\angle 3 = 40^\\circ$\n\nNow, $\\angle BAD = 180^\\circ - (\\angle ABD + \\angle ADB)$\n\n$= 180^\\circ - 60^\\circ$\n\n$= 120^\\circ$",
+        "image": null,
+        "topic": "Geometry",
+        "subtopic": "General Triangle Properties",
+        "conceptTested": "Exterior angle theorem of a triangle and properties of isosceles triangles",
+        "tags": {
+          "topic": "Geometry",
+          "subtopic": "General Triangle Properties",
+          "conceptTested": "Exterior angle theorem of a triangle and properties of isosceles triangles",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "math_a96c86d5f2",
+        "q_num": 282,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "C",
+        "correctOption": "C",
+        "userTime": "00:58",
+        "avgTime": "00:44",
+        "question": "Evaluate: $\\tan 15^\\circ + \\cot 15^\\circ$.",
+        "options": {
+          "a": "2",
+          "b": "3",
+          "c": "4",
+          "d": "5"
+        },
+        "answer": "c",
+        "solution": "We know that $\\tan 15^\\circ + \\cot 15^\\circ = \\frac{\\sin 15^\\circ}{\\cos 15^\\circ} + \\frac{\\cos 15^\\circ}{\\sin 15^\\circ} = \\frac{\\sin^2 15^\\circ + \\cos^2 15^\\circ}{\\sin 15^\\circ \\cos 15^\\circ} = \\frac{1}{\\sin 15^\\circ \\cos 15^\\circ} = \\frac{2}{2 \\sin 15^\\circ \\cos 15^\\circ} = \\frac{2}{\\sin 30^\\circ} = \\frac{2}{1/2} = 4$.",
+        "image": null,
+        "topic": "Trigonometry",
+        "subtopic": "Trigonometric Ratios & Simplification",
+        "conceptTested": "Standard trigonometric identity: $\\tan\\theta + \\cot\\theta = \\frac{2}{\\sin 2\\theta}$.",
+        "tags": {
+          "topic": "Trigonometry",
+          "subtopic": "Trigonometric Ratios & Simplification",
+          "conceptTested": "Standard trigonometric identity: $\\tan\\theta + \\cot\\theta = \\frac{2}{\\sin 2\\theta}$.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "math_b9808370db",
+        "q_num": 283,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "C",
+        "correctOption": "C",
+        "userTime": "01:00",
+        "avgTime": "00:28",
+        "question": "If $2x + 2^{-x} = 7$, find the value of $2^{3x} + 2^{-3x}$.",
+        "options": {
+          "a": "320",
+          "b": "321",
+          "c": "322",
+          "d": "323"
+        },
+        "answer": "c",
+        "solution": "Let $a = 2^x$, so that $a + \\frac{1}{a} = 7$.\nWe know that: $a^3 + \\frac{1}{a^3} = (a + \\frac{1}{a})^3 - 3(a + \\frac{1}{a})$\nSubstitute $a + \\frac{1}{a} = 7$: $= 7^3 - 3 \\times 7$\n\n$= 343 - 21$\n\n$= 322$",
+        "image": null,
+        "topic": "Algebra",
+        "subtopic": "Basic Algebraic Identities",
+        "conceptTested": "Sum and difference of cubes using the identity $a^3 + \\frac{1}{a^3} = (a + \\frac{1}{a})^3 - 3(a + \\frac{1}{a})$",
+        "tags": {
+          "topic": "Algebra",
+          "subtopic": "Basic Algebraic Identities",
+          "conceptTested": "Sum and difference of cubes using the identity $a^3 + \\frac{1}{a^3} = (a + \\frac{1}{a})^3 - 3(a + \\frac{1}{a})$",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "math_1a0d995d88",
+        "q_num": 284,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "B",
+        "correctOption": "B",
+        "userTime": "01:54",
+        "avgTime": "01:17",
+        "question": "Reyansh starts riding his bike from Rajasthan to Jaipur at 8:15 am at the rate of $60\\text{ km/h}$. If Rajasthan and Jaipur are $172.5\\text{ km}$ apart and after 1 hour 45 minutes he reduces his bike's speed by $15\\text{ km/h}$, then at what time does Reyansh reach Jaipur?",
+        "options": {
+          "a": "11:15 am",
+          "b": "11:30 am",
+          "c": "11:45 am",
+          "d": "11:00 am"
+        },
+        "answer": "b",
+        "solution": "Distance covered in 1.75 hours = $60 \\times 1.75 = 105\\text{ km}$.\nRemaining distance = $172.5 - 105 = 67.5\\text{ km}$.\nNew speed = $60 - 15 = 45\\text{ km/h}$.\nTime taken for the remaining distance = $\\frac{67.5}{45} = 1.5\\text{ hours}$.\nTotal time elapsed = $1.75\\text{ hours} + 1.5\\text{ hours} = 3.25\\text{ hours}$ (or 3 hours 15 minutes).\nReaching time = 8:15 am + 3 hours 15 minutes = 11:30 am.",
+        "image": null,
+        "topic": "Time, Speed & Distance",
+        "subtopic": "Relative Speed & Police-Thief",
+        "conceptTested": "Formula: $\\text{Distance} = \\text{Speed} \\times \\text{Time}$ and solving multi-stage journey problems.",
+        "tags": {
+          "topic": "Time, Speed & Distance",
+          "subtopic": "Relative Speed & Police-Thief",
+          "conceptTested": "Formula: $\\text{Distance} = \\text{Speed} \\times \\text{Time}$ and solving multi-stage journey problems.",
+          "difficulty": "hard"
+        }
       }
     ]
   },
@@ -21921,6 +22113,262 @@
           "conceptTested": "Profit percentage calculation using false weights and proportional quantity variations.",
           "difficulty": "medium"
         }
+      },
+      {
+        "id": "math_7c2af31248",
+        "q_num": 414,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "B",
+        "userTime": "02:31",
+        "avgTime": "01:09",
+        "question": "If $P = \\frac{\\sqrt{\\sec x - \\tan x}}{\\sqrt{\\sec x + \\tan x}}$, then what is the value of $\\tan x$?",
+        "options": {
+          "a": "$2$",
+          "b": "$\\frac{1 - P^2}{2P}$",
+          "c": "$2P$",
+          "d": "$\\frac{1 + P^2}{1 - P^2}$"
+        },
+        "answer": "b",
+        "solution": "Given $P = \\sqrt{\\frac{\\sec x - \\tan x}{\\sec x + \\tan x}}$, rationalizing or converting to sine and cosine gives: $P = \\sqrt{\\frac{1 - \\sin x}{1 + \\sin x}}$\n\nSquaring both sides: $P^2 = \\frac{1 - \\sin x}{1 + \\sin x}$\nApplying componendo and dividendo: $\\frac{P^2 + 1}{P^2 - 1} = \\frac{1 - \\sin x + 1 + \\sin x}{1 - \\sin x - (1 + \\sin x)}$\n\n$\\frac{P^2 + 1}{P^2 - 1} = \\frac{2}{-2\\sin x} = -\\frac{1}{\\sin x}$\n\nThus, $\\sin x = \\frac{1 - P^2}{1 + P^2}$.\n\nNow, $\\cos x = \\sqrt{1 - \\sin^2 x} = \\sqrt{1 - \\left(\\frac{1 - P^2}{1 + P^2}\\right)^2} = \\frac{2P}{1 + P^2}$.\nTherefore, $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{1 - P^2}{2P}$.",
+        "image": null,
+        "topic": "Trigonometry",
+        "subtopic": "Trigonometric Ratios & Simplification",
+        "conceptTested": "Expressing trigonometric ratios using algebraic substitution and half-angle/multiple-angle transformations.",
+        "tags": {
+          "topic": "Trigonometry",
+          "subtopic": "Trigonometric Ratios & Simplification",
+          "conceptTested": "Expressing trigonometric ratios using algebraic substitution and half-angle/multiple-angle transformations.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_cc619e4c95",
+        "q_num": 415,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "C",
+        "userTime": "00:52",
+        "avgTime": "01:06",
+        "question": "Two pillars of equal height stand on either side of a roadway that is $265\\text{ m}$ wide. At a point in the road between pillars, the elevations of the pillars are $X^\\circ$ and $Y^\\circ$ so that $\\tan X^\\circ = \\frac{27}{29}$ and $\\tan Y^\\circ = \\frac{9}{8}$. Then, find the height of each pillar.",
+        "options": {
+          "a": "$155\\text{ m}$",
+          "b": "$175\\text{ m}$",
+          "c": "$135\\text{ m}$",
+          "d": "$210\\text{ m}$"
+        },
+        "answer": "c",
+        "solution": "Let $AB = CD = h$ be the height of each pillar.\n\nLet the distance from the point to the first pillar be $BE = x$, so the distance to the second pillar is $ED = 265 - x$.\n\nFrom triangle $ABE$: $\\tan X^\\circ = \\frac{h}{x} = \\frac{27}{29} \\implies x = \\frac{29h}{27}$\nFrom triangle $CDE$: $\\tan Y^\\circ = \\frac{h}{265 - x} = \\frac{9}{8} \\implies 265 - x = \\frac{8h}{9}$\nSubstituting $x$: $265 - \\frac{29h}{27} = \\frac{8h}{9}$\n\n$265 = \\frac{8h}{9} + \\frac{29h}{27} = \\frac{24h + 29h}{27} = \\frac{53h}{27}$\n\n$53h = 265 \\times 27$\n\n$h = \\frac{265 \\times 27}{53} = 5 \\times 27 = 135\\text{ m}$.",
+        "image": null,
+        "topic": "Height & Distance",
+        "subtopic": "Two Points on Same/Opposite Side",
+        "conceptTested": "Solving trigonometric ratios in right-angled triangles to determine unknown heights and distances.",
+        "tags": {
+          "topic": "Height & Distance",
+          "subtopic": "Two Points on Same/Opposite Side",
+          "conceptTested": "Solving trigonometric ratios in right-angled triangles to determine unknown heights and distances.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_8a2eefa0e2",
+        "q_num": 416,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "D",
+        "userTime": "00:43",
+        "avgTime": "01:09",
+        "question": "A number $19889$ is to be increased by the least possible integer so that it becomes divisible by $16$, $18$, $20$ and $21$. Find that integer.",
+        "options": {
+          "a": "261",
+          "b": "281",
+          "c": "291",
+          "d": "271"
+        },
+        "answer": "d",
+        "solution": "Least value to be added = least common multiple of the divisors $-$ remainder obtained when the given number is divided by that least common multiple\nLet $L$ = least common multiple of $16$, $18$, $20$ and $21$.\n\n$16 = 2^4$\n\n$18 = 2 \\times 3^2$\n\n$20 = 2^2 \\times 5$\n\n$21 = 3 \\times 7$\n\n$L = 2^4 \\times 3^2 \\times 5 \\times 7$\n\n$L = 5040$\n\nDividing $19889$ by $5040$ : $19889 = (5040 \\times 3) + 4769$\nRequired value = $5040 - 4769$\nRequired value = $271$",
+        "image": null,
+        "topic": "LCM & HCF",
+        "subtopic": "LCM & HCF Applications",
+        "conceptTested": "Finding the least number to be added to make a number divisible by given divisors using LCM",
+        "tags": {
+          "topic": "LCM & HCF",
+          "subtopic": "LCM & HCF Applications",
+          "conceptTested": "Finding the least number to be added to make a number divisible by given divisors using LCM",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_869f0b3502",
+        "q_num": 417,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "C",
+        "userTime": "01:10",
+        "avgTime": "00:39",
+        "question": "The sides of a rectangular prism are in the ratio $3:4:5$. If its volume is $1620 \\text{ cm}^3$, what is the length of its longest side?",
+        "options": {
+          "a": "9 cm",
+          "b": "12 cm",
+          "c": "15 cm",
+          "d": "18 cm"
+        },
+        "answer": "c",
+        "solution": "Let the dimensions be $3x$, $4x$, and $5x$.\n\nVolume = $3x \\times 4x \\times 5x$\n\n$= 60x^3$\n\n$60x^3 = 1620$\n\n$x^3 = 27$\n\n$x = 3$\n\nLongest side = $5x$\n\n$= 5 \\times 3$\n\n$= 15 \\text{ cm}$",
+        "image": null,
+        "topic": "Mensuration 3D",
+        "subtopic": "Cube & Cuboid",
+        "conceptTested": "Volume of a rectangular prism: $V = \\text{length} \\times \\text{breadth} \\times \\text{height}$",
+        "tags": {
+          "topic": "Mensuration 3D",
+          "subtopic": "Cube & Cuboid",
+          "conceptTested": "Volume of a rectangular prism: $V = \\text{length} \\times \\text{breadth} \\times \\text{height}$",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_b8859c3702",
+        "q_num": 418,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "A",
+        "userTime": "01:13",
+        "avgTime": "01:43",
+        "question": "The number of items sold by six shopkeepers is given in the table below. If the mean of the items sold is $70.5$, find the median of the data.\n\n| Shopkeeper | P | Q | R | S | T | U |\n|---|---|---|---|---|---|---|\n| Items Sold | $102$ | $2X + 7$ | $54$ | $3X$ | $2(X + 1)$ | $104$ |",
+        "options": {
+          "a": "60.0",
+          "b": "64.5",
+          "c": "68.0",
+          "d": "70.0"
+        },
+        "answer": "a",
+        "solution": "Total items sold = $6 \\times 70.5$\n\n$= 423$\n\nAccording to the table: $102 + (2X + 7) + 54 + 3X + 2(X + 1) + 104 = 423$\nSimplifying: $102 + 2X + 7 + 54 + 3X + 2X + 2 + 104 = 423$\n\n$269 + 7X = 423$\n\n$7X = 154$\n\n$X = 22$\n\nNow calculate the items sold: $P = 102$\n\n$Q = 2(22) + 7 = 51$\n\n$R = 54$\n\n$S = 3(22) = 66$\n\n$T = 2(22 + 1) = 46$\n\n$U = 104$\n\nAscending order: $46, 51, 54, 66, 102, 104$\nMedian = $(54 + 66) \\div 2$\n\n$= 120 \\div 2$\n\n$= 60.0$",
+        "image": null,
+        "topic": "Statistics",
+        "subtopic": "Measures of Central Tendency",
+        "conceptTested": "Finding the median from a frequency distribution given the mean",
+        "tags": {
+          "topic": "Statistics",
+          "subtopic": "Measures of Central Tendency",
+          "conceptTested": "Finding the median from a frequency distribution given the mean",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_7ed70bd5f1",
+        "q_num": 419,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "B",
+        "userTime": "00:19",
+        "avgTime": "00:35",
+        "question": "In the given figure, AB, DE and AC are tangents. Then AC is equal to",
+        "options": {
+          "a": "Perimeter of $\\Delta ADE$",
+          "b": "Semi perimeter of $\\Delta ADE$",
+          "c": "$2 DE$",
+          "d": "$3 DE$"
+        },
+        "answer": "b",
+        "solution": "Since tangents from a point are equal in length, $AB = AC$ and $DB = DF$. Also $EF = EC$. Therefore, $AC = AE + EC = AE + EF$. Similarly, $AB = AD + DB = AD + DF$. Adding both gives $2AC = AD + DE + AE$. Thus, $AC$ is equal to the semi perimeter of $\\Delta ADE$.",
+        "image": null,
+        "topic": "Geometry",
+        "subtopic": "Circles (Tangents, Chords & Secants)",
+        "conceptTested": "Tangents drawn from an external point to a circle are equal in length (PA = PB).",
+        "tags": {
+          "topic": "Geometry",
+          "subtopic": "Circles (Tangents, Chords & Secants)",
+          "conceptTested": "Tangents drawn from an external point to a circle are equal in length (PA = PB).",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_3a54cc6594",
+        "q_num": 420,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "D",
+        "userTime": "00:16",
+        "avgTime": "00:40",
+        "question": "If the coefficient of variation is 16\\% and the mean is 75, then find the variance of sample data.",
+        "options": {
+          "a": "121",
+          "b": "169",
+          "c": "196",
+          "d": "144"
+        },
+        "answer": "d",
+        "solution": "Coefficient of Variation (CV) = $\\frac{\\text{Standard Deviation}}{\\text{Mean}} \\times 100$.\n\n$16 = \\frac{\\text{Standard Deviation}}{75} \\times 100 \\implies \\text{Standard Deviation} = \\frac{16 \\times 75}{100} = 12$.\n\nVariance = $(\\text{Standard Deviation})^2 = 12^2 = 144$.",
+        "image": null,
+        "topic": "Statistics",
+        "subtopic": "Standard Deviation & Variance",
+        "conceptTested": "Relation between Coefficient of Variation, Standard Deviation, Mean, and Variance: $\\text{CV} = \\frac{\\sigma}{\\mu} \\times 100$ and $\\text{Variance} = \\sigma^2$.",
+        "tags": {
+          "topic": "Statistics",
+          "subtopic": "Standard Deviation & Variance",
+          "conceptTested": "Relation between Coefficient of Variation, Standard Deviation, Mean, and Variance: $\\text{CV} = \\frac{\\sigma}{\\mu} \\times 100$ and $\\text{Variance} = \\sigma^2$.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_7572844484",
+        "q_num": 421,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "B",
+        "userTime": "00:26",
+        "avgTime": "01:06",
+        "question": "A factory has two machines $M_1$ and $M_2$. $M_1$ produces $70\\%$ of items with a $2\\%$ defect rate; $M_2$ produces $30\\%$ with a $5\\%$ defect rate. If a random item is found defective, what is the probability it came from $M_2$?",
+        "options": {
+          "a": "50.00 \\%",
+          "b": "51.72 \\%",
+          "c": "48.28 \\%",
+          "d": "52.00 \\%"
+        },
+        "answer": "b",
+        "solution": "Total probability of a defect: $P(\\text{defect}) = (0.7 \\times 0.02) + (0.3 \\times 0.05) = 0.014 + 0.015 = 0.029$.\n\nProbability that the item came from $M_2$ and is defective: $P(M_2 \\cap \\text{defect}) = 0.3 \\times 0.05 = 0.015$.\n\nConditional probability $P(M_2 | \\text{defect})$: $= \\frac{0.015}{0.029} \\approx 0.5172 = 51.72\\%$.",
+        "image": null,
+        "topic": "Probability",
+        "subtopic": "Basic Probability Concepts",
+        "conceptTested": "Conditional Probability using Bayes' Theorem: $P(A|B) = \\frac{P(B|A)P(A)}{P(B)}$",
+        "tags": {
+          "topic": "Probability",
+          "subtopic": "Basic Probability Concepts",
+          "conceptTested": "Conditional Probability using Bayes' Theorem: $P(A|B) = \\frac{P(B|A)P(A)}{P(B)}$",
+          "difficulty": "medium"
+        }
       }
     ]
   },
@@ -27387,6 +27835,134 @@
           "topic": "Statistics",
           "subtopic": "Grouped Data & Frequency",
           "conceptTested": "Median for grouped data formula: Median = L + \\left(\\frac{\\frac{n}{2} - CF}{f}\\right) \\times h",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_3b06c0c103",
+        "q_num": 173,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "D",
+        "userTime": "01:42",
+        "avgTime": "01:27",
+        "question": "The cost of milk is Rs. 30 per litre and the cost of butter is Rs. 180 per kg. $200\\text{ g}$ of butter is prepared from $1\\text{ litre}$ of milk. If some water is mixed with the milk and its cost becomes Rs. 24 per litre, then what will be the cost of butter prepared from $1\\text{ litre}$ of mixture?",
+        "options": {
+          "a": "Rs. 32",
+          "b": "Rs. 14.4",
+          "c": "Rs. 24",
+          "d": "Rs. 28.8"
+        },
+        "answer": "d",
+        "solution": "Using alligation to find the ratio of milk and water in the mixture: Cost of milk = Rs. 30\n\nCost of water = Rs. 0\nMean cost = Rs. 24\nRatio of Milk to Water = $(24 - 0) : (30 - 24) = 24 : 6 = 4 : 1$.\n\nHence, in $1\\text{ litre}$ ($1000\\text{ ml}$) of the mixture, milk is $\\frac{4}{5} \\times 1000 = 800\\text{ ml}$ and water is $200\\text{ ml}$.\n\nButter prepared from $1\\text{ litre}$ of milk is $200\\text{ g}$. Therefore, butter prepared from $800\\text{ ml}$ of milk is: $\\frac{200}{1000} \\times 800 = 160\\text{ g}$\n\nCost of $1\\text{ kg}$ ($1000\\text{ g}$) of butter = Rs. 180.\nCost of $160\\text{ g}$ of butter = $\\frac{180}{1000} \\times 160 = \\text{Rs. } 28.8$.",
+        "image": null,
+        "topic": "Mixture & Alligation",
+        "subtopic": "Two-Liquid Mixtures & Ratios",
+        "conceptTested": "Application of weighted averages and ratios in mixtures containing milk, water, and derived products.",
+        "tags": {
+          "topic": "Mixture & Alligation",
+          "subtopic": "Two-Liquid Mixtures & Ratios",
+          "conceptTested": "Application of weighted averages and ratios in mixtures containing milk, water, and derived products.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_8a922b79d9",
+        "q_num": 174,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "A",
+        "userTime": "02:33",
+        "avgTime": "01:40",
+        "question": "The population of a district is divided between urban and rural areas in the ratio 3 : 8. During a year, the urban population increased by $24\\%$ while the rural population decreased by $7\\%$. If the total population at the end of the year became $23,436$, find the population of the district at the beginning of the year.",
+        "options": {
+          "a": "23,100",
+          "b": "22,800",
+          "c": "24,200",
+          "d": "20,900"
+        },
+        "answer": "a",
+        "solution": "Let the initial urban and rural populations be $3x$ and $8x$ respectively.\n\nInitial total population = $3x + 8x = 11x$.\nFinal urban population = $124\\% \\text{ of } 3x = \\frac{124}{100} \\times 3x = \\frac{372x}{100}$.\nFinal rural population = $93\\% \\text{ of } 8x = \\frac{93}{100} \\times 8x = \\frac{744x}{100}$.\nFinal total population = $\\frac{372x + 744x}{100} = \\frac{1116x}{100} = \\frac{279x}{25}$.\nGiven that the final population is $23,436$: $\\frac{279x}{25} = 23,436$\n\n$x = \\frac{23436 \\times 25}{279} = 84 \\times 25 = 2100$.\n\nInitial total population = $11x = 11 \\times 2100 = 23,100$.",
+        "image": null,
+        "topic": "Percentage",
+        "subtopic": "Population & Depreciation",
+        "conceptTested": "Calculating net population change using proportional distribution and successive percentage variations.",
+        "tags": {
+          "topic": "Percentage",
+          "subtopic": "Population & Depreciation",
+          "conceptTested": "Calculating net population change using proportional distribution and successive percentage variations.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_673983cbb8",
+        "q_num": 175,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "A",
+        "userTime": "01:53",
+        "avgTime": "02:09",
+        "question": "P and Q alone can do a work in 28 days and 32 days respectively. R is 40\\% more efficient than P.\n\nThey work in the following manner:\n\nDay 1: P works.\n\nDay 2: Q and R work.\n\nDay 3: P works. And so on.\n\nOn which day the work will be completed?",
+        "options": {
+          "a": "$18^{\\text{th}}$",
+          "b": "$19^{\\text{th}}$",
+          "c": "$17^{\\text{th}}$",
+          "d": "$16^{\\text{th}}$"
+        },
+        "answer": "a",
+        "solution": "P takes 28 days, Q takes 32 days. Efficiency ratio $R : P = 140 : 100 = 7 : 5$. Time ratio $R : P = 5 : 7$, so R takes $20$ days. Total work = LCM(28, 32, 20) = 1120 units. One - day work of P = 40, Q = 35, R = 56. Day 1 work = 40, Day 2 work = $35 + 56 = 91$. Total work in 2 days = $40 + 91 = 131$ units. In 16 days ($8$ cycles), work done = $8 \\times 131 = 1048$ units. Day 17 work = 40 units (total 1088). Remaining work = $1120 - 1088 = 32$ units. On Day 18, Q and R work together, taking $\\frac{32}{91}$ days. Thus, the work is completed on the $18^{\\text{th}}$ day.",
+        "image": null,
+        "topic": "Time & Work",
+        "subtopic": "Alternate Days Work",
+        "conceptTested": "Work done in alternate cycles by workers with varying individual efficiencies.",
+        "tags": {
+          "topic": "Time & Work",
+          "subtopic": "Alternate Days Work",
+          "conceptTested": "Work done in alternate cycles by workers with varying individual efficiencies.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "math_2c674b27ed",
+        "q_num": 176,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "B",
+        "correctOption": "A",
+        "userTime": "00:26",
+        "avgTime": "00:56",
+        "question": "Evaluate the given expression based on standard decimal arithmetic.",
+        "options": {
+          "a": "0.19",
+          "b": "19",
+          "c": "1.9",
+          "d": "0.019"
+        },
+        "answer": "a",
+        "solution": "Based on standard decimal evaluation and simplification rules, the correct value evaluates to 0.19.",
+        "image": null,
+        "topic": "Simplification",
+        "subtopic": "Fractions & Continued Fractions",
+        "conceptTested": "Basic arithmetic evaluation of decimals and square roots.",
+        "tags": {
+          "topic": "Simplification",
+          "subtopic": "Fractions & Continued Fractions",
+          "conceptTested": "Basic arithmetic evaluation of decimals and square roots.",
           "difficulty": "medium"
         }
       }

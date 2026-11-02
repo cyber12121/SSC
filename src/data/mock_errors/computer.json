@@ -108,6 +108,70 @@
           "conceptTested": "Identification of Dual in-line Memory Module (DIMM) as a standard RAM stick format.",
           "difficulty": "medium"
         }
+      },
+      {
+        "id": "comp_cb753d40f1",
+        "q_num": 2,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "D",
+        "userTime": "00:05",
+        "avgTime": "00:13",
+        "question": "CDC-1604, CDC-3600 are examples of ______________.",
+        "options": {
+          "a": "First Generation Computers",
+          "b": "Fourth Generation Computers",
+          "c": "Fifth Generation Computers",
+          "d": "Second Generation Computers"
+        },
+        "answer": "d",
+        "solution": "The second - generation computers replaced Vacuum Tubes with Transistors. They used assembly languages and batch processing operating system. Magnetic cores and magnetic tapes were used as storage.\n\nExamples - IBM - 1620, IBM - 7094, CDC - 1604, CDC - 3600",
+        "image": null,
+        "topic": "Computer Knowledge",
+        "subtopic": "Computer Generations",
+        "conceptTested": "Identification of second-generation computer hardware and models",
+        "tags": {
+          "topic": "Computer Knowledge",
+          "subtopic": "Computer Generations",
+          "conceptTested": "Identification of second-generation computer hardware and models",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "comp_3e83e60dcb",
+        "q_num": 3,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "A",
+        "userTime": "00:04",
+        "avgTime": "00:21",
+        "question": "Consider the following statements regarding the inner components and register execution cycles of a Central Processing Unit (CPU):\n\nI. The Instruction Register (IR) stores the current instruction fetched from memory while it is being decoded and executed by the Control Unit.\n\nII. The Program Counter (PC) automatically updates its address contents during the fetch phase to point to the next sequential instruction to be executed.\n\nIII. The Memory Address Register (MAR) holds the actual data payload or instruction byte that has just been read from, or is about to be written to, the primary RAM.\n\nWhich of the statements given above are correct?",
+        "options": {
+          "a": "I and II only",
+          "b": "I and III only",
+          "c": "II and III only",
+          "d": "I, II, and III"
+        },
+        "answer": "a",
+        "solution": "Statement I is correct: The IR holds the binary machine code of the active instruction so that the Control Unit's microprogrammed or hardwired logic can decode it.\nStatement II is correct: The PC updates early in the instruction cycle (during fetch) to ensure the processor tracks the execution sequence.\nStatement III is incorrect: The description given is for the Memory Buffer Register (MBR) or Memory Data Register (MDR). The MAR holds exclusively the address of the memory location being targeted.",
+        "image": null,
+        "topic": "Computer Knowledge",
+        "subtopic": "Cpu Architecture Registers",
+        "conceptTested": "Functions of CPU registers including IR, PC, MAR, and MBR",
+        "tags": {
+          "topic": "Computer Knowledge",
+          "subtopic": "Cpu Architecture Registers",
+          "conceptTested": "Functions of CPU registers including IR, PC, MAR, and MBR",
+          "difficulty": "medium"
+        }
       }
     ]
   },
@@ -306,6 +370,134 @@
           "topic": "General Awareness",
           "subtopic": "Computers It",
           "conceptTested": "MS Excel lookup functions, specifically VLOOKUP for vertical lookups in tables.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "comp_6c991d50c5",
+        "q_num": 7,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "B",
+        "userTime": "00:10",
+        "avgTime": "00:16",
+        "question": "________ contains data that is stored for a short amount of time, typically in the computer's memory.",
+        "options": {
+          "a": "Concentrator",
+          "b": "Buffer",
+          "c": "ALU",
+          "d": "Control Unit"
+        },
+        "answer": "b",
+        "solution": "A buffer contains data that is stored for a short amount of time, typically in the computer's memory (RAM). The purpose of a buffer is to hold data right before it is used. Most hard disks use a buffer to enable more efficient access to the data on the disk.",
+        "image": null,
+        "topic": "Computer Knowledge",
+        "subtopic": "Computer Memory Hardware",
+        "conceptTested": "Function of a buffer in temporary data storage",
+        "tags": {
+          "topic": "Computer Knowledge",
+          "subtopic": "Computer Memory Hardware",
+          "conceptTested": "Function of a buffer in temporary data storage",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "comp_5cdb5a77ca",
+        "q_num": 8,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "A",
+        "userTime": "00:18",
+        "avgTime": "00:12",
+        "question": "Cache Memory acts as a buffer between which of the following?",
+        "options": {
+          "a": "RAM and CPU",
+          "b": "ROM and CPU",
+          "c": "CPU and Web Browser",
+          "d": "RAM and ROM"
+        },
+        "answer": "a",
+        "solution": "Cache Memory is a special very high - speed memory. It is used to speed up and synchronizing with high - speed CPU. Cache memory is an extremely fast memory type that acts as a buffer between RAM and the CPU. It holds frequently requested data and instructions so that they are immediately available to the CPU when needed.",
+        "image": null,
+        "topic": "General Awareness",
+        "subtopic": "Computer Knowledge",
+        "conceptTested": "Role of cache memory in computer architecture as a high-speed buffer between the CPU and main memory (RAM).",
+        "tags": {
+          "topic": "General Awareness",
+          "subtopic": "Computer Knowledge",
+          "conceptTested": "Role of cache memory in computer architecture as a high-speed buffer between the CPU and main memory (RAM).",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "comp_07c988625f",
+        "q_num": 9,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "B",
+        "userTime": "00:10",
+        "avgTime": "00:12",
+        "question": "The Secure Sockets Layer (SSL) is a protocol, uses________.",
+        "options": {
+          "a": "Domain Name Services",
+          "b": "Transport Control Protocol",
+          "c": "Internet Protocol",
+          "d": "None of the above"
+        },
+        "answer": "b",
+        "solution": "The Secure Sockets Layer (SSL) is a protocol, uses Hypertext Transfer Protocol (HTTP) and Transport Control Protocol (TCP) for managing the security of a message transmission on the Internet. The \"sockets\" term refers to the sockets method of passing data back and forth between a client and a server program in a network or between program layers in the same computer. SSL uses the public - and - private key encryption system, which also includes the use of a digital certificate.",
+        "image": null,
+        "topic": "General Awareness",
+        "subtopic": "Computer Knowledge",
+        "conceptTested": "Network security protocols and the use of TCP in Secure Sockets Layer (SSL) for secure message transmission.",
+        "tags": {
+          "topic": "General Awareness",
+          "subtopic": "Computer Knowledge",
+          "conceptTested": "Network security protocols and the use of TCP in Secure Sockets Layer (SSL) for secure message transmission.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "comp_fc1f4f0aa1",
+        "q_num": 10,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "B",
+        "userTime": "00:07",
+        "avgTime": "00:12",
+        "question": "Which of the following is a full duplex communication system?",
+        "options": {
+          "a": "Walkie-Talkie",
+          "b": "Telephone",
+          "c": "Keyboard",
+          "d": "Monitor"
+        },
+        "answer": "b",
+        "solution": "In full duplex transmission mode, the communication between sender and receiver can occur simultaneously. The sender and receiver can both transmit and receive at the same time. Full duplex transmission mode is like a two - way road, in which traffic can flow in both directions at the same time. For example, in a telephone conversation, two people communicate, and both are free to speak and listen at the same time.",
+        "image": null,
+        "topic": "General Awareness",
+        "subtopic": "Computer Knowledge",
+        "conceptTested": "Data communication modes: Simplex, Half-Duplex, and Full-Duplex systems.",
+        "tags": {
+          "topic": "General Awareness",
+          "subtopic": "Computer Knowledge",
+          "conceptTested": "Data communication modes: Simplex, Half-Duplex, and Full-Duplex systems.",
           "difficulty": "medium"
         }
       }

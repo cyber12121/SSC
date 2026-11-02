@@ -1,5 +1,64 @@
 [
   {
+    "id": "mock_1793545350977_f4tko",
+    "title": "SSC CGL 2026 Tier II Live Test",
+    "platform": "Oliveboard",
+    "type": "full",
+    "tier": "tier2",
+    "date": "2026-11-01T15:02:30.875Z",
+    "totalQuestions": 150,
+    "maxMarks": 390,
+    "totalScore": 269,
+    "meritScore": 269,
+    "computerScore": 38,
+    "overallAccuracy": 82.7,
+    "totalCorrect": 110,
+    "totalWrong": 23,
+    "totalUnattempted": 17,
+    "sections": {
+      "mathematics": {
+        "total": 30,
+        "correct": 18,
+        "wrong": 4,
+        "unattempted": 8,
+        "score": 50,
+        "accuracy": 81.8
+      },
+      "reasoning": {
+        "total": 30,
+        "correct": 29,
+        "wrong": 1,
+        "unattempted": 0,
+        "score": 86,
+        "accuracy": 96.7
+      },
+      "english": {
+        "total": 45,
+        "correct": 39,
+        "wrong": 6,
+        "unattempted": 0,
+        "score": 111,
+        "accuracy": 86.7
+      },
+      "generalAwareness": {
+        "total": 25,
+        "correct": 10,
+        "wrong": 8,
+        "unattempted": 7,
+        "score": 22,
+        "accuracy": 55.6
+      },
+      "computer": {
+        "total": 20,
+        "correct": 14,
+        "wrong": 4,
+        "unattempted": 2,
+        "score": 38,
+        "accuracy": 77.8
+      }
+    }
+  },
+  {
     "id": "mock_1792938094094_mjjid",
     "title": "SSC CGL 2026 Tier II Live Test",
     "platform": "Oliveboard",

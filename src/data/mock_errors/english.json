@@ -19452,6 +19452,294 @@
           "conceptTested": "Coherence, logical sequence building, and paragraph structure",
           "difficulty": "medium"
         }
+      },
+      {
+        "id": "engl_c193547815",
+        "q_num": 609,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "B",
+        "userTime": "00:37",
+        "avgTime": "01:03",
+        "question": "Select the most appropriate homonyms from the given alternatives to fill in the blanks.\n\nThe teacher asked the student to _______ on the board and _______ the notes.\n\nA. write (verb)\n\nB. right (correct)\n\nC. write (noun)",
+        "options": {
+          "a": "B, A",
+          "b": "A, B",
+          "c": "C, B",
+          "d": "A, C"
+        },
+        "answer": "b",
+        "solution": "Blank 1: The word 'write' (verb) means to mark words or symbols on a surface, which fits the action described. Therefore, the first blank should be filled with 'write' (A).\nBlank 2: The correct word for this context is 'right', meaning to correct something or make it accurate. So, the second blank should be filled with 'right' (B).\nThe complete sentence is: 'The teacher asked the student to write on the board and right the notes.'\nHence, option B is correct.",
+        "image": null,
+        "topic": "Fill in the Blanks",
+        "subtopic": "Grammar & Syntax Errors",
+        "conceptTested": "Distinction and usage of homonyms in contextual blanks",
+        "tags": {
+          "topic": "Fill in the Blanks",
+          "subtopic": "Grammar & Syntax Errors",
+          "conceptTested": "Distinction and usage of homonyms in contextual blanks",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "engl_4b16b7f599",
+        "q_num": 610,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "C",
+        "correctOption": "C",
+        "userTime": "00:58",
+        "avgTime": "00:22",
+        "question": "Complete the dialogue for Person B using the correct idiom.\n\nPerson A: You still haven't started packing? Your flight is in four hours!\n\nPerson B: I know, I know. I always do things _____.",
+        "options": {
+          "a": "at the last tick",
+          "b": "in the eleventh moment",
+          "c": "at the eleventh hour",
+          "d": "at the edge of time"
+        },
+        "answer": "c",
+        "solution": "The idiom 'at the eleventh hour' means doing something at the last possible moment, just before a deadline. In this context, Person B admits to procrastinating and leaving packing until very late, so the idiom fits perfectly.",
+        "image": null,
+        "topic": "Idioms & Phrases",
+        "subtopic": "Idioms & Idiomatic Expressions",
+        "conceptTested": "Understanding and contextual application of English idioms",
+        "tags": {
+          "topic": "Idioms & Phrases",
+          "subtopic": "Idioms & Idiomatic Expressions",
+          "conceptTested": "Understanding and contextual application of English idioms",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "engl_3dd60c117f",
+        "q_num": 611,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "B",
+        "correctOption": "B",
+        "userTime": "01:47",
+        "avgTime": "01:29",
+        "question": "According to the passage, which of the following statements is accurate?",
+        "options": {
+          "a": "The IMD has predicted widespread rainfall in Himachal Pradesh throughout the week beginning July 13.",
+          "b": "Konkan and Goa are expected to experience widespread rainfall beginning from July 15 onwards.",
+          "c": "Very heavy rainfall warnings have been issued for all districts of Bihar and West Bengal until July 18.",
+          "d": "Jammu and Kashmir is expected to receive heavy snowfall accompanied by strong winds during the forecast period."
+        },
+        "answer": "b",
+        "solution": "The passage states, \"Konkan and Goa will also experience widespread rainfall from July 15 onwards.\" This implies that widespread rainfall is expected in these regions beginning from July 15. Option (a) is incorrect because widespread rains in Himachal Pradesh were predicted specifically for July 17 - 18. Option (c) is incorrect because the warning concerns \"isolated spells of very heavy rainfall\" in Bihar and Gangetic West Bengal on July 13 rather than all districts until July 18. Option (d) is incorrect because the forecast mentions \"scattered showers along with thunderstorms and gusty winds\" and not snowfall. Hence, option (b) is the correct answer.",
+        "image": null,
+        "topic": "Reading Comprehension",
+        "subtopic": "Fact & Detail Comprehension",
+        "conceptTested": "Ability to accurately extract and infer explicit factual information from a given passage.",
+        "tags": {
+          "topic": "Reading Comprehension",
+          "subtopic": "Fact & Detail Comprehension",
+          "conceptTested": "Ability to accurately extract and infer explicit factual information from a given passage.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "engl_d7a5ad2a90",
+        "q_num": 612,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Correct (Slow)",
+        "chosenOption": "A",
+        "correctOption": "A",
+        "userTime": "02:18",
+        "avgTime": "00:37",
+        "question": "What does the passage suggest about excessive overthinking?",
+        "options": {
+          "a": "It can prevent people from recognising opportunities through action.",
+          "b": "It ensures that people make more successful decisions in life.",
+          "c": "It allows individuals to eliminate uncertainty before beginning work.",
+          "d": "It encourages people to experiment without considering possible risks."
+        },
+        "answer": "a",
+        "solution": "Among the given options, \"It can prevent people from recognising opportunities through action\" is the correct answer because the passage states that excessive concern about failure may stop people from discovering opportunities that become visible only when they take action. Hence, option (a) is the correct answer.",
+        "image": null,
+        "topic": "Reading Comprehension",
+        "subtopic": "Fact & Detail Comprehension",
+        "conceptTested": "Reading comprehension and logical inference regarding central arguments presented in a passage.",
+        "tags": {
+          "topic": "Reading Comprehension",
+          "subtopic": "Fact & Detail Comprehension",
+          "conceptTested": "Reading comprehension and logical inference regarding central arguments presented in a passage.",
+          "difficulty": "hard"
+        }
+      },
+      {
+        "id": "engl_84ffddde19",
+        "q_num": 613,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "A",
+        "userTime": "02:33",
+        "avgTime": "01:34",
+        "question": "In the question given below, a set of four sentences is given, which when properly sequenced, form a coherent paragraph. Arrange the sentences in correct order and mark the correct order as your answer.\n\nA. Employers are paying more and offering better benefits just so people will think about working for them.\n\nB. It all amounts to a reset in the balance of power between employers and workers and what's going on out there in the world of work is the Great Renegotiation, as some people are calling it.\n\nC. Something really strange is happening in the labour market as people are quitting their jobs in droves.\n\nD. Due to these factors, this month, there were 11 million jobs available in the U.S. - and just 6.9 million people looking.",
+        "options": {
+          "a": "CADB",
+          "b": "BACD",
+          "c": "ADBC",
+          "d": "CDBA"
+        },
+        "answer": "a",
+        "solution": "If we read the sentences carefully, we can see that C and A are followed by D. It is because C tells us that people are departing their jobs in large numbers, which is causing a weird phenomenon in the labour market and A tells us that employers are paying more and providing greater perks only to entice individuals to work for them. Then, D explains that due to these factors that are mentioned in C and A, there were 11 million jobs available in the United States this month, but only 6.9 million individuals seeking. B is the concluding sentence as it tells us that it all adds to a rebalancing of power between employers and employees, and what's going on in the workplace is being named the \"Great Renegotiation\" by some.\n\nTherefore, the correct answer is: (a) CADB.",
+        "image": null,
+        "topic": "Para Jumbles",
+        "subtopic": "Para Jumbles & Rearrangement",
+        "conceptTested": "Logical sentence sequencing to form a coherent and unified paragraph.",
+        "tags": {
+          "topic": "Para Jumbles",
+          "subtopic": "Para Jumbles & Rearrangement",
+          "conceptTested": "Logical sentence sequencing to form a coherent and unified paragraph.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "engl_0d0ce40910",
+        "q_num": 614,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "D",
+        "userTime": "01:16",
+        "avgTime": "01:09",
+        "question": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\n\nA) According to court documents in a civil case the museum is bringing against Dr Higgs, it believes he was stealing items for at least a decade, selling mostly unregistered items from the museum's storerooms.\n\nB) The museum believes Dr Higgs, who has been dismissed, had sold items to at least 45 buyers on eBay.\n\nC) A senior curator, Peter Higgs, is accused by the British Museum of stealing, damaging, melting down, and selling ancient artefacts but he denies the allegations.\n\nD) The museum has said it believes Dr Higgs pocketed an estimated ≤100,000 in total.",
+        "options": {
+          "a": "DCBA",
+          "b": "ABDC",
+          "c": "ACBD",
+          "d": "CDAB"
+        },
+        "answer": "d",
+        "solution": "Sentence C introduces the main subject and the accusations made against him. So, it has to be the first sentence to start the paragraph. It should be followed by sentence D, as it provides specific details about the financial aspect of the allegations. This sentence follows naturally after introducing the allegations, as it quantifies the alleged crime, giving readers a sense of the magnitude. Sentence A provides additional background information on the legal action taken against the accused and sentence B concludes the passage by mentioning the act of sale done by the accused in support of the information given in sentence D. So, the final order of the given sentences is CDAB.\n\nHence, the correct answer is option (d).",
+        "image": null,
+        "topic": "Para Jumbles",
+        "subtopic": "Para Jumbles & Rearrangement",
+        "conceptTested": "Sentence restructuring and logical cohesion to establish an introductory sentence and supporting details.",
+        "tags": {
+          "topic": "Para Jumbles",
+          "subtopic": "Para Jumbles & Rearrangement",
+          "conceptTested": "Sentence restructuring and logical cohesion to establish an introductory sentence and supporting details.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "engl_73730a2293",
+        "q_num": 615,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "D",
+        "userTime": "00:12",
+        "avgTime": "00:30",
+        "question": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement required'.\n\nA fight broke out outside the school, and we tried our best to pull them apart.",
+        "options": {
+          "a": "pull them in",
+          "b": "pull them over",
+          "c": "pull them up",
+          "d": "No Improvement required"
+        },
+        "answer": "d",
+        "solution": "Pull in - withdraw. Pull over - stop (of a vehicle). Pull up - to haul something upward. Pull apart - separate. D is the right answer, going by context.",
+        "image": null,
+        "topic": "Sentence Improvement",
+        "subtopic": "Grammar & Syntax Errors",
+        "conceptTested": "Appropriate usage of phrasal verbs in contextual idioms and expressions.",
+        "tags": {
+          "topic": "Sentence Improvement",
+          "subtopic": "Grammar & Syntax Errors",
+          "conceptTested": "Appropriate usage of phrasal verbs in contextual idioms and expressions.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "engl_99ff1a28e9",
+        "q_num": 616,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "B",
+        "correctOption": "A",
+        "userTime": "00:46",
+        "avgTime": "00:51",
+        "question": "Identify the segment in the sentence which contains the grammatical error.\n\nHe explained that when one has data, he can start asking the right questions, finding the answers, and making better decisions.",
+        "options": {
+          "a": "he can start",
+          "b": "better decisions",
+          "c": "he explained that",
+          "d": "right questions"
+        },
+        "answer": "a",
+        "solution": "The segment mentioned in option (A) has an error. The usage of pronoun 'he' is incorrect, the correct pronoun to be used is 'one'. Point to be noted is, when we refer to certain things using pronouns like he, she and one, we should use the same pronoun until we are done with all the related information. Here, 'he can start' does not refer to 'he explained' but to 'one has data'.\n\nHence, option (A) is correct.",
+        "image": null,
+        "topic": "Spotting Errors",
+        "subtopic": "Subject-Verb Agreement",
+        "conceptTested": "Consistency of pronoun usage throughout a sentence when referring to the same subject.",
+        "tags": {
+          "topic": "Spotting Errors",
+          "subtopic": "Subject-Verb Agreement",
+          "conceptTested": "Consistency of pronoun usage throughout a sentence when referring to the same subject.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "engl_3b4c2e59cf",
+        "q_num": 617,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "B",
+        "userTime": "00:19",
+        "avgTime": "00:30",
+        "question": "In the following question, four words are given, out of which only one word is incorrectly spelled. Find the incorrectly spelled word.",
+        "options": {
+          "a": "conflagration",
+          "b": "conconmitant",
+          "c": "construe",
+          "d": "contravene"
+        },
+        "answer": "b",
+        "solution": "Option B has incorrect spelling. The correct spelling is 'concomitant'; hence, B is the right answer.\n\nConflagration - An extensive fire that destroys a great deal of land or property.\n\nConcomitant - Naturally accompanying or associated.\n\nConstrue - Interpret (a word or action) in a particular way.\n\nContravene - Offend against the prohibition or order of (a law, treaty, or code of conduct).",
+        "image": null,
+        "topic": "Spelling Errors",
+        "subtopic": "Misspelt Words",
+        "conceptTested": "Identification and correction of misspelt English words.",
+        "tags": {
+          "topic": "Spelling Errors",
+          "subtopic": "Misspelt Words",
+          "conceptTested": "Identification and correction of misspelt English words.",
+          "difficulty": "medium"
+        }
       }
     ]
   }

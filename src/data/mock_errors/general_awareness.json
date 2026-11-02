@@ -5457,6 +5457,230 @@
           "conceptTested": "Recognition of Indian military personnel in international peacekeeping missions and gender parity initiatives.",
           "difficulty": "medium"
         }
+      },
+      {
+        "id": "gene_e2fabe4d6a",
+        "q_num": 174,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "A",
+        "userTime": "00:21",
+        "avgTime": "00:31",
+        "question": "The ancient Sanskrit text titled \"Mitakshara\", which is a highly influential legal commentary on the Yajnavalkya Smriti dealing with inheritance and property rights in Hindu law, was authored by which medieval scholar?",
+        "options": {
+          "a": "Vijnanesvara",
+          "b": "Jimutavahana",
+          "c": "Hemadri",
+          "d": "Kalhana"
+        },
+        "answer": "a",
+        "solution": "Mitakshara was written by Vijnanesvara in the late 11th/early 12th century under the patronage of the Western Chalukya King Vikramaditya VI. It established a major school of Hindu law where a son acquires an inherent right to ancestral property by birth. In contrast, Jimutavahana wrote Dayabhaga, the other major legal treatise prevalent primarily in Bengal.",
+        "image": null,
+        "topic": "Ancient History",
+        "subtopic": "Historical Personalities & Events",
+        "conceptTested": "Major legal commentaries and ancient Sanskrit texts on Hindu law.",
+        "tags": {
+          "topic": "Ancient History",
+          "subtopic": "Historical Personalities & Events",
+          "conceptTested": "Major legal commentaries and ancient Sanskrit texts on Hindu law.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_acb7cd6f19",
+        "q_num": 175,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "D",
+        "userTime": "00:04",
+        "avgTime": "00:25",
+        "question": "Who among the following Indian table tennis players became the first Indian mixed doubles pair to reach the semifinals of a WTT Grand Smash in October 2026?",
+        "options": {
+          "a": "Manav Thakkar and Diya Chitale",
+          "b": "Harmeet Desai and Sreeja Akula",
+          "c": "Manav Thakkar and Yashaswini Ghorpade",
+          "d": "Manush Shah and Diya Chitale"
+        },
+        "answer": "d",
+        "solution": "In Table Tennis, Indian paddlers Manush Shah and Diya Chitale created history by becoming the first Indian mixed doubles pair to reach the semifinals of a WTT Grand Smash after beating Romania s Eduard Ionescu and Bernadette Szocs 3 - 0 at the China Smash in Beijing. The fifth - seeded Indian duo won the quarterfinal 11 - 9, 13 - 11, 11 - 3 to secure a place in the last four. However, Manav Thakkar exited the men s singles in the round of 32 after losing 0 - 3 to seventh seed Alexis Lebrun of France. In women s doubles, Diya Chitale and Yashaswini Ghorpade suffered a narrow 2 - 3 defeat to China s Gao Yuxin and Xiang Junlin in the round of 16.",
+        "image": null,
+        "topic": "Sports & Trophies",
+        "subtopic": "Important Days, Orgs & Static Facts",
+        "conceptTested": "Current affairs related to major international sports achievements and tournaments.",
+        "tags": {
+          "topic": "Sports & Trophies",
+          "subtopic": "Important Days, Orgs & Static Facts",
+          "conceptTested": "Current affairs related to major international sports achievements and tournaments.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_21c7c6c209",
+        "q_num": 176,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "A",
+        "userTime": "00:05",
+        "avgTime": "00:24",
+        "question": "Identify the correct statement(s).\n\nI. The Committee on Space Research (COSPAR) Vikram Sarabhai Medal for 2026 was awarded to Annapurni Subramaniam in August 2026.\n\nII. She is the first Indian to win the award.",
+        "options": {
+          "a": "I only",
+          "b": "II only",
+          "c": "Both I and II",
+          "d": "Neither I nor II"
+        },
+        "answer": "a",
+        "solution": "Prof. Subramaniam is the fourth Indian to win the award after U.R. Rao (1996), Gurbax Singh Lakhina (2014), and Anil Bhardwaj (2024). She is the first Indian woman to win the award.\n\nThe Committee on Space Research (COSPAR) Vikram Sarabhai Medal for 2026 was awarded to Annapurni Subramaniam, Director, Indian Institute of Astrophysics (IIA), in recognition of her contributions to space research in developing countries. The medal is awarded jointly by the Indian Space Research Organisation (ISRO) and COSPAR every two years in honour of Vikram Sarabhai who is considered the father of the Indian space programme. The award recognises her work on stellar populations, blue straggler stars, UVIT/AstroSat, future telescopes, and Hanle Dark Sky Reserve (HDSR). She received the award at the 46th COSPAR General Assembly in Florence, Italy. The COSPAR was established in 1958 by the International Council for Scientific Unions (ICSU) and is headquartered in Paris, France. The COSPAR Vikram Sarabhai Medal has been awarded since 1990, jointly with ISRO. Prof. Subramaniam is the fourth Indian to win the award after U.R. Rao (1996), Gurbax Singh Lakhina (2014), and Anil Bhardwaj (2024). She is the first Indian woman to win the award.",
+        "image": null,
+        "topic": "Awards & Honours",
+        "subtopic": "National & International Awards",
+        "conceptTested": "Current affairs regarding national and international scientific awards and recognitions.",
+        "tags": {
+          "topic": "Awards & Honours",
+          "subtopic": "National & International Awards",
+          "conceptTested": "Current affairs regarding national and international scientific awards and recognitions.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_396fa786f2",
+        "q_num": 177,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "C",
+        "userTime": "00:06",
+        "avgTime": "00:27",
+        "question": "Consider the following statements regarding the export of Geographical Indication (GI)-tagged Tezpur litchi, in June 2026:\n\ni) Assam flagged off its first export shipment of Geographical Indication (GI)-tagged Tezpur litchi to Dubai and Singapore.\n\nii) The Agricultural and Processed Food Products Export Development Authority (APEDA), which supported the consignment, is a statutory body under the Ministry of Commerce and Industry.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+          "a": "Only\nStatement i",
+          "b": "Only\nStatement ii",
+          "c": "Both\nStatement i and\nStatement ii",
+          "d": "Neither\nStatement i nor\nStatement ii"
+        },
+        "answer": "c",
+        "solution": "Statement i is correct\n\nIn June 2026, Assam flagged off its first international export shipments of Geographical Indication (GI) - tagged Tezpur litchi to Dubai and Singapore.\n\nThe exports marked a significant milestone in promoting Assam's premium horticultural produce in global markets.\n\nStatement ii is correct\n\nThe Agricultural and Processed Food Products Export Development Authority (APEDA) facilitated the export consignment.\n\nAPEDA is a statutory body established under the APEDA Act, 1985, and functions under the Ministry of Commerce and Industry, Government of India.",
+        "image": null,
+        "topic": "Government Schemes & Policies",
+        "subtopic": "Government Schemes & Policies",
+        "conceptTested": "Current affairs regarding GI-tagged products export initiatives and statutory export development authorities in India.",
+        "tags": {
+          "topic": "Government Schemes & Policies",
+          "subtopic": "Government Schemes & Policies",
+          "conceptTested": "Current affairs regarding GI-tagged products export initiatives and statutory export development authorities in India.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_d89a6f190d",
+        "q_num": 178,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "D",
+        "userTime": "00:14",
+        "avgTime": "00:34",
+        "question": "Regarding the legal protection and ecological status of the Malabar Civet (Viverra civettina) in India, consider the following statements:\nStatement 1: The Malabar Civet is protected under Schedule I of the Wildlife (Protection) Act, 1972.\nStatement 2: This species is endemic to the Western Ghats of India and is classified as Critically Endangered on the IUCN Red List.\nStatement 3: The classification under Schedule I provides the Malabar Civet with the highest level of legal protection in India, attracting the stringent penalties for poaching and trade similar to those for the Bengal Tiger.\n\nWhich of the statements given above are correct?",
+        "options": {
+          "a": "Only\nStatement 1 and\nStatement 2",
+          "b": "Only\nStatement 2 and\nStatement 3",
+          "c": "Only\nStatement 1 and\nStatement 3",
+          "d": "Statement 1,\nStatement 2, and\nStatement 3"
+        },
+        "answer": "d",
+        "solution": "Statement 1 is correct: The Malabar Civet (also known as the Malabar large - spotted civet) is listed under Schedule I of the Wildlife (Protection) Act, 1972, granting it absolute legal protection in India.\nStatement 2 is correct: The species is endemic to the Western Ghats region of southern India (found primarily in lowland moist evergreen forests and riparian zones). It is one of India's rarest mammals and is classified as Critically Endangered (CR) on the IUCN Red List due to extreme habitat loss, fragmentation, and hunting.\nStatement 3 is correct: Inclusion in Schedule I of the Wildlife (Protection) Act, 1972 confers the highest degree of legal protection under Indian law. Offences/poaching involving Schedule I species attract the maximum statutory penalties and imprisonment terms, identical to the legal safeguards provided to flagship species like the Tiger or Asian Elephant.",
+        "image": null,
+        "topic": "National Parks & Environment",
+        "subtopic": "Wildlife Conservation Status",
+        "conceptTested": "Legal status under Wildlife Protection Act 1972 and IUCN Red List classification of endemic Indian fauna.",
+        "tags": {
+          "topic": "National Parks & Environment",
+          "subtopic": "Wildlife Conservation Status",
+          "conceptTested": "Legal status under Wildlife Protection Act 1972 and IUCN Red List classification of endemic Indian fauna.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_39d4332766",
+        "q_num": 179,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "C",
+        "userTime": "00:02",
+        "avgTime": "00:37",
+        "question": "Given below are two statements, one labeled as Assertion (A) and the other as Reason (R):\n\nAssertion (A): NASA's Europa Clipper spacecraft was designed with the largest solar array wings ever built by NASA for an interplanetary mission, rather than utilizing Radioisotope Thermoelectric Generators (RTGs).\n\nReason (R): At Jupiter's orbital distance, solar radiation is completely absent, making solar panels inoperable and forcing deep-space probes to rely on specialized thermal reflection mirrors instead.\n\nIn light of the above statements, choose the correct answer from the options given below:",
+        "options": {
+          "a": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "b": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+          "c": "(A) is true, but (R) is false.",
+          "d": "Both (A) and (R) are false."
+        },
+        "answer": "c",
+        "solution": "Assertion (A) is true: NASA's Europa Clipper mission features massive solar panel arrays extending over 30.5 meters (100 feet) end - to - end to capture sufficient sunlight at Jupiter's orbit. It is indeed the largest spacecraft NASA has ever developed for a planetary exploration mission.\nReason (R) is false: Solar radiation is not absent at Jupiter's distance; it is merely reduced to about $3\\% - 4\\%$ of the sunlight received at Earth (as intensity falls off with the square of the distance, $I \\propto r^{-2}$). Modern, high - efficiency solar cell technologies allow solar panels to generate sufficient electricity in this low - intensity, low - temperature environment, eliminating the strict reliance on RTGs without needing hypothetical thermal reflection mirrors.",
+        "image": null,
+        "topic": "National & International Current Affairs",
+        "subtopic": "Government Schemes & Policies",
+        "conceptTested": "Space mission architecture, spacecraft power systems, and orbital solar radiation intensity",
+        "tags": {
+          "topic": "National & International Current Affairs",
+          "subtopic": "Government Schemes & Policies",
+          "conceptTested": "Space mission architecture, spacecraft power systems, and orbital solar radiation intensity",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_fc3f138418",
+        "q_num": 180,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Unattempted",
+        "chosenOption": "N/A",
+        "correctOption": "A",
+        "userTime": "00:05",
+        "avgTime": "00:57",
+        "question": "Consider the following statements about Light and Optics:\n\n1) A convex lens is thicker in the middle and converges parallel rays of light to a real focal point - it is used in magnifying glasses, cameras, and to correct Hypermetropia (long-sightedness).\n\n2) A concave lens is thinner in the middle and diverges parallel rays of light - the image formed is always virtual, erect, and diminished, and it is used to correct Myopia (short-sightedness).\n\n3) Dispersion of light through a prism occurs because different colours (wavelengths) of light travel at different speeds in the glass medium and thus refract at different angles - Violet light bends the most and Red light bends the least.\n\n4) The critical angle for total internal reflection in glass is the same for all colours of light - dispersion does not affect the critical angle since all wavelengths travel at the same speed inside a glass prism.\n\nWhich of the statements given above are correct?",
+        "options": {
+          "a": "1, 2 and 3 only",
+          "b": "2, 3 and 4 only",
+          "c": "1, 2 and 4 only",
+          "d": "1, 2, 3 and 4"
+        },
+        "answer": "a",
+        "solution": "Statement 1 is correct: Convex lenses converge light and form real images (except when the object is within the focal length). Hypermetropia (near objects appear blurry) is corrected with convex lenses.\nStatement 2 is correct: Concave lenses always produce virtual, erect, diminished images regardless of object position. Myopia (distant objects appear blurry) is corrected with concave lenses.\nStatement 3 is correct: Dispersion occurs because the refractive index of glass varies with wavelength. Violet light (shortest wavelength) has the highest refractive index in glass \\rightarrow bends most. Red light (longest wavelength) bends least. This is why white light splits into VIBGYOR through a prism.\nStatement 4 is incorrect: Because different colours have different refractive indices in glass, they also have different critical angles. Violet light, having a higher refractive index, has a smaller critical angle than red light. Dispersion absolutely affects the critical angle - statement 4 contradicts the well - established principle of chromatic dispersion.\nFurther insights: Rainbow formation is a natural example of dispersion combined with internal reflection. Sunlight enters spherical raindrops, undergoes refraction, total internal reflection inside the drop, and exits with dispersion - the primary rainbow shows red on the outside ($42^{\\circ}$) and violet on the inside ($40^{\\circ}$).",
+        "image": null,
+        "topic": "Physics",
+        "subtopic": "Cell Biology & Plant Physiology",
+        "conceptTested": "Properties of lenses, chromatic dispersion, refractive index dependence on wavelength, and critical angle",
+        "tags": {
+          "topic": "Physics",
+          "subtopic": "Cell Biology & Plant Physiology",
+          "conceptTested": "Properties of lenses, chromatic dispersion, refractive index dependence on wavelength, and critical angle",
+          "difficulty": "medium"
+        }
       }
     ]
   },
@@ -14176,6 +14400,262 @@
           "topic": "Biology",
           "subtopic": "Cell Biology & Plant Physiology",
           "conceptTested": "Cellular respiration pathways: aerobic respiration yields high ATP (30-32), whereas anaerobic lactic acid fermentation yields only 2 ATP per glucose.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_ea38f0f66f",
+        "q_num": 277,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "C",
+        "correctOption": "A",
+        "userTime": "00:08",
+        "avgTime": "00:20",
+        "question": "With reference to economic planning in India, consider the following statements regarding Five-Year Plans:\n\ni) India launched its First Five-Year Plan in 1951 to begin its era of planned economic development.\n\nii) A total of thirteen Five-Year Plans were implemented before the planning model was discontinued.\n\nWhich of the statements given above is/are correct?",
+        "options": {
+          "a": "Only i",
+          "b": "Only ii",
+          "c": "Both i and ii",
+          "d": "Neither i nor ii"
+        },
+        "answer": "a",
+        "solution": "Statement (i) is correct\n\nIndia's First Five - Year Plan was launched in 1951 under the Planning Commission.\n\nIt focused primarily on agriculture, irrigation, food security, and rehabilitation in the post - independence period, marking the beginning of planned economic development in the country.\n\nStatement (ii) is incorrect\n\nIndia implemented a total of twelve Five - Year Plans, not thirteen.\n\nThe Twelfth Five - Year Plan (2012 - 2017) was the last, after which the Planning Commission was replaced by NITI Aayog in 2015, and the Five - Year Plan model was discontinued.",
+        "image": null,
+        "topic": "Macroeconomics & National Income",
+        "subtopic": "National Income & Five Year Plans",
+        "conceptTested": "Chronology and history of India's Five-Year Plans and the Planning Commission / NITI Aayog transition.",
+        "tags": {
+          "topic": "Macroeconomics & National Income",
+          "subtopic": "National Income & Five Year Plans",
+          "conceptTested": "Chronology and history of India's Five-Year Plans and the Planning Commission / NITI Aayog transition.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_1d3c378c39",
+        "q_num": 278,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "B",
+        "userTime": "00:12",
+        "avgTime": "00:22",
+        "question": "The traditional folk performance art known as Dumhal is a vibrant, celebratory dance form executed on special occasions by the men of the Wattal tribal community. This local dance form is indigenous to which of the following regions of India?",
+        "options": {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "c": "Ladakh",
+          "d": "Uttarakhand"
+        },
+        "answer": "b",
+        "solution": "Dumhal is a highly specialized, local folk dance performed by the men of the Wattal tribe in Jammu and Kashmir. The dancers wear long, colorful robes along with tall, conical caps studded with beads and shells. The performance begins with a ceremonial procession where the dancers plant a large banner or wooden pole into the ground, around which the entire group leaps, drums, and sings in a synchronized circle.",
+        "image": null,
+        "topic": "Folk & Classical Dances",
+        "subtopic": "Classical & Folk Dances",
+        "conceptTested": "Identification of indigenous tribal folk dances and their regional association in India.",
+        "tags": {
+          "topic": "Folk & Classical Dances",
+          "subtopic": "Classical & Folk Dances",
+          "conceptTested": "Identification of indigenous tribal folk dances and their regional association in India.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_5aa17ec427",
+        "q_num": 279,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "C",
+        "userTime": "00:13",
+        "avgTime": "00:27",
+        "question": "In 1991, India had faced an economic crisis. It is related to which one of the following issues?",
+        "options": {
+          "a": "Capital account crisis",
+          "b": "Crash of stock market",
+          "c": "External debt",
+          "d": "Internal debt"
+        },
+        "answer": "c",
+        "solution": "In 1991, India met with an economic crisis relating to its external debt - the government was not able to make repayments on its borrowings from abroad; foreign exchange reserves, which we generally maintain to import petrol and other important items, dropped to levels that were not sufficient for even a fortnight. The crisis was further compounded by rising prices of essential goods.",
+        "image": null,
+        "topic": "Macroeconomics & National Income",
+        "subtopic": "General Economics & Finance",
+        "conceptTested": "Causes and macroeconomic indicators of the 1991 Indian Balance of Payments and external debt crisis.",
+        "tags": {
+          "topic": "Macroeconomics & National Income",
+          "subtopic": "General Economics & Finance",
+          "conceptTested": "Causes and macroeconomic indicators of the 1991 Indian Balance of Payments and external debt crisis.",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_63a3decd9d",
+        "q_num": 280,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "B",
+        "userTime": "00:11",
+        "avgTime": "00:34",
+        "question": "Read the following statements and choose the correct option:\n\nAssertion (A): The UNESCO Representative List of the Intangible Cultural Heritage of Humanity includes Eastern India's Chhau Dance, which features stylized movements, martial arts techniques, and expressive masks.\n\nReason (R): Chhau Dance is traditionally performed during the spring festival of Chaitra Parva to honor Shiva, using epic narratives from the Ramayana and Mahabharata.",
+        "options": {
+          "a": "Both A and R are true, and R is the correct explanation of A.",
+          "b": "Both A and R are true, but R is not the correct explanation of A.",
+          "c": "A is true, but R is false.",
+          "d": "A is false, but R is true."
+        },
+        "answer": "b",
+        "solution": "Assertion (A) is true: Chhau dance was inscribed on UNESCO's Intangible Cultural Heritage list in 2010, recognizing its unique blend of martial arts and dance.\nReason (R) is true: The dance is traditionally tied to the Chaitra Parva festival and portrays epic mythological battles. However, its connection to the festival is not the sole reason UNESCO inscribed it; its cultural value, community role, and distinct stylistic schools are what earned it the recognition.\nFurther insights: Chhau is practiced across three distinct regional schools: Seraikella (Jharkhand), Mayurbhanj (Odisha - which does not use masks), and Purulia (West Bengal).",
+        "image": null,
+        "topic": "Folk & Classical Dances",
+        "subtopic": "Classical & Folk Dances",
+        "conceptTested": "Characteristics, regional schools, and UNESCO recognition of Chhau dance",
+        "tags": {
+          "topic": "Folk & Classical Dances",
+          "subtopic": "Classical & Folk Dances",
+          "conceptTested": "Characteristics, regional schools, and UNESCO recognition of Chhau dance",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_ffe96faf6b",
+        "q_num": 281,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "D",
+        "correctOption": "B",
+        "userTime": "00:37",
+        "avgTime": "00:31",
+        "question": "While traveling in a train, one of the travellers started speaking about valuing and preserving the rich heritage of our composite culture.\n\nWhich of the following Articles mentions the fundamental duties in relation to such circumstances?",
+        "options": {
+          "a": "Article 51A(d)",
+          "b": "Article 51A(f)",
+          "c": "Article 51A(i)",
+          "d": "Article 51A(k)"
+        },
+        "answer": "b",
+        "solution": "Some of the Fundamental duties: 51A. It shall be the duty of every citizen of India- (a) to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;\n\n(b) to cherish and follow the noble ideals which inspired our national struggle for freedom;\n\n(c) to uphold and protect the sovereignty, unity and integrity of India;\n\n(d) to defend the country and render national service when called upon to do so;\n\n(e) to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;\n\n(f) to value and preserve the rich heritage of our composite culture;",
+        "image": null,
+        "topic": "Indian Polity & Constitution",
+        "subtopic": "Preamble, Schedules & Amendments",
+        "conceptTested": "Article 51A provisions regarding Fundamental Duties in the Indian Constitution",
+        "tags": {
+          "topic": "Indian Polity & Constitution",
+          "subtopic": "Preamble, Schedules & Amendments",
+          "conceptTested": "Article 51A provisions regarding Fundamental Duties in the Indian Constitution",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_caa45f906d",
+        "q_num": 282,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "B",
+        "userTime": "00:17",
+        "avgTime": "00:44",
+        "question": "Which of the following conditions apply to members of any political party to become disqualified?\n\nI. If a member doesn't voluntarily give up the membership of such political party.\n\nII. If a member votes contrary to any direction of the party.\n\nSelect the correct answer using the codes given below.",
+        "options": {
+          "a": "I only",
+          "b": "II only",
+          "c": "Both I and II",
+          "d": "Neither I nor II"
+        },
+        "answer": "b",
+        "solution": "Statement I is incorrect.\nStatement II is correct.\n\nThe Tenth Schedule contains the following provisions with respect to the disqualification of members of Parliament and the state legislatures on the ground of defection. A member elected on a party ticket should continue in the party and obey the party directions.\n\nA member of a House belonging to any political party becomes disqualified for being a member of the House: (a) if he voluntarily gives up his membership of such political party; or\n\n(b) if he votes or abstains from voting in such House contrary to any direction issued by his political party without obtaining prior permission of such party and such act has not been condoned by the party within 15 days.",
+        "image": null,
+        "topic": "Indian Polity & Constitution",
+        "subtopic": "Parliament & State Legislatures",
+        "conceptTested": "Tenth Schedule Anti-Defection Law provisions and disqualification grounds for legislators",
+        "tags": {
+          "topic": "Indian Polity & Constitution",
+          "subtopic": "Parliament & State Legislatures",
+          "conceptTested": "Tenth Schedule Anti-Defection Law provisions and disqualification grounds for legislators",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_d4be177a6d",
+        "q_num": 283,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "B",
+        "correctOption": "A",
+        "userTime": "00:08",
+        "avgTime": "00:27",
+        "question": "Which of the following best describes the 'Vijay Hazare Trophy' in Indian domestic cricket?",
+        "options": {
+          "a": "It is a List A (50-over) domestic cricket tournament contested among teams representing BCCI member state and regional associations, named in honour of former Indian cricket captain Vijay Hazare.",
+          "b": "It is India's premier first-class (multi-day) domestic cricket championship contested among state teams, serving as the primary pathway for Test team selection.",
+          "c": "It is a Twenty20 domestic league in which franchise-owned teams, rather than state associations, compete for a city-based trophy each season.",
+          "d": "It is an annual award conferred on the most successful domestic bowler across all formats of Indian cricket during a given season."
+        },
+        "answer": "a",
+        "solution": "The Vijay Hazare Trophy is a List A (50 - overs) domestic limited - overs cricket tournament in India, contested among teams representing BCCI member associations, named in honour of the legendary former Indian captain and batsman Vijay Hazare.\n\nIndia's premier first - class tournament is the Ranji Trophy, while its domestic Twenty20 tournament is the Syed Mushtaq Ali Trophy together with the Vijay Hazare Trophy, these form the three principal formats of India's domestic cricket structure.",
+        "image": null,
+        "topic": "Sports & Trophies",
+        "subtopic": "Sports, Cups & Trophies",
+        "conceptTested": "Knowledge of major Indian domestic cricket trophies and their formats",
+        "tags": {
+          "topic": "Sports & Trophies",
+          "subtopic": "Sports, Cups & Trophies",
+          "conceptTested": "Knowledge of major Indian domestic cricket trophies and their formats",
+          "difficulty": "medium"
+        }
+      },
+      {
+        "id": "gene_07587d7068",
+        "q_num": 284,
+        "mockId": "mock_1793545350977_f4tko",
+        "testId": "mock_1793545350977_f4tko",
+        "testName": "SSC CGL 2026 Tier II Live Test",
+        "platform": "Oliveboard",
+        "status": "Incorrect",
+        "chosenOption": "A",
+        "correctOption": "B",
+        "userTime": "00:16",
+        "avgTime": "00:25",
+        "question": "Which of the following best describes the overall climate of India?",
+        "options": {
+          "a": "Tropical Wet and Evergreen Climate",
+          "b": "Tropical Monsoon Climate",
+          "c": "Humid Subtropical Climate",
+          "d": "Tropical Savanna Climate"
+        },
+        "answer": "b",
+        "solution": "India is broadly described as having a Tropical Monsoon Climate.\n\nThis climate is characterized by seasonal reversal of winds, distinct wet and dry seasons, and rainfall that is largely influenced by the southwest and northeast monsoons.\n\nAlthough India has diverse regional climates due to variations in relief and latitude, the overall climate of the country is classified as tropical monsoon.",
+        "image": null,
+        "topic": "Indian Climate & Soil",
+        "subtopic": "Monsoon Climate",
+        "conceptTested": "Classification of India's overall climate type and seasonal characteristics",
+        "tags": {
+          "topic": "Indian Climate & Soil",
+          "subtopic": "Monsoon Climate",
+          "conceptTested": "Classification of India's overall climate type and seasonal characteristics",
           "difficulty": "medium"
         }
       }
