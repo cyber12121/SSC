@@ -69,21 +69,20 @@ export const safeStorage = {
   },
 
   clearStaleTemporaryCaches(): void {
-    if (!localStorageAvailable) {
-      memStore.clear();
-      return;
+    for (const key of memStore.keys()) {
+      if (key.startsWith('temp_') || key.includes('_cache_backup_')) memStore.delete(key);
     }
+    if (!localStorageAvailable) return;
     try {
       const keysToRemove: string[] = [];
       const len = window.localStorage.length;
       for (let i = 0; i < len; i++) {
         const k = window.localStorage.key(i);
-        if (k && (k.startsWith('temp_') || k.startsWith('offline_results_') || k.includes('_cache_backup_'))) {
+        if (k && (k.startsWith('temp_') || k.includes('_cache_backup_'))) {
           keysToRemove.push(k);
         }
       }
       keysToRemove.forEach(k => window.localStorage.removeItem(k));
-      memStore.clear();
     } catch {}
   },
 
@@ -99,7 +98,7 @@ export const safeStorage = {
         if (!k) continue;
 
         // Strip obsolete temporary and backup keys
-        if (k.startsWith('temp_') || k.startsWith('offline_results_') || k.includes('_cache_backup_') || k.startsWith('test_')) {
+        if (k.startsWith('temp_') || k.includes('_cache_backup_') || k.startsWith('test_')) {
           keysToRemove.push(k);
           continue;
         }
@@ -138,6 +137,10 @@ export const safeStorage = {
       if (mockQuestionKeys.length > maxRecentMocks) {
         const excess = mockQuestionKeys.slice(maxRecentMocks);
         for (const exKey of excess) {
+          const mockId = exKey.slice('cgl_mock_questions_'.length);
+          const questions = JSON.parse(window.localStorage.getItem(exKey) || '[]');
+          if (window.localStorage.getItem('cgl_rca_' + mockId) ||
+              (Array.isArray(questions) && questions.some(q => q?.rca?.tag || q?.rcaClassification?.tag))) continue;
           window.localStorage.removeItem(exKey);
         }
       }

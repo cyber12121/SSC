@@ -1,3 +1,4 @@
+import { rcaCacheKey } from '../utils/rcaPersistence';
 import React, { useState, useEffect, useMemo } from 'react';
 import { db, auth } from '../firebase';
 import { collection, getDocs, deleteDoc, doc } from 'firebase/firestore';
@@ -518,7 +519,7 @@ export const BotMistakesPage: React.FC<BotMistakesPageProps> = ({
     // Pre-load global RCA store to rehydrate any missing solutions
     let globalRcaMap: Record<string, any> = {};
     try {
-      const rawStore = safeStorage.getItem('cgl_rca_global_store');
+      const rawStore = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
       if (rawStore) globalRcaMap = JSON.parse(rawStore);
     } catch {}
 

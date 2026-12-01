@@ -32,6 +32,14 @@ service cloud.firestore {
       allow update, delete: if isAuthenticated() && resource.data.createdBy == request.auth.uid;
     }
 
+    // Private RCA backup, including older account-level backups
+    match /user_rca/{userId} {
+      allow read, write: if isOwner(userId);
+      match /tags/{tagId} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+
     // Results Collection (Allows in-place updates for RCA classifications & silly mistake tags)
     match /results/{resultId} {
       allow read, update, delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
@@ -76,8 +84,8 @@ service cloud.firestore {
     }
 
     // User Mistakes Collection (Permanent Cloud Mistake Notebook)
-    match /user_mistakes_{userId}/{docId} {
-      allow read, write, delete: if isAuthenticated() && request.auth.uid == userId;
+    match /{notebook}/{docId} {
+      allow read, write: if isAuthenticated() && notebook == 'user_mistakes_' + request.auth.uid;
     }
 
     match /users/{userId}/mistakes/{mistakeId} {

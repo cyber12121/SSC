@@ -1,3 +1,4 @@
+import { RcaBackup } from './RcaBackup';
 import React, { useState, useMemo, useEffect } from 'react';
 import {
   Sparkles,
@@ -252,6 +253,8 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
             <strong className="text-indigo-600 font-semibold">{scopeLabel}</strong>
           </span>
         </div>
+
+        <RcaBackup recovery />
 
         {/* Right Toggle & Launch Buttons */}
         <div className="flex flex-wrap items-center gap-2 w-full xl:w-auto justify-start xl:justify-end">

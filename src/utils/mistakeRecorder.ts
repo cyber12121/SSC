@@ -1,3 +1,4 @@
+import { rcaCacheKey } from './rcaPersistence';
 import { Question, QuestionProgress, QuizResult } from '../types';
 import { safeStorage } from './safeStorage';
 import { db, auth } from '../firebase';
@@ -483,7 +484,7 @@ export async function autoRecoverMistakesFromStorage(
 ): Promise<RecordedMistake[]> {
   let globalRcaMap: Record<string, any> = {};
   try {
-    const rawRca = safeStorage.getItem('cgl_rca_global_store');
+    const rawRca = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
     if (rawRca) globalRcaMap = JSON.parse(rawRca);
   } catch {}
 

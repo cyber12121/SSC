@@ -1,3 +1,5 @@
+import { rcaCacheKey } from './rcaPersistence';
+import { safeStorage } from './safeStorage';
 import { MockScoreReport } from '../types/mockScore';
 import { normalizeTopicTitle } from './topicDetector';
 import { normalizeSubtopic } from './subtopicNormalizer';
@@ -339,7 +341,7 @@ ${marksRecovery.join('\n')}
   // Ingest RCA Classification Data & Silly Mistake Logs
   try {
     if (typeof window !== 'undefined') {
-      const rcaRaw = window.localStorage?.getItem('cgl_rca_global_store');
+      const rcaRaw = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
       if (rcaRaw) {
         const rcaStore = JSON.parse(rcaRaw);
         const entries = Object.values(rcaStore) as any[];

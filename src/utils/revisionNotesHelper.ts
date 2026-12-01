@@ -1,3 +1,4 @@
+import { rcaCacheKey } from './rcaPersistence';
 import { safeStorage } from './safeStorage';
 
 export interface RevisionNoteItem {
@@ -185,7 +186,7 @@ export function getAllSillyNotebookItems(): SillyNotebookItem[] {
 
   // 2. Harvest from global RCA store if not already present
   try {
-    const rawRca = safeStorage.getItem('cgl_rca_global_store');
+    const rawRca = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
     if (rawRca) {
       const rcaMap = JSON.parse(rawRca);
       Object.entries(rcaMap).forEach(([k, val]: [string, any]) => {

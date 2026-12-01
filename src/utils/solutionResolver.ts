@@ -1,3 +1,4 @@
+import { rcaCacheKey } from './rcaPersistence';
 import { safeStorage } from './safeStorage';
 import { getCachedData } from './cache';
 import { SubjectData, Chapter, Question } from '../types';
@@ -113,7 +114,7 @@ export async function initSolutionResolver(): Promise<void> {
 
       // 4. Index from global RCA store (if solutions were stored)
       try {
-        const rawRca = safeStorage.getItem('cgl_rca_global_store');
+        const rawRca = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
         if (rawRca) {
           const rcaMap = JSON.parse(rawRca);
           Object.entries(rcaMap).forEach(([k, v]: [string, any]) => {

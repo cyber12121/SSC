@@ -455,10 +455,15 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
         existing.options = q.options;
       }
       // Merge RCA tag: prioritize user classification if available
-      if (qRca) {
-        existing.rca = qRca;
-        existing.rcaClassification = qRca;
-      }
+      const incoming = qRca && (!existing.rca ||
+        (Date.parse(qRca.classifiedAt) || 0) >= (Date.parse(existing.rca.classifiedAt) || 0))
+        ? qRca : existing.rca;
+      // An explicit account edit (including a clear) takes precedence over imported tags.
+      const merged = findQuestionRca({ ...existing, rca: incoming }, globalRcaStore);
+      existing.rca = merged;
+      existing.rcaClassification = merged;
+      existing.sillyMistakeNote = merged?.sillyMistakeNote;
+
       if (!existing.testName && rawTestName) {
         existing.testName = rawTestName;
         existing.sourceType = sourceType;
@@ -542,18 +547,8 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
       chItem.wrongQuestions.push(enrichedQuestion);
     }
 
-    const effectiveTag = (qRca?.tag as any) === 'A' ? 'S' : qRca?.tag;
-    const tagKey: RCATagType | 'unclassified' = (effectiveTag && ['C', 'S', 'T', 'G'].includes(effectiveTag))
-      ? (effectiveTag as RCATagType)
-      : 'unclassified';
-
-    chItem.rcaCounts![tagKey]++;
-    chItem.rcaQuestions![tagKey].push(enrichedQuestion);
-
     // ── Update Subject-Level RCA Data ──
-    subjectRcaData[subject].totals[tagKey]++;
-    subjectRcaData[subject].questionsByTag[tagKey].push(enrichedQuestion);
-    overallRcaTotals[tagKey]++;
+
 
     // ── Update Heatmap Group Data ──
     heatmapSubjectGroups[subject].totalErrors++;
@@ -565,7 +560,7 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
     } else {
       heatmapSubjectGroups[subject].totalSpeed++;
     }
-    heatmapSubjectGroups[subject].rcaTotals[tagKey]++;
+
   };
 
   // 1. Ingest bundled mock questions (mock_questions/*.json) FIRST so authoritative formatted questions and solutions take precedence
@@ -589,6 +584,24 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
     const sub = normalizeSubjectName(q.subject || q.section);
     processQuestion(q, sub, 'full_mock');
   });
+
+  for (const question of processedQuestions.values()) {
+    const { subject, topic } = question;
+    const chItem = clubbedChapterMaps[subject][topic];
+    const effectiveTag = (question.rca?.tag as any) === 'A' ? 'S' : question.rca?.tag;
+    const tagKey: RCATagType | 'unclassified' = (effectiveTag && ['C', 'S', 'T', 'G'].includes(effectiveTag))
+      ? (effectiveTag as RCATagType)
+      : 'unclassified';
+
+    question.rcaTag = tagKey;
+    chItem.rcaCounts![tagKey]++;
+    chItem.rcaQuestions![tagKey].push(question);
+
+    subjectRcaData[subject].totals[tagKey]++;
+    subjectRcaData[subject].questionsByTag[tagKey].push(question);
+    overallRcaTotals[tagKey]++;
+    heatmapSubjectGroups[subject].rcaTotals[tagKey]++;
+  }
 
   // Sort and assemble clubbedChapters per subject
   const clubbedChapters: Record<string, MockChapterModalData[]> = {};

@@ -181,3 +181,15 @@ export const purgeBloatedIdbSubjectData = async (): Promise<void> => {
 
 
 
+
+export async function getIdbKeys(prefix: string): Promise<string[]> {
+  const db = await getDB();
+  if (!db) return [];
+  return new Promise(resolve => {
+    try {
+      const request = db.transaction(STORE_NAME).objectStore(STORE_NAME).getAllKeys();
+      request.onsuccess = () => resolve(request.result.filter((k): k is string => typeof k === 'string' && k.startsWith(prefix)));
+      request.onerror = () => resolve([]);
+    } catch { resolve([]); }
+  });
+}

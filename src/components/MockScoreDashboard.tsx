@@ -1,3 +1,5 @@
+import { findQuestionRca } from '../utils/rcaHelper';
+import { rcaCacheKey } from '../utils/rcaPersistence';
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
@@ -1995,9 +1997,9 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
     let rcaMap: Record<string, any> = {};
     let globalRcaMap: Record<string, any> = {};
     try {
-      const savedRca = safeStorage.getItem(`cgl_rca_${report.id}`) || safeStorage.getItem(`cgl_rca_${effectiveId}`) || safeStorage.getItem(`cgl_rca_${report.title}`);
+      const savedRca = safeStorage.getItem(rcaCacheKey(`cgl_rca_${report.id}`)) || safeStorage.getItem(rcaCacheKey(`cgl_rca_${effectiveId}`)) || safeStorage.getItem(rcaCacheKey(`cgl_rca_${report.title}`));
       if (savedRca) rcaMap = JSON.parse(savedRca);
-      const globalRaw = safeStorage.getItem('cgl_rca_global_store');
+      const globalRaw = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
       if (globalRaw) globalRcaMap = JSON.parse(globalRaw);
     } catch {}
 
@@ -2060,9 +2062,8 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
 
       const qId = item.id || `mock_q_${startIndex + idx + 1}_${report.id}`;
       const cleanText = (item.question || item.questionText || item.qText || '').trim().toLowerCase();
-      const strippedText = cleanText ? cleanText.replace(/[\$\\\{\}\_\^\s\.,\-\?!;:'"()\[\]]/g, '') : '';
-      const userSavedRca = rcaMap[idx] || rcaMap[qId] || rcaMap[String(idx + 1)] || globalRcaMap[qId] || (cleanText ? globalRcaMap[cleanText] : undefined) || (strippedText ? globalRcaMap[strippedText] : undefined);
-      const existingRca = userSavedRca || item.rca;
+      const attemptTag = rcaMap[qId] || rcaMap[startIndex + idx];
+      const existingRca = findQuestionRca({ ...item, id: qId, question: cleanText, rca: attemptTag || item.rca }, globalRcaMap);
 
       const rawAvg = item.avgTime || item.avg_time || item.avgTimeSeconds;
       let parsedAvg = 45;

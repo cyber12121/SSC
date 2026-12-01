@@ -1,8 +1,8 @@
 import { RCATagType, RCAClassification, Question } from '../types';
 import { safeStorage } from './safeStorage';
-import { getIdbKey, setIdbKey } from './cache';
-import { db, auth } from '../firebase';
-import { doc, getDoc, setDoc } from 'firebase/firestore';
+import { setIdbKey } from './cache';
+import { getGlobalRcaStore, rcaKeys, recordRca } from './rcaPersistence';
+export { getGlobalRcaStore, syncRcaFromFirestore } from './rcaPersistence';
 import { toLeanQuestionCache } from './questionHelpers';
 
 export const mockQuestionModules = import.meta.glob('../data/mock_questions/*.json');
@@ -310,134 +310,9 @@ export function generatePatternInsight(questions: any[], subFilter?: string): st
   return `Out of your ${total} ${subLabel}s, most slips occurred in ${topTopic || 'calculations'}.`;
 }
 
-export function getGlobalRcaStore(): Record<string, any> {
-  try {
-    const raw = safeStorage.getItem('cgl_rca_global_store');
-    if (!raw) return {};
-    const parsed = JSON.parse(raw);
-    return parsed && typeof parsed === 'object' ? parsed : {};
-  } catch {
-    return {};
-  }
-}
-
 // In-memory cache for bundled mock questions RCA tags
 let bundledRcaCache: Record<string, RCAClassification> | null = null;
 let bundledRcaPromise: Promise<Record<string, RCAClassification>> | null = null;
-let idbHydrated = false;
-
-let rcaSyncTimer: any = null;
-let pendingStoreToSync: Record<string, any> | null = null;
-let isSyncingRca = false;
-
-/**
- * Persists the global RCA classification map to user's Firestore document.
- * Debounced and serialized to adhere to Firestore's 1-write-per-second limit and prevent write stream exhaustion.
- */
-export async function syncRcaToFirestore(globalStore: Record<string, any>): Promise<void> {
-  if (!auth.currentUser) return;
-  pendingStoreToSync = globalStore;
-
-  if (rcaSyncTimer) {
-    clearTimeout(rcaSyncTimer);
-  }
-
-  return new Promise<void>((resolve) => {
-    rcaSyncTimer = setTimeout(async () => {
-      rcaSyncTimer = null;
-      if (!auth.currentUser || !pendingStoreToSync || isSyncingRca) {
-        resolve();
-        return;
-      }
-      isSyncingRca = true;
-      try {
-        const storeToSave = pendingStoreToSync;
-        pendingStoreToSync = null;
-        const userDocRef = doc(db, 'user_rca', auth.currentUser.uid);
-        const sanitized = JSON.parse(JSON.stringify(storeToSave));
-        await setDoc(userDocRef, { store: sanitized, updatedAt: new Date().toISOString() }, { merge: true });
-      } catch (err: any) {
-        console.warn('[rcaHelper] Firestore sync warning:', err?.message || err);
-      } finally {
-        isSyncingRca = false;
-        if (pendingStoreToSync) {
-          syncRcaToFirestore(pendingStoreToSync);
-        }
-        resolve();
-      }
-    }, 1500);
-  });
-}
-
-let firestoreSynced = false;
-let firestoreSyncPromise: Promise<Record<string, any>> | null = null;
-
-/**
- * Pulls user RCA classifications from Firestore and merges with local store.
- * Guaranteed to execute at most once per session or auth change.
- */
-export async function syncRcaFromFirestore(): Promise<Record<string, any>> {
-  if (!auth.currentUser) return getGlobalRcaStore();
-  if (firestoreSynced) return getGlobalRcaStore();
-  if (firestoreSyncPromise) return firestoreSyncPromise;
-
-  firestoreSyncPromise = (async () => {
-    try {
-      const userDocRef = doc(db, 'user_rca', auth.currentUser!.uid);
-      const snap = await getDoc(userDocRef);
-      firestoreSynced = true;
-      if (snap.exists()) {
-        const data = snap.data();
-        const firestoreStore = data?.store;
-        if (firestoreStore && typeof firestoreStore === 'object' && Object.keys(firestoreStore).length > 0) {
-          const current = getGlobalRcaStore();
-          const merged = { ...firestoreStore, ...current };
-          safeStorage.setItem('cgl_rca_global_store', JSON.stringify(merged));
-          setIdbKey('cgl_rca_global_store', merged).catch(() => {});
-          if (typeof window !== 'undefined') {
-            window.dispatchEvent(new CustomEvent('cgl_rca_updated', { detail: { firestoreSynced: true } }));
-          }
-          return merged;
-        }
-      }
-    } catch (err) {
-      console.warn('[rcaHelper] Failed to load RCA from Firestore:', err);
-      firestoreSynced = true;
-    } finally {
-      firestoreSyncPromise = null;
-    }
-    return getGlobalRcaStore();
-  })();
-
-  return firestoreSyncPromise;
-}
-
-/**
- * Hydrates global RCA store from IndexedDB & Firestore if localStorage was cleared or wiped.
- */
-export async function initGlobalRcaStoreFromIdb(): Promise<Record<string, any>> {
-  if (idbHydrated) {
-    return getGlobalRcaStore();
-  }
-  try {
-    const fromIdb = await getIdbKey<Record<string, any>>('cgl_rca_global_store');
-    if (fromIdb && typeof fromIdb === 'object' && Object.keys(fromIdb).length > 0) {
-      const current = getGlobalRcaStore();
-      const merged = { ...fromIdb, ...current };
-      safeStorage.setItem('cgl_rca_global_store', JSON.stringify(merged));
-      idbHydrated = true;
-      if (typeof window !== 'undefined') {
-        window.dispatchEvent(new CustomEvent('cgl_rca_updated', { detail: { hydrated: true } }));
-      }
-      syncRcaFromFirestore().catch(() => {});
-      return merged;
-    }
-  } catch {}
-  idbHydrated = true;
-  syncRcaFromFirestore().catch(() => {});
-  return getGlobalRcaStore();
-}
-
 export async function loadBundledMockRcaMap(): Promise<Record<string, RCAClassification>> {
   if (bundledRcaCache) return bundledRcaCache;
   if (bundledRcaPromise) return bundledRcaPromise;
@@ -463,6 +338,7 @@ export async function loadBundledMockRcaMap(): Promise<Record<string, RCAClassif
       } catch {}
     }
     bundledRcaCache = map;
+    if (typeof window !== 'undefined') window.dispatchEvent(new Event('cgl_rca_updated'));
     return map;
   })();
 
@@ -477,7 +353,8 @@ function normalizeClassification(rca: any): RCAClassification | undefined {
   if (!rca || !rca.tag) return undefined;
   const tag = rca.tag === 'A' ? 'S' : rca.tag;
   if (!['C', 'S', 'T', 'G'].includes(tag)) return undefined;
-  return { ...rca, tag };
+  const { tagName, classifiedAt, subTag, sillyMistakeNote } = rca;
+  return { tag, tagName: tagName || RCA_TAG_CONFIG[tag as RCATagType].label, classifiedAt, subTag, sillyMistakeNote };
 }
 
 export function findQuestionRca(
@@ -489,17 +366,10 @@ export function findQuestionRca(
   const textNorm = (q.question || q.questionText || '').trim().toLowerCase();
   const strippedKey = textNorm ? textNorm.replace(/[\$\\\{\}\_\^\s\.,\-\?!;:'"()\[\]]/g, '') : '';
 
-  // 1. Explicit user classification from globalStore TAKES HIGHEST PRECEDENCE!
-  // This prevents static/bundled defaults from overriding user decisions.
-  if (q.id && store[q.id]?.tag && ['C', 'A', 'S', 'T', 'G'].includes(store[q.id].tag)) {
-    return normalizeClassification(store[q.id]);
-  }
-  if (textNorm && store[textNorm]?.tag && ['C', 'A', 'S', 'T', 'G'].includes(store[textNorm].tag)) {
-    return normalizeClassification(store[textNorm]);
-  }
-  if (strippedKey && store[strippedKey]?.tag && ['C', 'A', 'S', 'T', 'G'].includes(store[strippedKey].tag)) {
-    return normalizeClassification(store[strippedKey]);
-  }
+  const matches = rcaKeys(q.id, textNorm).map(key => store[key]).filter(Boolean);
+  const saved = matches.sort((a, b) => (Date.parse(b.classifiedAt) || 0) - (Date.parse(a.classifiedAt) || 0))[0];
+  if (saved?.cleared) return undefined;
+  if (saved?.tag) return normalizeClassification(saved);
 
   // 2. Question object RCA (from current active attempt in memory)
   if (q.rca && q.rca.tag && ['C', 'A', 'S', 'T', 'G'].includes(q.rca.tag)) {
@@ -507,6 +377,12 @@ export function findQuestionRca(
   }
   if (q.rcaClassification && q.rcaClassification.tag && ['C', 'A', 'S', 'T', 'G'].includes(q.rcaClassification.tag)) {
     return normalizeClassification(q.rcaClassification);
+  }
+
+  if (typeof q.rcaTag === 'string') {
+    const legacy = normalizeClassification({ ...q.rcaClassification, tag: q.rcaTag, tagName: q.rcaTagName,
+      subTag: q.subTag, sillyMistakeNote: q.sillyMistakeNote, classifiedAt: q.classifiedAt });
+    if (legacy) return legacy;
   }
 
   // 3. Fallback to bundled mock map
@@ -528,22 +404,13 @@ export function saveQuestionRca(
   subTag?: string
 ): RCAClassification | undefined {
   try {
-    const globalStore = getGlobalRcaStore();
     const textNorm = (targetQ.question || targetQ.questionText || '').trim().toLowerCase();
     const strippedKey = textNorm ? textNorm.replace(/[\$\\\{\}\_\^\s\.,\-\?!;:'"()\[\]]/g, '') : '';
     const cleanSlug = textNorm ? textNorm.replace(/[^a-z0-9]/g, '').slice(0, 40) : '';
     const qId = targetQ.id || `${targetQ.parentSubject || parentSubject || 'mock'}_${cleanSlug || 'q'}`;
 
     if (!tag) {
-      if (qId) delete globalStore[qId];
-      if (textNorm) delete globalStore[textNorm];
-      if (strippedKey) delete globalStore[strippedKey];
-      safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-      setIdbKey('cgl_rca_global_store', globalStore).catch(() => {});
-      syncRcaToFirestore(globalStore).catch(() => {});
-      if (typeof window !== 'undefined') {
-        window.dispatchEvent(new CustomEvent('cgl_rca_updated', { detail: { qId, textNorm, rca: null } }));
-      }
+      recordRca(qId, textNorm);
       return undefined;
     }
 
@@ -583,12 +450,7 @@ export function saveQuestionRca(
       questionText: (targetQ.question || targetQ.questionText || '').slice(0, 300)
     };
 
-    globalStore[qId] = leanEntry;
-    if (textNorm) globalStore[textNorm] = leanEntry;
-    if (strippedKey) globalStore[strippedKey] = leanEntry;
-    safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-    setIdbKey('cgl_rca_global_store', globalStore).catch(() => {});
-    syncRcaToFirestore(globalStore).catch(() => {});
+    recordRca(qId, textNorm, leanEntry);
 
     // Also update cached mock test if mockId exists (ONLY updating rca metadata, never answers)
     const mId = targetQ.mockId || targetQ.testId;
@@ -612,10 +474,6 @@ export function saveQuestionRca(
           }
         }
       } catch {}
-    }
-
-    if (typeof window !== 'undefined') {
-      window.dispatchEvent(new CustomEvent('cgl_rca_updated', { detail: { qId, textNorm, rca: newRca } }));
     }
 
     return newRca;

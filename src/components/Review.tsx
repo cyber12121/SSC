@@ -45,6 +45,8 @@ import { getLanguageText } from '../utils/formatQuestionText';
 import { resolveSolutionSync } from '../utils/solutionResolver';
 import { saveRevisionNote, getNoteForQuestion, deleteRevisionNote, REVISION_NOTEBOOK_EVENT, RevisionNoteItem } from '../utils/revisionNotesHelper';
 
+import { recordRca, rcaCacheKey, getGlobalRcaStore } from '../utils/rcaPersistence';
+import { RcaBackup } from './rca/RcaBackup';
 import { db, auth } from '../firebase';
 import { collection, addDoc, deleteDoc, doc, setDoc } from 'firebase/firestore';
 import { 
@@ -54,7 +56,7 @@ import {
   matchesSillySubFilter, 
   getSillyPrimaryBadge, 
   generatePatternInsight,
-  syncRcaToFirestore 
+  findQuestionRca
 } from '../utils/rcaHelper';
 
 
@@ -149,49 +151,27 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     result.chapter_title?.toLowerCase().includes('mock')
   );
   const [classifyModeEnabled, setClassifyModeEnabled] = useState<boolean>(true);
-  const [rcaMap, setRcaMap] = useState<Record<number, RCAClassification>>(() => {
+  const readRcaMap = useCallback(() => {
     const map: Record<number, RCAClassification> = {};
-    (result.questionDetails || []).forEach((qd, idx) => {
-      if (qd.rca) map[idx] = qd.rca;
-      else if (qd.question?.rca) map[idx] = qd.question.rca;
+    let attempt: Record<number, RCAClassification> = {};
+    try { attempt = JSON.parse(safeStorage.getItem(rcaCacheKey(`cgl_rca_${result.id}`)) || '{}'); } catch {}
+    const store = getGlobalRcaStore();
+    (result.questionDetails || []).forEach((detail, idx) => {
+      const q = detail.question;
+      if (!q) return;
+      const id = q.id || (result.id ? result.id + '_' + (idx + 1) : 'mock_' + (idx + 1));
+      const tag = findQuestionRca({ ...q, id, rca: attempt[idx] || detail.rca || q.rca }, store);
+      if (tag) map[idx] = tag;
     });
-
-    try {
-      if (typeof window !== 'undefined') {
-        // Only load result.id scoped storage if it matches this specific result attempt
-        if (result.id) {
-          const saved = safeStorage.getItem(`cgl_rca_${result.id}`);
-          if (saved) {
-            const parsed = JSON.parse(saved);
-            Object.assign(map, parsed);
-          }
-        }
-        // Match from global store BY QUESTION ID OR QUESTION TEXT with fast O(1) map
-        const globalRaw = safeStorage.getItem('cgl_rca_global_store');
-        if (globalRaw) {
-          const globalStore = JSON.parse(globalRaw);
-          const textLookup = new Map<string, any>();
-          Object.values(globalStore).forEach((e: any) => {
-            if (e?.questionText) textLookup.set(e.questionText.trim().toLowerCase(), e);
-          });
-          (result.questionDetails || []).forEach((qd, idx) => {
-            if (map[idx]) return;
-            const q = qd.question;
-            const qId = q?.id;
-            const qText = q?.question ? q.question.trim().toLowerCase() : '';
-            if (qId && globalStore[qId]) {
-              map[idx] = globalStore[qId];
-            } else if (qText && globalStore[qText]) {
-              map[idx] = globalStore[qText];
-            } else if (qText && textLookup.has(qText)) {
-              map[idx] = textLookup.get(qText);
-            }
-          });
-        }
-      }
-    } catch {}
     return map;
-  });
+  }, [result]);
+  const [rcaMap, setRcaMap] = useState(readRcaMap);
+  useEffect(() => {
+    const refresh = () => setRcaMap(readRcaMap());
+    refresh();
+    window.addEventListener('cgl_rca_updated', refresh);
+    return () => window.removeEventListener('cgl_rca_updated', refresh);
+  }, [readRcaMap]);
 
   const [activeSillyNote, setActiveSillyNote] = useState<string>('');
   const heavySyncTimerRef = useRef<NodeJS.Timeout | null>(null);
@@ -206,13 +186,13 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
 
   // Sync active silly note when moving between questions
   useEffect(() => {
-    const currentRca = rcaMap[currentIdx] || items[currentIdx]?.rca || items[currentIdx]?.question?.rca;
+    const currentRca = rcaMap[currentIdx];
     if (currentRca && (currentRca.tag === 'S' || (currentRca.tag as any) === 'A')) {
       setActiveSillyNote(currentRca.sillyMistakeNote || '');
     } else {
       setActiveSillyNote('');
     }
-  }, [currentIdx]);
+  }, [currentIdx, rcaMap[currentIdx]?.sillyMistakeNote]);
 
   // Question Note State for Review Mode
   const [showQuestionNoteDrawer, setShowQuestionNoteDrawer] = useState(false);
@@ -233,7 +213,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       setNoteViewMode(foundNote.type === 'tommy_insight' ? 'preview' : 'edit');
     } else {
       setSavedQuestionNote(null);
-      const currentRca = rcaMap[currentIdx] || items[currentIdx]?.rca || items[currentIdx]?.question?.rca;
+      const currentRca = rcaMap[currentIdx];
       setQuestionNoteInput(currentRca?.sillyMistakeNote || '');
       setNoteViewMode('edit');
     }
@@ -312,7 +292,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       unspecified: 0
     };
     items.forEach((it, idx) => {
-      const qRca = rcaMap[idx] || it.rca || it.question?.rca;
+      const qRca = rcaMap[idx];
       if (qRca?.tag === 'S' || (qRca?.tag as any) === 'A') {
         counts.all++;
         const types = getQuestionSillySubTypes({ ...(it.question || it), rca: qRca });
@@ -327,7 +307,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
   const sillyQuestions = useMemo(() => {
     return items
       .filter((it, idx) => {
-        const qRca = rcaMap[idx] || it.rca || it.question?.rca;
+        const qRca = rcaMap[idx];
         return qRca?.tag === 'S' || (qRca?.tag as any) === 'A';
       })
       .map(it => it.question || it);
@@ -345,7 +325,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
   const reviewSillyMistakesList = useMemo(() => {
     return items
       .map((it, idx) => {
-        const qRca = rcaMap[idx] || it.rca || it.question?.rca;
+        const qRca = rcaMap[idx];
         const tag = (qRca?.tag as any) === 'A' ? 'S' : qRca?.tag;
         if (tag !== 'S') return null;
         const q = it.question || it;
@@ -387,26 +367,19 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       if (typeof window === 'undefined') return;
 
       if (result.id) {
-        safeStorage.setItem(`cgl_rca_${result.id}`, JSON.stringify(updatedMap));
+        safeStorage.setItem(rcaCacheKey(`cgl_rca_${result.id}`), JSON.stringify(updatedMap));
       }
       if (result.chapter_title) {
-        safeStorage.setItem(`cgl_rca_${result.chapter_title}`, JSON.stringify(updatedMap));
+        safeStorage.setItem(rcaCacheKey(`cgl_rca_${result.chapter_title}`), JSON.stringify(updatedMap));
       }
-
-      // Update global store for Error Heatmap & Sankalp AI
-      const globalRaw = safeStorage.getItem('cgl_rca_global_store');
-      const globalStore: Record<string, any> = globalRaw ? JSON.parse(globalRaw) : {};
 
       const it = items[targetIdx];
       const q = it?.question || ({} as Question);
       const qId = q.id || (result.id ? `${result.id}_${targetIdx + 1}` : `mock_${targetIdx + 1}`);
       const qTextNorm = q.question ? q.question.trim().toLowerCase() : '';
-      const strippedKey = qTextNorm ? qTextNorm.replace(/[\$\\\{\}\_\^\s\.,\-\?!;:'"()\[\]]/g, '') : '';
 
       if (isClear || !newRca) {
-        delete globalStore[qId];
-        if (qTextNorm) delete globalStore[qTextNorm];
-        if (strippedKey) delete globalStore[strippedKey];
+        recordRca(qId, qTextNorm);
       } else {
         const itStatus = getQuestionStatus(targetIdx);
         const itIsSlow = itStatus === 'slow';
@@ -432,21 +405,8 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
           userTime: it?.timeSpent
         };
 
-        globalStore[qId] = leanEntry;
-        if (qTextNorm) {
-          globalStore[qTextNorm] = leanEntry;
-        }
-        if (strippedKey) {
-          globalStore[strippedKey] = leanEntry;
-        }
+        recordRca(qId, qTextNorm, leanEntry);
       }
-
-      safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-
-      // Notify other views (ErrorHeatmap, Dashboard) immediately
-      window.dispatchEvent(new CustomEvent('cgl_rca_updated', {
-        detail: { qId, qTextNorm, rca: isClear ? null : newRca }
-      }));
 
       // Debounce heavy mock questions serialization & network sync to prevent blocking the UI
       if (heavySyncTimerRef.current) {
@@ -454,8 +414,6 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       }
       heavySyncTimerRef.current = setTimeout(() => {
         heavySyncTimerRef.current = null;
-        setIdbKey('cgl_rca_global_store', globalStore).catch(() => {});
-        syncRcaToFirestore(globalStore).catch(() => {});
 
         // Update mock questions array in localStorage and trigger background persistence (ONLY updating RCA metadata)
         if (result.id && !result.id.startsWith('local-')) {
@@ -597,47 +555,15 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       // 2. Persist to localStorage
       if (typeof window !== 'undefined') {
         if (result.id && !result.id.startsWith('local-')) {
-          safeStorage.setItem(`cgl_rca_${result.id}`, JSON.stringify(currentRcaMap));
+          safeStorage.setItem(rcaCacheKey(`cgl_rca_${result.id}`), JSON.stringify(currentRcaMap));
         }
 
-        // Update global store for Error Heatmap & Sankalp AI
-        const globalRaw = safeStorage.getItem('cgl_rca_global_store');
-        const globalStore: Record<string, any> = globalRaw ? JSON.parse(globalRaw) : {};
-        items.forEach((item, idx) => {
-          const rca = currentRcaMap[idx] || item.rca || item.question?.rca;
-          if (rca) {
-            const q = item.question || ({} as Question);
-            const qId = q.id || (result.id ? `${result.id}_${idx + 1}` : `mock_${idx + 1}`);
-            const qTextNorm = q.question ? q.question.trim().toLowerCase() : '';
-            const qStatus = getQuestionStatus(idx);
-            const isSlow = qStatus === 'slow';
-            const isCorrect = qStatus === 'correct' || isSlow;
-            const leanEntry = {
-              ...rca,
-              id: qId,
-              q_num: idx + 1,
-              mockId: result.id,
-              mockTitle: result.chapter_title,
-              subject: q.subject || result.subject || 'General Awareness',
-              topic: q.tags?.topic || (q as any).topic || 'General',
-              questionText: (q.question || '').slice(0, 300),
-              userAnswer: (item.selectedAnswer !== undefined && item.selectedAnswer !== null) ? item.selectedAnswer : '',
-              selectedAnswer: (item.selectedAnswer !== undefined && item.selectedAnswer !== null) ? item.selectedAnswer : '',
-              chosenOption: (item.selectedAnswer !== undefined && item.selectedAnswer !== null) ? item.selectedAnswer : '',
-              isCorrect,
-              isSlow,
-              status: isSlow ? 'Correct (Slow)' : (isCorrect ? 'Correct' : (qStatus === 'unattempted' ? 'Unattempted' : 'Incorrect')),
-              errorType: isSlow ? 'speed_issue' : (isCorrect ? 'correct' : (qStatus === 'unattempted' ? 'unattempted' : 'wrong')),
-              timeSpent: item.timeSpent,
-              userTime: item.timeSpent
-            };
-            globalStore[qId] = leanEntry;
-            if (qTextNorm) globalStore[qTextNorm] = leanEntry;
-          }
-        });
-        safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-        setIdbKey('cgl_rca_global_store', globalStore).catch(() => {});
-        window.dispatchEvent(new CustomEvent('cgl_rca_updated', { detail: { count: Object.keys(currentRcaMap).length } }));
+        const finalNote = currentRcaMap[currentIdx];
+        if (finalNote && finalNote.classifiedAt !== rcaMap[currentIdx]?.classifiedAt) {
+          const question = items[currentIdx]?.question;
+          if (question) recordRca(question.id || result.id + '_' + (currentIdx + 1), question.question,
+            { ...finalNote, questionText: question.question, subject: question.subject || result.subject, mockId: result.id });
+        }
 
         // Update cached mock questions in localStorage with full attempt metadata
         let cachedExisting: any[] = [];
@@ -666,7 +592,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
             }) || (cachedExisting.length === items.length ? cachedExisting[idx] : {})
           )) || {};
           const q = it.question ? { ...it.question } : { ...existingQ };
-          const rca = currentRcaMap[idx] || it.rca || q.rca;
+          const rca = currentRcaMap[idx];
           
           const selectedAnswer = it.selectedAnswer || (it as any).userAnswer || '';
           const actualStatus = getQuestionStatus(idx);
@@ -723,7 +649,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
           try {
             const targetDocId = result.id;
             const updatedQuestionDetails = items.map((it, idx) => {
-              const rca = currentRcaMap[idx] || it.rca || it.question?.rca;
+              const rca = currentRcaMap[idx];
               return {
                 q_num: it.q_num,
                 timeSpent: it.timeSpent || 0,
@@ -943,14 +869,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
 
       // 6. Purge from cgl_rca_global_store
       try {
-        const globalRaw = safeStorage.getItem('cgl_rca_global_store');
-        if (globalRaw) {
-          const globalStore = JSON.parse(globalRaw);
-          const questionIdentifier = qId || (result.id ? `${result.id}_${currentIdx + 1}` : `mock_${currentIdx + 1}`);
-          delete globalStore[questionIdentifier];
-          if (qTextClean) delete globalStore[qTextClean];
-          safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-        }
+        recordRca(qId || (result.id ? result.id + '_' + (currentIdx + 1) : 'mock_' + (currentIdx + 1)), qTextClean);
       } catch {}
 
       // 7. If mock result, update cached mock questions in localStorage & server
@@ -1167,7 +1086,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
 
   const current = items[currentIdx];
   const question = current?.question;
-  const currentRca: RCAClassification | undefined = rcaMap[currentIdx] || current?.rca || question?.rca;
+  const currentRca: RCAClassification | undefined = rcaMap[currentIdx];
 
   // Multi-tier solution resolver: ensures solutions are never missing in analytics/mock review
   const resolvedSolution = useMemo(() => {
@@ -1209,7 +1128,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     // Tier 2: Lookup in global RCA store
     try {
       if (typeof window !== 'undefined') {
-        const rawStore = safeStorage.getItem('cgl_rca_global_store');
+        const rawStore = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
         if (rawStore) {
           const store = JSON.parse(rawStore);
           const qId = question?.id || (current as any)?.id;
@@ -1358,12 +1277,12 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
   // RCA specific stats
   const sectionNeedsRcaCount = activeIndices.filter(idx => {
     const st = getQuestionStatus(idx);
-    const qRca = rcaMap[idx] || items[idx]?.rca || items[idx]?.question?.rca;
+    const qRca = rcaMap[idx];
     return (st === 'wrong' || st === 'slow' || st === 'unattempted') && !qRca;
   }).length;
   const overallNeedsRcaCount = items.filter((_, idx) => {
     const st = getQuestionStatus(idx);
-    const qRca = rcaMap[idx] || items[idx]?.rca || items[idx]?.question?.rca;
+    const qRca = rcaMap[idx];
     return (st === 'wrong' || st === 'slow' || st === 'unattempted') && !qRca;
   }).length;
 
@@ -1397,7 +1316,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
   const filteredIndices = activeIndices.filter(idx => {
     if (selectedFilter === 'all') return true;
     const status = getQuestionStatus(idx);
-    const qRca = rcaMap[idx] || items[idx]?.rca || items[idx]?.question?.rca;
+    const qRca = rcaMap[idx];
     if (selectedFilter === 'correct') return status === 'correct';
     if (selectedFilter === 'slow') return status === 'slow';
     if (selectedFilter === 'incorrect') return status === 'wrong';
@@ -1441,7 +1360,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
       };
       targetQuestions = items
         .filter((_, idx) => {
-          const qRca = rcaMap[idx] || items[idx]?.rca || items[idx]?.question?.rca;
+          const qRca = rcaMap[idx];
           if (tag === 'S' || tag === 'A') {
             return qRca?.tag === 'S' || (qRca?.tag as any) === 'A';
           }
@@ -2438,6 +2357,8 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                   />
                 )}
 
+                {classifyModeEnabled && <RcaBackup />}
+
                 {/* Solution Section */}
                 {(!reattemptMode || reattemptAnswers[currentIdx] !== undefined) && (
                   <div className="mt-8 pt-4 border-t border-gray-200">
@@ -2979,7 +2900,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
                   const localNumber = activeIndices.indexOf(idx) + 1;
                   const status = getQuestionStatus(idx);
                   const isCurrent = currentIdx === idx;
-                  const qRca = rcaMap[idx] || items[idx]?.rca || items[idx]?.question?.rca;
+                  const qRca = rcaMap[idx];
                   
                   let tileStyle = "bg-slate-100 text-slate-700 border border-slate-300 hover:bg-slate-200";
                   if (status === 'correct') {

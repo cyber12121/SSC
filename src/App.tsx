@@ -1,3 +1,4 @@
+import { recordRca, rcaCacheKey } from './utils/rcaPersistence';
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { BookOpen, Trophy, GraduationCap, LayoutDashboard, LogIn, LogOut, Loader2, AlertCircle, ListChecks, ChevronRight, ChevronLeft, Play, Layers, Bookmark as BookmarkIcon, BookMarked, Trash2, Shield, Crown, Zap, Flame, Star, History, RotateCcw, RotateCw, Calculator, Compass, Languages, Globe2, Clock, Target, Search, Filter, X, XCircle, Landmark, Scale, TrendingUp, Atom, Sparkles, FileText, Smartphone, Check, CheckSquare } from 'lucide-react';
@@ -39,7 +40,7 @@ import { Rule120ChapterMeta, RULES_120_CATALOG, get120RulesForGrammarChapter } f
 import { BookmarksView } from './components/BookmarksView';
 import { PerformanceDashboard } from './components/PerformanceDashboard';
 import { getSubjectTheme, getQuestionId, formatAttemptDate, computeDashboardStats } from './utils/subjectThemes';
-import { findQuestionRca, RCA_TAG_CONFIG, loadBundledMockRcaMap, matchesSillySubFilter, SILLY_SUB_TYPES, initGlobalRcaStoreFromIdb, syncRcaFromFirestore, syncRcaToFirestore } from './utils/rcaHelper';
+import { findQuestionRca, RCA_TAG_CONFIG, loadBundledMockRcaMap, matchesSillySubFilter, SILLY_SUB_TYPES, syncRcaFromFirestore } from './utils/rcaHelper';
 import { RCATagType, RCAClassification } from './types';
 import { loadAllBundledMockQuestions, aggregateMockErrors, evictDeletedQuestionFromAggregator } from './utils/mockErrorAggregator';
 import { MockErrorsRcaCockpit } from './components/rca/MockErrorsRcaCockpit';
@@ -574,7 +575,7 @@ export default function App() {
     safeStorage.clearStaleTemporaryCaches();
     safeStorage.compactAndEvictStaleMockCaches();
     purgeBloatedIdbSubjectData().catch(() => {});
-    initGlobalRcaStoreFromIdb().catch(() => {});
+
 
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       if (isLocalhost && safeStorage.getItem('cgl_is_guest_login') === 'true') {
@@ -582,9 +583,7 @@ export default function App() {
       }
       setUser(currentUser);
       setLoading(false);
-      if (currentUser) {
-        syncRcaFromFirestore().catch(() => {});
-      }
+      void syncRcaFromFirestore();
       try {
         const key = currentUser ? `cgl_user_results_cache_${currentUser.uid}` : 'guest_results';
         const cached = safeStorage.getItem(key) || safeStorage.getItem('cgl_user_results_cache_guest');
@@ -601,7 +600,10 @@ export default function App() {
         }
       } catch { }
     });
-    return () => unsubscribe();
+    const resume = () => { void syncRcaFromFirestore(); };
+    window.addEventListener('online', resume);
+    if (isLocalhost && safeStorage.getItem('cgl_is_guest_login') === 'true') resume();
+    return () => { unsubscribe(); window.removeEventListener('online', resume); };
   }, []);
 
   // Fetch Deleted Questions — only when authenticated to avoid unauthenticated Firestore reads
@@ -1127,16 +1129,7 @@ export default function App() {
 
     // 10. Purge from cgl_rca_global_store and sync to Firestore
     try {
-      const globalRaw = safeStorage.getItem('cgl_rca_global_store');
-      if (globalRaw) {
-        const globalStore = JSON.parse(globalRaw);
-        if (question.id) delete globalStore[question.id];
-        delete globalStore[qId];
-        delete globalStore[qTextClean];
-        if (coreText) delete globalStore[coreText];
-        safeStorage.setItem('cgl_rca_global_store', JSON.stringify(globalStore));
-        syncRcaToFirestore(globalStore).catch(() => {});
-      }
+      recordRca(question.id || qId, qTextClean);
     } catch { }
 
     // 11. Remove from Mistake Notebook
@@ -1779,7 +1772,7 @@ export default function App() {
     if (resultToReview.questionDetails && resultToReview.questionDetails.length > 0) {
       let globalRcaMap: Record<string, any> = {};
       try {
-        const rawStore = safeStorage.getItem('cgl_rca_global_store');
+        const rawStore = safeStorage.getItem(rcaCacheKey('cgl_rca_global_store'));
         if (rawStore) globalRcaMap = JSON.parse(rawStore);
       } catch {}
 
