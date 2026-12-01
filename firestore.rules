@@ -51,6 +51,10 @@ service cloud.firestore {
       match /srs_cards/{cardId} {
         allow read, write: if isAuthenticated() && request.auth.uid == userId;
       }
+
+      match /murphyProgress/{pageId} {
+        allow read, write: if isOwner(userId);
+      }
     }
 
     // Deleted Questions Collection (Admin Only)

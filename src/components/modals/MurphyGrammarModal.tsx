@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ExternalLink, Maximize2, Minimize2, BookOpen, RotateCw, Layers, Sparkles } from 'lucide-react';
+import { attachMurphyProgress, type MurphyPage } from '../../utils/murphyProgress';
 import {
   MurphyMapping,
   FULL_MURPHY_PORTAL,
@@ -9,6 +10,7 @@ import {
 } from '../../utils/murphyGrammar';
 
 interface MurphyGrammarModalProps {
+  owner: string;
   isOpen: boolean;
   onClose: () => void;
   mapping: MurphyMapping | null;
@@ -21,6 +23,7 @@ function extractUnitNum(url?: string): number | null {
 }
 
 export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
+  owner,
   isOpen,
   onClose,
   mapping,
@@ -31,6 +34,8 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
   const [isLoading, setIsLoading] = useState(true);
   const [iframeKey, setIframeKey] = useState(0);
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  const detachProgress = useRef<() => void>(() => {});
+  useEffect(() => () => detachProgress.current(), [isOpen, owner]);
 
   useEffect(() => {
     setActiveMapping(mapping);
@@ -92,6 +97,12 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
 
   const handleReload = () => {
     setIsLoading(true);
+    if (currentUnitNum) {
+      const meta = getMurphyUnitMeta(currentUnitNum);
+      if (meta) setActiveMapping({ url: meta.url, title: meta.title, unitRange: `Unit ${currentUnitNum}` });
+    } else {
+      setActiveMapping(FULL_MURPHY_PORTAL);
+    }
     setIframeKey(k => k + 1);
   };
 
@@ -116,6 +127,7 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
     setIsLoading(true);
     setCurrentUnitNum(null);
     setActiveMapping(FULL_MURPHY_PORTAL);
+    setIframeKey(k => k + 1);
   };
 
   const handleIframeLoad = () => {
@@ -136,6 +148,10 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
 
       // Inject bridge into iframe document so units can trigger AI directly
       if (iframeDoc && iframeWindow) {
+        detachProgress.current();
+        if (iframeWindow.location.pathname.startsWith('/murphy/') && iframeWindow.location.origin === window.location.origin) {
+          detachProgress.current = attachMurphyProgress(iframeWindow as MurphyPage, owner);
+        }
         (iframeWindow as any).openAiForUnit = (n: number, title?: string, sub?: string) => {
           openMurphyAiUnit(n, title, sub);
         };
@@ -151,7 +167,7 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
     }
   };
 
-  const isFullIndex = activeMapping.url === FULL_MURPHY_PORTAL.url;
+  const isFullIndex = !currentUnitNum;
   const unitMeta = currentUnitNum ? getMurphyUnitMeta(currentUnitNum) : null;
   const displayTitle = unitMeta
     ? `Unit ${currentUnitNum}: ${unitMeta.title}`
@@ -281,6 +297,7 @@ export const MurphyGrammarModal: React.FC<MurphyGrammarModalProps> = ({
               </div>
             )}
             <iframe
+              name="cgl-murphy"
               ref={iframeRef}
               key={iframeKey}
               src={activeMapping.url}

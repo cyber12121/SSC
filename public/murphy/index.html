@@ -799,21 +799,16 @@ const SECTIONS = [
 /* ============================================================
    PROGRESS: localStorage keys
    ============================================================ */
-const STORAGE_KEY = 'egiu_done_units';   // JSON array of unit numbers
-const LAST_VISIT_KEY = 'egiu_last_unit'; // number
+let completedUnits = new Set();
+let lastVisitedUnit = 0;
+function getDoneUnits() { return completedUnits; }
 
-function getDoneUnits() {
-  try {
-    return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
-  } catch { return new Set(); }
-}
-
-function markDone(n) {
-  const done = getDoneUnits();
-  done.add(n);
-  localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]));
+window.applyMurphyCatalogue = (done, last, streak) => {
+  completedUnits = new Set(done);
+  lastVisitedUnit = last;
+  document.getElementById('streakCount').textContent = streak;
   updateAllProgress();
-}
+};
 
 /* ============================================================
    RENDER: sections + units
@@ -934,7 +929,7 @@ function updateAllProgress() {
 function renderContinue() {
   const container = document.getElementById('continueContainer');
   const done = getDoneUnits();
-  const lastVisit = parseInt(localStorage.getItem(LAST_VISIT_KEY) || '0', 10);
+  const lastVisit = lastVisitedUnit;
 
   // Find target unit: last visited, else first not-done, else first
   let targetN;
@@ -956,7 +951,7 @@ function renderContinue() {
   }
   if (!targetUnit) { container.innerHTML = ''; return; }
 
-  const isNew = done.size === 0;
+  const isNew = !lastVisit && done.size === 0;
   const label = isNew ? "Start here" : "Continue where you left off";
 
   container.innerHTML = `
@@ -1015,56 +1010,15 @@ function setupSearch() {
 /* ============================================================
    TRACK LAST VISIT (on tile click, before navigating)
    ============================================================ */
-function trackVisits() {
-  document.querySelectorAll('.unit-tile').forEach(tile => {
-    tile.addEventListener('click', () => {
-      const num = parseInt(tile.dataset.num, 10);
-      localStorage.setItem(LAST_VISIT_KEY, String(num));
-    });
-  });
-}
-
-/* ============================================================
-   STREAK (days in a row)
-   ============================================================ */
-function updateStreak() {
-  const today = new Date().toISOString().slice(0, 10);
-  const lastDay = localStorage.getItem('egiu_last_day');
-  let streak = parseInt(localStorage.getItem('egiu_streak') || '0', 10);
-
-  if (lastDay === today) {
-    // already counted today
-  } else if (lastDay === yesterday()) {
-    streak++;
-    localStorage.setItem('egiu_streak', String(streak));
-    localStorage.setItem('egiu_last_day', today);
-  } else {
-    streak = 1;
-    localStorage.setItem('egiu_streak', String(streak));
-    localStorage.setItem('egiu_last_day', today);
-  }
-  document.getElementById('streakCount').textContent = streak;
-}
-
-function yesterday() {
-  const d = new Date();
-  d.setDate(d.getDate() - 1);
-  return d.toISOString().slice(0, 10);
-}
-
-/* ============================================================
-   BOOT
-   ============================================================ */
 function boot() {
   renderSections();
   setupSearch();
-  trackVisits();
   updateAllProgress();
-  updateStreak();
 }
 
 boot();
 </script>
 
+<script src="/murphy/assets/progress.js"></script>
 </body>
 </html>

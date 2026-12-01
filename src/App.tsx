@@ -5039,6 +5039,8 @@ export default function App() {
 
         {/* Raymond Murphy Interactive Grammar Modal */}
         <MurphyGrammarModal
+          key={user?.uid || 'guest'}
+          owner={user?.uid || 'guest'}
           isOpen={!!murphyModalMapping}
           onClose={() => setMurphyModalMapping(null)}
           mapping={murphyModalMapping}

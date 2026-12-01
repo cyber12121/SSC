@@ -13,13 +13,17 @@ export default defineConfig(({mode}) => {
     },
     resolve: {
       alias: {
+        '/murphy-reader.js': path.resolve(__dirname, 'src/utils/murphyStandalone.ts'),
         '@': path.resolve(__dirname, '.'),
       },
     },
     build: {
       chunkSizeWarningLimit: 600,
       rollupOptions: {
+        preserveEntrySignatures: 'strict',
+        input: { app: 'index.html', 'murphy-reader': 'src/utils/murphyStandalone.ts' },
         output: {
+          entryFileNames: chunk => chunk.name === 'murphy-reader' ? 'murphy-reader.js' : 'assets/[name]-[hash].js',
           manualChunks(id) {
             const normalizedId = id.replace(/\\/g, '/');
             if (normalizedId.includes('node_modules')) {

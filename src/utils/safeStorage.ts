@@ -20,6 +20,7 @@ const memStore = new Map<string, string>();
 
 export const safeStorage = {
   getItem(key: string): string | null {
+    if (memStore.has(key)) return memStore.get(key)!;
     if (localStorageAvailable) {
       try {
         return window.localStorage.getItem(key);
@@ -61,7 +62,7 @@ export const safeStorage = {
           const k = window.localStorage.key(i);
           if (k) keys.push(k);
         }
-        return keys;
+        return [...new Set([...keys, ...memStore.keys()])];
       } catch {}
     }
     return Array.from(memStore.keys());

@@ -1,4 +1,5 @@
 import express from "express";
+import { createServer as createHttpServer } from "node:http";
 import { createServer as createViteServer } from "vite";
 import path from "path";
 import fs from "fs";
@@ -1902,9 +1903,16 @@ async function startServer() {
   });
 
   // Vite middleware for development
+  const httpServer = createHttpServer(app);
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: {
+        middlewareMode: true,
+        port: PORT,
+        ...(process.env.DISABLE_HMR === "true"
+          ? { ws: false as const, hmr: false as const }
+          : { hmr: { server: httpServer } }),
+      },
       appType: "spa",
     });
     app.use(vite.middlewares);
@@ -1916,7 +1924,7 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, "0.0.0.0", () => {
+  httpServer.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on http://localhost:${PORT}`);
   });
 }
