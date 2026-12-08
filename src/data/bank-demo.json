@@ -1,0 +1,12 @@
+{
+ "id":"demo-1","title":"Reasoning Ability · Practice demo","section":"Reasoning","topic":"Seating arrangement","subtopic":"Parallel rows",
+ "passage":"Six people sit in two parallel rows of three, with each person facing someone in the opposite row.\n\nA, B and C face north. P, Q and R face south.\n\nB sits between A and C. A sits to the immediate left of B. Q faces B. P faces C.",
+ "solution":"Viewed from above, the north-facing row reads A, B, C from left to right. Q faces B and P faces C, leaving R opposite A. The south-facing row therefore reads R, Q, P. For someone facing south, left is towards the right of the page.",
+ "questions":[
+ {"text":"Who sits opposite A?","options":["P","Q","R","B","Cannot be determined"],"answer":2},
+ {"text":"Who sits immediately to the left of Q?","options":["R","P","A","C","Nobody"],"answer":1},
+ {"text":"Who sits between A and C?","options":["Q","P","B","R","Nobody"],"answer":2},
+ {"text":"Who faces P?","options":["A","B","C","Q","R"],"answer":2},
+ {"text":"Who sits immediately to the right of B?","options":["A","C","Q","P","R"],"answer":1}
+ ]
+}

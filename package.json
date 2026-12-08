@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "bank:import": "node bank-import.mjs",
     "dev": "tsx watch server.ts",
     "build": "vite build",
     "preview": "vite preview",

@@ -1,0 +1,72 @@
+{
+  "syllabus": {
+    "Quant": [
+      "Simplification & Approximation",
+      "Number Series",
+      "Quadratic Equations",
+      "Percentages & Ratio",
+      "Profit, Loss & Interest",
+      "Averages & Mixtures",
+      "Time & Work",
+      "Time, Speed & Distance (TSD)",
+      "Mensuration (2D & 3D)",
+      "Modern Math",
+      "Standard Graphs",
+      "Advanced / Mains DI",
+      "Data Sufficiency"
+    ],
+    "Reasoning": [
+      "Seating Arrangements",
+      "Puzzles",
+      "Syllogism",
+      "Inequalities",
+      "Coding-Decoding",
+      "Input-Output",
+      "Blood Relations",
+      "Direction & Distance",
+      "Order & Ranking",
+      "Alphanumeric & Alphabet Series",
+      "Data Sufficiency",
+      "Critical Reasoning",
+      "Fundamentals",
+      "Software & OS",
+      "Networking & Internet",
+      "DBMS & Number Systems",
+      "Cyber Security"
+    ],
+    "English": [
+      "Reading Comprehension (RC)",
+      "Cloze Test",
+      "Para Jumbles / Sentence Rearrangement",
+      "Error Spotting",
+      "Sentence Improvement / Phrase Replacement",
+      "Sentence Connectors & Starters",
+      "Match the Columns",
+      "Fill in the Blanks",
+      "Word Swap / Word Rearrangement",
+      "Word Usage / Contextual Meaning",
+      "Idioms & Phrases",
+      "Misspelt / Inappropriate Words"
+    ]
+  },
+  "subtopics": {
+    "Critical Reasoning": [
+      "Statement & Assumptions",
+      "Statement & Conclusions",
+      "Strong / Weak Arguments",
+      "Cause & Effect",
+      "Course of Action",
+      "Passage Inference"
+    ],
+    "Puzzles": [
+      "Month scheduling with attributes",
+      "Designation hierarchy with attributes",
+      "Floors and flats",
+      "City grouping",
+      "Box stacking",
+      "Day scheduling",
+      "Year-based puzzles",
+      "Distribution and matching"
+    ]
+  }
+}

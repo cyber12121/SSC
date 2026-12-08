@@ -1,0 +1,1818 @@
+{
+  "id": "ibps-po-pre-20250823-1",
+  "title": "IBPS PO Pre 2025 · 23 Aug 2025 · Shift 1",
+  "questions": [
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nA certain number of persons are sitting in a row facing north.\nThree persons sit between A and B. C sits second to the right of B. D sits fifth to the left of C. Two persons\nsit between D and E. The number of persons sit between D and C is one more than the number of persons\nsit between D and F. No one sits to the left of F. The position of A with respect to F is same as the position\nof C with respect to G. As many persons sit to the left of F as to the right of C.",
+      "text": "**How many persons sit between E and G?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "More than four"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nA certain number of persons are sitting in a row facing north.\nThree persons sit between A and B. C sits second to the right of B. D sits fifth to the left of C. Two persons\nsit between D and E. The number of persons sit between D and C is one more than the number of persons\nsit between D and F. No one sits to the left of F. The position of A with respect to F is same as the position\nof C with respect to G. As many persons sit to the left of F as to the right of C.",
+      "text": "**Who among the following sits third to the left of G?",
+      "options": [
+        "B",
+        "E",
+        "A",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nA certain number of persons are sitting in a row facing north.\nThree persons sit between A and B. C sits second to the right of B. D sits fifth to the left of C. Two persons\nsit between D and E. The number of persons sit between D and C is one more than the number of persons\nsit between D and F. No one sits to the left of F. The position of A with respect to F is same as the position\nof C with respect to G. As many persons sit to the left of F as to the right of C.",
+      "text": "**How many persons sit in the row?",
+      "options": [
+        "9",
+        "13",
+        "12",
+        "None of the given options",
+        "10"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How many meaningful words can be formed from the 3rd, 5th, 8th and 12th letter from the left end of\nthe word FERMENTATION. If no word is formed, then mark the answer as @ and if more than three\nwords are formed, then mark the answer as #, else choose the correct answer from given options?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "#",
+        "@"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Word formation"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How many pair of digits can be formed in the number 73915243, which have same number of digits\nbetween then as in the number series (both forward and backward direction)?",
+      "options": [
+        "None",
+        "Two",
+        "Three",
+        "More than three",
+        "One"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How is G related to E?\nStudy the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H are members of a three-generation family, with no single parent. G\nis the daughter-in-law of D. B has no daughter. H is the aunt of A. G is the sister-in-law of C. C is married\nmember of the family. B is the grandfather of A. C and A are of opposite gender. E is the brother of F and\nhas no child.",
+      "options": [
+        "Wife",
+        "Sister",
+        "Sister-in-law",
+        "Mother",
+        "Can’t be determined"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Blood Relations",
+      "subtopic": "Family relationships"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How many male members are there in the family?\nStudy the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H are members of a three-generation family, with no single parent. G\nis the daughter-in-law of D. B has no daughter. H is the aunt of A. G is the sister-in-law of C. C is married\nmember of the family. B is the grandfather of A. C and A are of opposite gender. E is the brother of F and\nhas no child.",
+      "options": [
+        "Two",
+        "Three",
+        "Five",
+        "Four",
+        "None of these"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Blood Relations",
+      "subtopic": "Family relationships"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Who among the following is the mother of E?\nStudy the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H are members of a three-generation family, with no single parent. G\nis the daughter-in-law of D. B has no daughter. H is the aunt of A. G is the sister-in-law of C. C is married\nmember of the family. B is the grandfather of A. C and A are of opposite gender. E is the brother of F and\nhas no child.",
+      "options": [
+        "H",
+        "A",
+        "D",
+        "C",
+        "Can’t be determined"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Blood Relations",
+      "subtopic": "Family relationships"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: O > S = G ≤ R ≥ K; L ≤ R =P; T < J = P\nConclusions:\nI. S < L\nII. J ≥ G\nIn these questions, the relationship between different elements is shown in the statements. The\nstatements are followed by two conclusions. Study the conclusions based on the given statements and\nselect the appropriate answer:",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If both conclusions I and II are true",
+        "If neither conclusion I nor II is true"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: Q ≤ M > D > E = T; F = G ≥ H < C < T ≥ A\nConclusions:\nI. A ≤ M\nII. F > Q\nIn these questions, the relationship between different elements is shown in the statements. The\nstatements are followed by two conclusions. Study the conclusions based on the given statements and\nselect the appropriate answer:",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If both conclusions I and II are true",
+        "If neither conclusion I nor II is true"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: Z = X < Y > O ≤ W, P ≥ Q = R < S > W\nConclusions:\nI. X > R\nII. Z ≤ Q\nIn these questions, the relationship between different elements is shown in the statements. The\nstatements are followed by two conclusions. Study the conclusions based on the given statements and\nselect the appropriate answer:",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If both conclusions I and II are true",
+        "If neither conclusion I nor II is true"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix persons – A, B, C, D, E and F – were born in different months – April, July, and September – on two\ndifferent dates, i.e., 9th and 26th of the same year. Each person likes a different colour – Red, Blue, Pink,\nGreen, White, and Yellow. All the information is not necessarily used in the same order\nTwo persons were born between F and the person who likes red. D was born immediately before F on\nan odd date and in the month having even number of days. The one who likes pink was born two persons\nbefore C. E was born immediately before C on an even date. Two persons were born between the ones\nwho like pink and blue. A was born before the one who likes green and two persons after the one who\nlikes yellow. E doesn’t like yellow.",
+      "text": "**Who among the following was born on 9th July?",
+      "options": [
+        "C",
+        "The one who likes green color",
+        "F",
+        "The one who likes pink color",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix persons – A, B, C, D, E and F – were born in different months – April, July, and September – on two\ndifferent dates, i.e., 9th and 26th of the same year. Each person likes a different colour – Red, Blue, Pink,\nGreen, White, and Yellow. All the information is not necessarily used in the same order\nTwo persons were born between F and the person who likes red. D was born immediately before F on\nan odd date and in the month having even number of days. The one who likes pink was born two persons\nbefore C. E was born immediately before C on an even date. Two persons were born between the ones\nwho like pink and blue. A was born before the one who likes green and two persons after the one who\nlikes yellow. E doesn’t like yellow.",
+      "text": "**Which among the following pairs is correct?",
+      "options": [
+        "B – Green, 26th September",
+        "C – Red, 26th July",
+        "F – White, 26th April",
+        "E – Green, 26th April",
+        "D – Yellow, 9th September"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix persons – A, B, C, D, E and F – were born in different months – April, July, and September – on two\ndifferent dates, i.e., 9th and 26th of the same year. Each person likes a different colour – Red, Blue, Pink,\nGreen, White, and Yellow. All the information is not necessarily used in the same order\nTwo persons were born between F and the person who likes red. D was born immediately before F on\nan odd date and in the month having even number of days. The one who likes pink was born two persons\nbefore C. E was born immediately before C on an even date. Two persons were born between the ones\nwho like pink and blue. A was born before the one who likes green and two persons after the one who\nlikes yellow. E doesn’t like yellow.",
+      "text": "**How many persons were born between F and the one who likes blue color?",
+      "options": [
+        "Four",
+        "Two",
+        "One",
+        "None",
+        "Three"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix persons – A, B, C, D, E and F – were born in different months – April, July, and September – on two\ndifferent dates, i.e., 9th and 26th of the same year. Each person likes a different colour – Red, Blue, Pink,\nGreen, White, and Yellow. All the information is not necessarily used in the same order\nTwo persons were born between F and the person who likes red. D was born immediately before F on\nan odd date and in the month having even number of days. The one who likes pink was born two persons\nbefore C. E was born immediately before C on an even date. Two persons were born between the ones\nwho like pink and blue. A was born before the one who likes green and two persons after the one who\nlikes yellow. E doesn’t like yellow.",
+      "text": "**Who among the following likes white color?",
+      "options": [
+        "The one who was born four persons before B",
+        "C",
+        "A",
+        "The one who was born on 26th September",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix persons – A, B, C, D, E and F – were born in different months – April, July, and September – on two\ndifferent dates, i.e., 9th and 26th of the same year. Each person likes a different colour – Red, Blue, Pink,\nGreen, White, and Yellow. All the information is not necessarily used in the same order\nTwo persons were born between F and the person who likes red. D was born immediately before F on\nan odd date and in the month having even number of days. The one who likes pink was born two persons\nbefore C. E was born immediately before C on an even date. Two persons were born between the ones\nwho like pink and blue. A was born before the one who likes green and two persons after the one who\nlikes yellow. E doesn’t like yellow.",
+      "text": "**Which of the following statements is/are incorrect?\nI. C was born before D.\nII. No person was born between F and the one who likes pink color.\nIII. E was born in the month having odd number of days and likes green color.",
+      "options": [
+        "Both II and III",
+        "Only I",
+        "Both I and III",
+        "Only III",
+        "All I, II and III"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nSix persons – A, B, C, D, E and F – bought six different types of cars – Sedan, SUV, Hatchback, Limousine,\nCoupe, and Convertible – one after the other, but not necessarily in the same order.\nThe one who bought Sedan purchased it three persons before F. As many persons bought car before F\nas after the one who purchased Hatchback. Two persons bought cars between the ones who purchased\nHatchback and SUV. E bought the car before the one who purchased SUV but immediately before A.\nCoupe was bought two persons after A but immediately bought before convertible. Convertible was\nbought before B but after D.",
+      "text": "**Who among the following bought the Limousine?",
+      "options": [
+        "E",
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nSix persons – A, B, C, D, E and F – bought six different types of cars – Sedan, SUV, Hatchback, Limousine,\nCoupe, and Convertible – one after the other, but not necessarily in the same order.\nThe one who bought Sedan purchased it three persons before F. As many persons bought car before F\nas after the one who purchased Hatchback. Two persons bought cars between the ones who purchased\nHatchback and SUV. E bought the car before the one who purchased SUV but immediately before A.\nCoupe was bought two persons after A but immediately bought before convertible. Convertible was\nbought before B but after D.",
+      "text": "**Who bought the car three persons after that person who bought the car immediately before D?",
+      "options": [
+        "C",
+        "B",
+        "F",
+        "A",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nSix persons – A, B, C, D, E and F – bought six different types of cars – Sedan, SUV, Hatchback, Limousine,\nCoupe, and Convertible – one after the other, but not necessarily in the same order.\nThe one who bought Sedan purchased it three persons before F. As many persons bought car before F\nas after the one who purchased Hatchback. Two persons bought cars between the ones who purchased\nHatchback and SUV. E bought the car before the one who purchased SUV but immediately before A.\nCoupe was bought two persons after A but immediately bought before convertible. Convertible was\nbought before B but after D.",
+      "text": "**If A is related to Hatchback and in the same way E is related to limousine then, C is related to which\ntype of car?",
+      "options": [
+        "Coupe",
+        "Convertible",
+        "SUV",
+        "Sedan",
+        "None of these"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nSix persons – A, B, C, D, E and F – bought six different types of cars – Sedan, SUV, Hatchback, Limousine,\nCoupe, and Convertible – one after the other, but not necessarily in the same order.\nThe one who bought Sedan purchased it three persons before F. As many persons bought car before F\nas after the one who purchased Hatchback. Two persons bought cars between the ones who purchased\nHatchback and SUV. E bought the car before the one who purchased SUV but immediately before A.\nCoupe was bought two persons after A but immediately bought before convertible. Convertible was\nbought before B but after D.",
+      "text": "**The number of cars bought between E and the one who purchased Hatchback is one more than\nthe number of cars bought after the one who purchased _______.",
+      "options": [
+        "Convertible",
+        "SUV",
+        "Coupe",
+        "Limousine",
+        "Sedan"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the given instructions carefully and answer the related questions:\nSix persons – A, B, C, D, E and F – bought six different types of cars – Sedan, SUV, Hatchback, Limousine,\nCoupe, and Convertible – one after the other, but not necessarily in the same order.\nThe one who bought Sedan purchased it three persons before F. As many persons bought car before F\nas after the one who purchased Hatchback. Two persons bought cars between the ones who purchased\nHatchback and SUV. E bought the car before the one who purchased SUV but immediately before A.\nCoupe was bought two persons after A but immediately bought before convertible. Convertible was\nbought before B but after D.",
+      "text": "**Sedan was purchased by who among the following person?",
+      "options": [
+        "A",
+        "D",
+        "E",
+        "F",
+        "C"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nOnly a few club is court\nSome court is allow\nNo allow is revenue\nConclusions:\nI. Some club being allow is a possibility\nII. Some court are not revenue.\nIn this question below, some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nOnly a few Edition is investors\nAll investors are verdict.\nNo verdict is affect\nConclusions:\nI. No edition is affect\nII. All investors being affect is a possibility\nIn this question below, some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nAll skipper is win\nSome win is player\nOnly a few player is hear\nConclusions:\nI. All skipper being hear is a possibility\nII. No win is hear\nIn this question below, some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Find the odd one out?",
+      "options": [
+        "JLMP",
+        "ACDG",
+        "EGHK",
+        "LNOR",
+        "QSTU"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Letter series"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nSeven persons A, B, C, D, E, F and G were born on seven different years i.e., 1947, 1959, 1964, 1973, 1978,\n1988 and 2001 on the same month and same date. (Base year is considered as 2025 for age calculation).\nThe sum of the ages of C and F is equal to the age of D. G’s age is divisible by 6. The total age of A and G\nis a prime number. A is just older than F. The sum of the age of B and A is divisible by 5.",
+      "text": "**Who among the following was born on 1973?",
+      "options": [
+        "G",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nSeven persons A, B, C, D, E, F and G were born on seven different years i.e., 1947, 1959, 1964, 1973, 1978,\n1988 and 2001 on the same month and same date. (Base year is considered as 2025 for age calculation).\nThe sum of the ages of C and F is equal to the age of D. G’s age is divisible by 6. The total age of A and G\nis a prime number. A is just older than F. The sum of the age of B and A is divisible by 5.",
+      "text": "**How many persons were born between A and B?",
+      "options": [
+        "Two",
+        "More than four",
+        "Four",
+        "One",
+        "Three"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nSeven persons A, B, C, D, E, F and G were born on seven different years i.e., 1947, 1959, 1964, 1973, 1978,\n1988 and 2001 on the same month and same date. (Base year is considered as 2025 for age calculation).\nThe sum of the ages of C and F is equal to the age of D. G’s age is divisible by 6. The total age of A and G\nis a prime number. A is just older than F. The sum of the age of B and A is divisible by 5.",
+      "text": "**What is the difference between the age of C and D?",
+      "options": [
+        "12 years",
+        "10 years",
+        "24 years",
+        "37years",
+        "38 years"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nSeven persons A, B, C, D, E, F and G were born on seven different years i.e., 1947, 1959, 1964, 1973, 1978,\n1988 and 2001 on the same month and same date. (Base year is considered as 2025 for age calculation).\nThe sum of the ages of C and F is equal to the age of D. G’s age is divisible by 6. The total age of A and G\nis a prime number. A is just older than F. The sum of the age of B and A is divisible by 5.",
+      "text": "**Who among the following is the oldest person?",
+      "options": [
+        "E",
+        "B",
+        "G",
+        "D",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nSeven persons A, B, C, D, E, F and G were born on seven different years i.e., 1947, 1959, 1964, 1973, 1978,\n1988 and 2001 on the same month and same date. (Base year is considered as 2025 for age calculation).\nThe sum of the ages of C and F is equal to the age of D. G’s age is divisible by 6. The total age of A and G\nis a prime number. A is just older than F. The sum of the age of B and A is divisible by 5.",
+      "text": "**What is the age of G?",
+      "options": [
+        "37 years",
+        "24 years",
+        "47 years",
+        "52 years",
+        "66 years"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nFourteen persons are sitting in two parallel rows containing seven persons each. In row 1 - A, B, C, D, E,\nF and G are seated and all of them are facing north. While P, Q, R, S, T, U and V are sitting in row-2 and\nfacing south direction but not necessarily in the same order. Persons of row 1 face the persons of row 2.\nQ sits two places away from the one who faces E. E is the only immediate neighbour of D. U faces the one\nwho sits third to the right of C. The number of persons sit to the right of Q is same as the number of\npersons sit to the left of G. B sits second to the left of G. One person sits between R and V and both of\nthem do not sit at the extreme ends. S sits right of T but not sit at the extreme ends. A faces the one who\nsits second to the right of R.",
+      "text": "**Who among the following faces R?",
+      "options": [
+        "G",
+        "D",
+        "B",
+        "C",
+        "A"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nFourteen persons are sitting in two parallel rows containing seven persons each. In row 1 - A, B, C, D, E,\nF and G are seated and all of them are facing north. While P, Q, R, S, T, U and V are sitting in row-2 and\nfacing south direction but not necessarily in the same order. Persons of row 1 face the persons of row 2.\nQ sits two places away from the one who faces E. E is the only immediate neighbour of D. U faces the one\nwho sits third to the right of C. The number of persons sit to the right of Q is same as the number of\npersons sit to the left of G. B sits second to the left of G. One person sits between R and V and both of\nthem do not sit at the extreme ends. S sits right of T but not sit at the extreme ends. A faces the one who\nsits second to the right of R.",
+      "text": "**Which of the following statement(s) is/are true?",
+      "options": [
+        "Two persons sit between G and A",
+        "U faces E",
+        "V sits left of R",
+        "C doesn’t sit at extreme ends",
+        "All are true"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nFourteen persons are sitting in two parallel rows containing seven persons each. In row 1 - A, B, C, D, E,\nF and G are seated and all of them are facing north. While P, Q, R, S, T, U and V are sitting in row-2 and\nfacing south direction but not necessarily in the same order. Persons of row 1 face the persons of row 2.\nQ sits two places away from the one who faces E. E is the only immediate neighbour of D. U faces the one\nwho sits third to the right of C. The number of persons sit to the right of Q is same as the number of\npersons sit to the left of G. B sits second to the left of G. One person sits between R and V and both of\nthem do not sit at the extreme ends. S sits right of T but not sit at the extreme ends. A faces the one who\nsits second to the right of R.",
+      "text": "**Four of the following five are alike in a certain way and hence form a group. Who among the\nfollowing does not belong to that group?",
+      "options": [
+        "T",
+        "F",
+        "S",
+        "U",
+        "G"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nFourteen persons are sitting in two parallel rows containing seven persons each. In row 1 - A, B, C, D, E,\nF and G are seated and all of them are facing north. While P, Q, R, S, T, U and V are sitting in row-2 and\nfacing south direction but not necessarily in the same order. Persons of row 1 face the persons of row 2.\nQ sits two places away from the one who faces E. E is the only immediate neighbour of D. U faces the one\nwho sits third to the right of C. The number of persons sit to the right of Q is same as the number of\npersons sit to the left of G. B sits second to the left of G. One person sits between R and V and both of\nthem do not sit at the extreme ends. S sits right of T but not sit at the extreme ends. A faces the one who\nsits second to the right of R.",
+      "text": "**How many persons sit to the left of the one who faces S?",
+      "options": [
+        "Two",
+        "More than four",
+        "Four",
+        "One",
+        "Three"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information carefully and answer the questions given below:\nFourteen persons are sitting in two parallel rows containing seven persons each. In row 1 - A, B, C, D, E,\nF and G are seated and all of them are facing north. While P, Q, R, S, T, U and V are sitting in row-2 and\nfacing south direction but not necessarily in the same order. Persons of row 1 face the persons of row 2.\nQ sits two places away from the one who faces E. E is the only immediate neighbour of D. U faces the one\nwho sits third to the right of C. The number of persons sit to the right of Q is same as the number of\npersons sit to the left of G. B sits second to the left of G. One person sits between R and V and both of\nthem do not sit at the extreme ends. S sits right of T but not sit at the extreme ends. A faces the one who\nsits second to the right of R.",
+      "text": "**Who among the following sits second to the right of the one who faces F?",
+      "options": [
+        "V",
+        "T",
+        "R",
+        "Q",
+        "None of these"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**What is the underlying reason cloud kitchens have enabled more entrepreneurs to enter the food\nbusiness?",
+      "options": [
+        "The emergence of global food trends requiring innovative business models.",
+        "The increase in food delivery app usage that encourages mass entry.",
+        "The substantial decrease in start-up and operational costs associated with running a food business.",
+        "The ability to access a wider consumer base without geographical limitations.",
+        "The availability of shared kitchen infrastructure and government subsidies in urban areas."
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**Which of the following statements is/are CORRECT according to the passage?\n(I) Technological tools and mobile apps have played a significant role in the adoption of cloud kitchens.\n(II) Britain experienced a stagnant cloud kitchen market until 2023.\n(III) Many cloud kitchens fail to comply with food safety rules due to operational urgency.",
+      "options": [
+        "Only (I)",
+        "Both (I) and (III)",
+        "Only (II)",
+        "Both (II) and (III)",
+        "All (I), (II), and (III)"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Statement evaluation"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**Which of the following situations best explains the concern highlighted in the passage?",
+      "options": [
+        "A cloud kitchen receives a five-star rating for speedy delivery despite complaints about poor food quality.",
+        "A traditional restaurant installs a robot chef to improve efficiency and reduce labor costs.",
+        "A local food vendor switches to cloud kitchen services and increases profits.",
+        "A delivery app offers discounts to promote lesser-known cloud kitchens.",
+        "A food safety authority mandates regular inspections for dine-in restaurants only."
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**What does the passage say about cloud kitchens in Britain?",
+      "options": [
+        "They were banned in 2023 due to safety issues.",
+        "They grew three times larger in 2023 compared to earlier years.",
+        "They replaced all traditional restaurants by 2023.",
+        "They focused only on packaging and delivery.",
+        "They were introduced for the first time in 2023."
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**Which of the following statements is/are factually INCORRECT based on the passage?\n(I) The global rise of cloud kitchens has had little to no impact on auxiliary sectors such as food supply\nchains and packaging.\n(II) In the United States, cloud kitchens are projected to contribute nearly $27 billion to the economy by\nthe year 2027 alone.\n(III) One of the key reasons behind the proliferation of cloud kitchens is the substantial reduction in\nfixed operational costs.",
+      "options": [
+        "Only (I)",
+        "Both (I) and (II)",
+        "Only (III)",
+        "Both (I) and (III)",
+        "All (I), (II), and (III)"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Statement evaluation"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**Choose the most suitable phrase for the given blank.",
+      "options": [
+        "in broad daylight",
+        "without permission",
+        "on live television",
+        "behind the scenes",
+        "under pressure"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**Choose the word that is grammatically and contextually most suitable to replace \"elusive\" as used\nin the passage:",
+      "options": [
+        "Obvious",
+        "Achievable",
+        "Unattainable",
+        "Defining",
+        "Difficult"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**What is the closest meaning of the word “done” as used in the passage?",
+      "options": [
+        "Completed",
+        "Final",
+        "Avoided",
+        "Attained",
+        "Repeated"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage and answer the given questions.\nThe concept of cloud kitchens, also known as virtual or ghost kitchens, has become one of the fastest-\ngrowing trends in the food industry. Unlike traditional restaurants, cloud kitchens operate without a\ndine-in facility, focusing entirely on online orders and delivery services. This model has gained\nmomentum due to changing consumer habits, technological integration, and the growing demand for\nconvenience.\nOne of the most significant economic advantages of cloud kitchens is cost efficiency. By eliminating the\nexpenses of prime-location rentals, heavy de cor, and customer service staff, businesses can focus\nresources on food quality, marketing, and delivery logistics. For many entrepreneurs, launching a\nrestaurant earlier seemed like an elusive dream, but cloud kitchens have made it possible with lower\ninvestment and quicker setup.\nThe global growth of cloud kitchens is impressive. In Britain, the industry witnessed a dramatic\ntransformation in 2023, expanding nearly threefold compared to previous years. Much of this growth\nhas been driven by the popularity of food delivery apps where customers need to tap once on their\nscreens to get a meal delivered. Similarly, the United States has set an ambitious target, aiming to\ngenerate around $27 billion from cloud kitchen operations between 2027 and 2032. Such projections\nunderline the crucial role cloud kitchens will play in the food economy of the future.\nBeyond profits, cloud kitchens contribute positively to the overall economy by creating jobs in cooking,\npackaging, logistics, and technology support. They also encourage collaborations with delivery\nplatforms and boost allied sectors like packaging manufacturing and food supply chains. Much of this\nwork is quietly done __________________, yet it strengthens multiple layers of the economy.\nHowever, this rapid growth has raised concerns. While governments have issued regulations concerning\nhygiene, licensing, and safety standards, many restaurants operating as cloud kitchens fail to comply\nstrictly with these rules. The lack of regular inspections and the rush to meet demand often lead to\ncorners being cut, raising questions about consumer safety and long-term sustainability.\nIn conclusion, cloud kitchens represent a transformative shift in the food and service industry. They are\ncost-effective, scalable, and job-generating, making them vital for economic growth. Yet, their true\npotential will only be realized when strict adherence to regulations ensures that quality and safety are\nnever compromised.",
+      "text": "**What is the most appropriate meaning of the word “tap” as used in this context?",
+      "options": [
+        "Strike",
+        "Click",
+        "Extract",
+        "Control",
+        "Attach"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The dentist had to _____________ the decayed tooth to prevent further infection.\nThe following question contains a sentence with a blank. Choose the most appropriate word or phrase\nfrom the given options that can most suitably replace the blank in the sentence.",
+      "options": [
+        "modify",
+        "excuse",
+        "recruit",
+        "amplify",
+        "remove"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The new technology promises to ________________ the way we perform everyday tasks.\nThe following question contains a sentence with a blank. Choose the most appropriate word or phrase\nfrom the given options that can most suitably replace the blank in the sentence.",
+      "options": [
+        "impede",
+        "acclaim",
+        "stagnate",
+        "deteriorate",
+        "augment"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The athlete's rigorous training and unwavering determination _________________ to their remarkable\nsuccess.\nThe following question contains a sentence with a blank. Choose the most appropriate word or phrase\nfrom the given options that can most suitably replace the blank in the sentence.",
+      "options": [
+        "contributed",
+        "detracted",
+        "underestimated",
+        "isolated",
+        "impeded"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The new regulations aim to _________________ fair competition among all market participants.\nThe following question contains a sentence with a blank. Choose the most appropriate word or phrase\nfrom the given options that can most suitably replace the blank in the sentence.",
+      "options": [
+        "infringe",
+        "enforce",
+        "relinquish",
+        "constrain",
+        "fragment"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The exam rules must be ___________ followed to ensure fairness for all students.\nThe following question contains a sentence with a blank. Choose the most appropriate word or phrase\nfrom the given options that can most suitably replace the blank in the sentence.",
+      "options": [
+        "scarcely",
+        "preciously",
+        "strictly",
+        "hardly",
+        "mostly"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FIRST sentence after rearrangement?\nRearrange the following sentences to form a meaningful paragraph.\na Many people now prefer taking extended vacations to unwind and reconnect with themselves.\n(B) Travel has increasingly become a way not just to see new places but to momentarily escape the\npressures of daily routines.\n(C) In today’s fast-paced world, hectic schedules and constant digital connectivity often leave\nindividuals drained.\n(D) Meeting new people, exploring unfamiliar cultures, and disconnecting from work helps rejuvenate\nthe mind.\n(E) This shift in travel behavior reflects a growing awareness about mental well-being and the need for\nintentional breaks.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the SECOND sentence after rearrangement?\nRearrange the following sentences to form a meaningful paragraph.\na Many people now prefer taking extended vacations to unwind and reconnect with themselves.\n(B) Travel has increasingly become a way not just to see new places but to momentarily escape the\npressures of daily routines.\n(C) In today’s fast-paced world, hectic schedules and constant digital connectivity often leave\nindividuals drained.\n(D) Meeting new people, exploring unfamiliar cultures, and disconnecting from work helps rejuvenate\nthe mind.\n(E) This shift in travel behavior reflects a growing awareness about mental well-being and the need for\nintentional breaks.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the THIRD sentence after rearrangement?\nRearrange the following sentences to form a meaningful paragraph.\na Many people now prefer taking extended vacations to unwind and reconnect with themselves.\n(B) Travel has increasingly become a way not just to see new places but to momentarily escape the\npressures of daily routines.\n(C) In today’s fast-paced world, hectic schedules and constant digital connectivity often leave\nindividuals drained.\n(D) Meeting new people, exploring unfamiliar cultures, and disconnecting from work helps rejuvenate\nthe mind.\n(E) This shift in travel behavior reflects a growing awareness about mental well-being and the need for\nintentional breaks.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FOURTH sentence after rearrangement?\nRearrange the following sentences to form a meaningful paragraph.\na Many people now prefer taking extended vacations to unwind and reconnect with themselves.\n(B) Travel has increasingly become a way not just to see new places but to momentarily escape the\npressures of daily routines.\n(C) In today’s fast-paced world, hectic schedules and constant digital connectivity often leave\nindividuals drained.\n(D) Meeting new people, exploring unfamiliar cultures, and disconnecting from work helps rejuvenate\nthe mind.\n(E) This shift in travel behavior reflects a growing awareness about mental well-being and the need for\nintentional breaks.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FIFTH sentence after rearrangement?\nRearrange the following sentences to form a meaningful paragraph.\na Many people now prefer taking extended vacations to unwind and reconnect with themselves.\n(B) Travel has increasingly become a way not just to see new places but to momentarily escape the\npressures of daily routines.\n(C) In today’s fast-paced world, hectic schedules and constant digital connectivity often leave\nindividuals drained.\n(D) Meeting new people, exploring unfamiliar cultures, and disconnecting from work helps rejuvenate\nthe mind.\n(E) This shift in travel behavior reflects a growing awareness about mental well-being and the need for\nintentional breaks.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Be careful a not to microwave (B) the hot plate (C) when you take the food out of the catch (D).\nIn the question below, a sentence is given with four words highlighted. These four words are may not be\nin their correct position. The sentence is then followed by options with the correct combination of words\nthat should replace each other in order to make the sentence grammatically and contextually correct.\nFind the correct combination of the words that replace each other.",
+      "options": [
+        "A-B",
+        "B-C & A-D",
+        "A-B & C-D",
+        "B-D",
+        "No interchange required"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**India is system a digitising its healthcare rapidly (B), and artificial intelligence (AI) offers a\nhuge transformation (C) to super-charge this opportunity (D).\nIn the question below, a sentence is given with four words highlighted. These four words are may not be\nin their correct position. The sentence is then followed by options with the correct combination of words\nthat should replace each other in order to make the sentence grammatically and contextually correct.\nFind the correct combination of the words that replace each other.",
+      "options": [
+        "A-B and C-D",
+        "B-C",
+        "A-C and B-D",
+        "B-D",
+        "No interchange required"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Astronomical a temperatures (B) are usually estimated from spectroscopic (C) measurements\n(D).\nIn the question below, a sentence is given with four words highlighted. These four words are may not be\nin their correct position. The sentence is then followed by options with the correct combination of words\nthat should replace each other in order to make the sentence grammatically and contextually correct.\nFind the correct combination of the words that replace each other.",
+      "options": [
+        "A-B",
+        "B-C",
+        "A-C",
+        "B-D",
+        "No interchange required"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Growing a children in involving (B) and nurturing a few plants at home can open (C) up\nthe magical (D) world of nature and science to them\nIn the question below, a sentence is given with four words highlighted. These four words are may not be\nin their correct position. The sentence is then followed by options with the correct combination of words\nthat should replace each other in order to make the sentence grammatically and contextually correct.\nFind the correct combination of the words that replace each other.",
+      "options": [
+        "A-B",
+        "B-C",
+        "A-C and B-D",
+        "B-D",
+        "No interchange required"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Match the parts of sentences given in Column I and Column II to form meaningful and\ngrammatically correct complete sentences. Choose the option that contains all the correct combinations.\n\n| COLUMN I | COLUMN II |\n| --- | --- |\n| A. The new cybersecurity policy mandates organizations | D. to support the growing number of EV users nationwide |\n| B. Electric vehicle manufacturers are expanding their charging networks | E. to perform complex surgeries with minimal invasion |\n| C. Rising sea levels and erratic weather patterns | F. that are currently beyond the scope of classical computers |\n\nCOLUMN I\nCOLUMN II",
+      "options": [
+        "None of these",
+        "A-F",
+        "B-D",
+        "A-E, B-F",
+        "A-F, B-D, C-E"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Match the Columns",
+      "subtopic": "Phrase matching"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**A phrase has been given in the question and used in the sentences below. Identify the statements\nwhere the phrase has been used in a contextually and grammatically correct manner.\nDARK HORSE\n(I) Nobody expected her to win the competition, but she turned out to be the dark horse of the event.\n(II) The painter was a dark horse, known by few but admired once his work was revealed.\n(III) The farmer bought a dark horse and a white cow from the village market.",
+      "options": [
+        "Only (I)",
+        "Only (II)",
+        "Both (I) and (II)",
+        "All of these",
+        "Both (II) and (III)"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The Prime Minister promised (A)/ to improving infrastructure (B)/ in rural districts by allocating\n(C)/ additional funds in the next budget. (D)\nThe sentence is divided into four segments: (A), (B), (C), and (D). Identify the segment that contains a\ngrammatical error. If the sentence is both grammatically and contextually correct, select “No error” as\nthe correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No error"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**She enjoys hiking in the mountains, (A)/ swimming in the lake, (B)/ and to explore ancient ruins\n(C)/ during her travels abroad. (D)\nThe sentence is divided into four segments: (A), (B), (C), and (D). Identify the segment that contains a\ngrammatical error. If the sentence is both grammatically and contextually correct, select “No error” as\nthe correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No error"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The orchestra have (A)/ started rehearsing (B)/ for the upcoming international music festival (C)/\nscheduled in Vienna next month. (D)\nThe sentence is divided into four segments: (A), (B), (C), and (D). Identify the segment that contains a\ngrammatical error. If the sentence is both grammatically and contextually correct, select “No error” as\nthe correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No error"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**A unexpected spike in volcano activity (A)/ has forced authorities to evacuate (B)/ nearby villages\nas a safety (C)/ measure to prevent casualties. (D)\nThe sentence is divided into four segments: (A), (B), (C), and (D). Identify the segment that contains a\ngrammatical error. If the sentence is both grammatically and contextually correct, select “No error” as\nthe correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No error"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The ambassador (A)/ said the reports have (B)/ being examined carefully by his staff (C)/ before\nmaking any comment. (D)\nThe sentence is divided into four segments: (A), (B), (C), and (D). Identify the segment that contains a\ngrammatical error. If the sentence is both grammatically and contextually correct, select “No error” as\nthe correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No error"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**I. x2 – 10x+24 = 0\nII. 5y2 – 16y + 12 = 0\nIn each question two equations number (I) and (II) are given. You should solve both the equations and\nmark appropriate answer.",
+      "options": [
+        "If x=y or no relation can be established",
+        "If x>y",
+        "If x<y",
+        "If x≥y",
+        "If x≤y"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Quadratic Equations",
+      "subtopic": "Quadratic comparisons"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**I. 2x2 – 9x +10 = 0\nII. y2 – 12y+ 35 = 0\nIn each question two equations number (I) and (II) are given. You should solve both the equations and\nmark appropriate answer.",
+      "options": [
+        "If x=y or no relation can be established",
+        "If x>y",
+        "If x<y",
+        "If x≥y",
+        "If x≤y"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Quadratic Equations",
+      "subtopic": "Quadratic comparisons"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**I. 6x2 – 7x + 2 = 0\nII. 10y2 – 11y + 3 =0\nIn each question two equations number (I) and (II) are given. You should solve both the equations and\nmark appropriate answer.",
+      "options": [
+        "If x=y or no relation can be established",
+        "If x>y",
+        "If x<y",
+        "If x≥y",
+        "If x≤y"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Quadratic Equations",
+      "subtopic": "Quadratic comparisons"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**I. 2x2 + 19x + 42 = 0\nII. 2y2 + 7y + 5 = 0\nIn each question two equations number (I) and (II) are given. You should solve both the equations and\nmark appropriate answer.",
+      "options": [
+        "If x=y or no relation can be established",
+        "If x>y",
+        "If x<y",
+        "If x≥y",
+        "If x≤y"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Quadratic Equations",
+      "subtopic": "Quadratic comparisons"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**\nWhat approximate value come in the place of ‘x’ in the following questions.",
+      "options": [
+        "187",
+        "121",
+        "169",
+        "147",
+        "177"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20250823-1/27481739c9908c6dee81003527e2b1146eaedce2fd114db84c3f17616ce4032a.png",
+          "alt": "Question 70 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**39.98% of 249.99 + √196.04 = x2 + 55.93\nWhat approximate value come in the place of ‘x’ in the following questions.",
+      "options": [
+        "6",
+        "9",
+        "5",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**20.992-24.97% of 220.02-?=131.13\nWhat approximate value come in the place of ‘x’ in the following questions.",
+      "options": [
+        "225",
+        "125",
+        "255",
+        "145",
+        "290"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**24.212+12.16=?×(49.99% of 55.98)\nWhat approximate value come in the place of ‘x’ in the following questions.",
+      "options": [
+        "25",
+        "29",
+        "21",
+        "17",
+        "33"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |\n| --- | --- | --- |\n| A | 60 | 62.5% |\n| B | 198 | 66.5% |\n| C | 188 | 70% |\n| D | 76 | 60% |\n| E | 330 | 72% |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**The number of Red ball in A and E together is what percentage of number of blue balls in A and E\ntogether.",
+      "options": [
+        "230",
+        "220",
+        "240",
+        "280",
+        "260"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |\n| --- | --- | --- |\n| A | 60 | 62.5% |\n| B | 198 | 66.5% |\n| C | 188 | 70% |\n| D | 76 | 60% |\n| E | 330 | 72% |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**The sum of number of blue balls in B and number of red balls in C are how many less than number\nof red balls in E.",
+      "options": [
+        "55",
+        "10",
+        "50",
+        "58",
+        "56"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |  |\n| --- | --- | --- | --- |\n| A | 60 | 62.5% |  |\n| B | 198 | 66.5% |  |\n| C | 188 | 70% |  |\n| D | 76 | 60% |  |\n| E | 330 | 72% |  |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**Find the ratio of number of red balls in A and E together to number of blue balls in A.",
+      "options": [
+        "23:10",
+        "23:11",
+        "23:3",
+        "18:19",
+        "21:22"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |\n| --- | --- | --- |\n| A | 60 | 62.5% |\n| B | 198 | 66.5% |\n| C | 188 | 70% |\n| D | 76 | 60% |\n| E | 330 | 72% |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**Find the average number of red balls in B, D and E.",
+      "options": [
+        "355",
+        "353",
+        "350",
+        "389",
+        "386"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |\n| --- | --- | --- |\n| A | 60 | 62.5% |\n| B | 198 | 66.5% |\n| C | 188 | 70% |\n| D | 76 | 60% |\n| E | 330 | 72% |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**The number of balls in bag F is 25% more than red balls in E and the ratio of red balls in A and\nblue balls in F is 2:1. Find the red balls in F.",
+      "options": [
+        "685",
+        "680",
+        "630",
+        "620",
+        "600"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table given below shows the total number of red and blue balls in five different bags (A, B, C, D & E).\nit also shows the difference between red and blue balls and percentage of red balls with respect to total\nballs.\n\n| Total bags | Difference between red and blue balls | Percentage of red ball with respect to total balls |\n| --- | --- | --- |\n| A | 60 | 62.5% |\n| B | 198 | 66.5% |\n| C | 188 | 70% |\n| D | 76 | 60% |\n| E | 330 | 72% |\n\nTotal bags Difference between red and blue balls Percentage of red ball with respect to total balls",
+      "text": "**If 20% of total balls in A taken out and put into bag C and number of red balls in C become 400.\nFind the blue balls taken out from bag A.",
+      "options": [
+        "40",
+        "50",
+        "20",
+        "30",
+        "55"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20250823-1/2fb7e20d98eb4b464041a4af8c6610bf244a4096c07d83f44ff8299bda4399cb.png",
+          "alt": "Question 79 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Total item sold by E is what percentage more/less than total TV sold by D.",
+      "options": [
+        "31.57%",
+        "30%",
+        "36%",
+        "31%",
+        "31.25%"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Total items sold by Shop F is 20% more than that by shop C and the ratio of total TV sold and cell\nphone sold by shop F is 7:15. Find the number of TV sold by F.",
+      "options": [
+        "685",
+        "620",
+        "672",
+        "670",
+        "666"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the difference between sum of cell phone sold by C and E together and total items sold by A.",
+      "options": [
+        "685",
+        "620",
+        "600",
+        "680",
+        "660"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the ratio of TV sold by D to cell phones sold by B.",
+      "options": [
+        "19:10",
+        "19:11",
+        "10:19",
+        "18:19",
+        "19:22"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**If 12.5% of TV sold by D are defective and total items sold by D that are defective is 280. Find the\ndefective cell phones sold by D.",
+      "options": [
+        "185",
+        "120",
+        "100",
+        "180",
+        "186"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Average number of cell phone sold by B, C and E.",
+      "options": [
+        "900",
+        "720",
+        "400",
+        "800",
+        "620"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the information and answer the following question given below.\nThe information is about the staffs (lab assistant and professor) in three colleges.\nFor A – total lab assistant and total professor is 82.\nFor B – total lab assistant is 4 more than total lab assistant in C.\nFor C – total lab assistant is 6 less than total professor\nNote – total professor in A is 44 less than total lab assistant in B.\nTotal staffs in C is 24 more than that in A and total professor in al the college is 102.",
+      "text": "**Find the total staff in B.",
+      "options": [
+        "90",
+        "80",
+        "60",
+        "65",
+        "70"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the information and answer the following question given below.\nThe information is about the staffs (lab assistant and professor) in three colleges.\nFor A – total lab assistant and total professor is 82.\nFor B – total lab assistant is 4 more than total lab assistant in C.\nFor C – total lab assistant is 6 less than total professor\nNote – total professor in A is 44 less than total lab assistant in B.\nTotal staffs in C is 24 more than that in A and total professor in al the college is 102.",
+      "text": "**Find the ratio of total professors in B to total lab assistant in A.",
+      "options": [
+        "6:1",
+        "6:7",
+        "6:5",
+        "1:2",
+        "3:1"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the information and answer the following question given below.\nThe information is about the staffs (lab assistant and professor) in three colleges.\nFor A – total lab assistant and total professor is 82.\nFor B – total lab assistant is 4 more than total lab assistant in C.\nFor C – total lab assistant is 6 less than total professor\nNote – total professor in A is 44 less than total lab assistant in B.\nTotal staffs in C is 24 more than that in A and total professor in al the college is 102.",
+      "text": "**The ratio of total staff is in college D to lab assistant in A is 3:4. Total lab assistant in D is 20 less\nthan that in C. Find the professor in D.",
+      "options": [
+        "24",
+        "25",
+        "20",
+        "30",
+        "50"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the information and answer the following question given below.\nThe information is about the staffs (lab assistant and professor) in three colleges.\nFor A – total lab assistant and total professor is 82.\nFor B – total lab assistant is 4 more than total lab assistant in C.\nFor C – total lab assistant is 6 less than total professor\nNote – total professor in A is 44 less than total lab assistant in B.\nTotal staffs in C is 24 more than that in A and total professor in al the college is 102.",
+      "text": "**Total professor in A is what percentage of total staff in B.",
+      "options": [
+        "9.09%",
+        "11.11%",
+        "12.5%",
+        "30%",
+        "25%"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the information and answer the following question given below.\nThe information is about the staffs (lab assistant and professor) in three colleges.\nFor A – total lab assistant and total professor is 82.\nFor B – total lab assistant is 4 more than total lab assistant in C.\nFor C – total lab assistant is 6 less than total professor\nNote – total professor in A is 44 less than total lab assistant in B.\nTotal staffs in C is 24 more than that in A and total professor in al the college is 102.",
+      "text": "**Find the average of total lab assistant in A and C.",
+      "options": [
+        "61",
+        "62",
+        "63",
+        "64",
+        "65"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The boat goes downstream X kilometer in two hours. The same distance covered by boat in\nupstream in three hours. If the speed of stream is of 3km/h, then find 2X?",
+      "options": [
+        "12",
+        "18",
+        "28",
+        "24",
+        "30"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time, Speed & Distance (TSD)",
+      "subtopic": "Boats and streams"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A invest Rs. 6400 and B invest Rs. 7200 in a business. After 4 months, A withdrawal 30% of the\ninitial investment and C join with 40% of initial investment of B. After one year, the total profit is 90000.\nFind the profit of A and C(in Rs.) approximate?",
+      "options": [
+        "48486",
+        "42486",
+        "44494",
+        "57640",
+        "77865"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A jar contains milk and water. The ratio of milk and water is 8 : x. When 5 liters of milk and 30\nliters of water is added into the jar, then the ratio of milk to water becomes 1 : 1. Find x.",
+      "options": [
+        "6",
+        "2",
+        "5",
+        "3",
+        "Can’t Determined"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Averages & Mixtures",
+      "subtopic": "Mixtures"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A rectangular park having twice length of the breadth. A half pathway width of 4 cm having area\nof is 352 m². Find the length of the rectangular park (in meters)?",
+      "options": [
+        "92",
+        "180",
+        "184",
+        "176",
+        "88"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The speed of a train is 72 km/h and it crosses a platform in 25 seconds. If the train crosses an\nathlete whose speed is 18 km/h running in same direction of train in 10 seconds, then find the length\nof platform (in meters)?",
+      "options": [
+        "150",
+        "400",
+        "450",
+        "350",
+        "500"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time, Speed & Distance (TSD)",
+      "subtopic": "Trains"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The selling price of an article is Rs. 624 and a shopkeeper got a loss of 22%. If he marks up same\narticle at 30% above the cost price and get a profit of Rs. 84, then find the discount percentage allowed\nby the shopkeeper?",
+      "options": [
+        "7.5%",
+        "5%",
+        "20%",
+        "10%",
+        "15%"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Gopi invested Rs. X in scheme A at rate of 15% p.a. for two years. The amount received by Gopi\nfrom scheme A is reinvest in scheme B at the rate of 10% p.a. for two years on compound interest. If the\ndifference between interest received from A and B is 32.4, then find X?",
+      "options": [
+        "1500 Rs.",
+        "1200 Rs.",
+        "1000 Rs.",
+        "1800 Rs.",
+        "800 Rs."
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Interest"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**7 men, 15 women can complete a piece of work in 15 days and the same work is completed by 18\nmen and 20 women in eight days. If X men and 20 women can complete the work in 10 days. Then find\nX.",
+      "options": [
+        "18",
+        "16",
+        "24",
+        "12",
+        "20"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time & Work",
+      "subtopic": "Time and work"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A set of four consecutive multiple of four, and its average is 30. If another series which is five\nconsecutive even number series which lowest number is equal to second lowest multiple of these four\nconsecutive multiples of four. Find the highest number of five consecutive even number series?",
+      "options": [
+        "36",
+        "34",
+        "32",
+        "30",
+        "38"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The sum of the present ages of P & Q and R & Q is 64 years and 56 years, respectively. The ratio\nof the age of P after 12 years to the age of Q six years ago is 4:X. If the age of R after 12 years is 32 years,\nthen find X.",
+      "options": [
+        "1",
+        "5",
+        "3",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    }
+  ]
+}

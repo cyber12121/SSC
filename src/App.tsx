@@ -1,7 +1,7 @@
 import { recordRca, rcaCacheKey } from './utils/rcaPersistence';
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { BookOpen, Trophy, GraduationCap, LayoutDashboard, LogIn, LogOut, Loader2, AlertCircle, ListChecks, ChevronRight, ChevronLeft, Play, Layers, Bookmark as BookmarkIcon, BookMarked, Trash2, Shield, Crown, Zap, Flame, Star, History, RotateCcw, RotateCw, Calculator, Compass, Languages, Globe2, Clock, Target, Search, Filter, X, XCircle, Landmark, Scale, TrendingUp, Atom, Sparkles, FileText, Smartphone, Check, CheckSquare } from 'lucide-react';
+import { BookOpen, Trophy, GraduationCap, LayoutDashboard, LogIn, LogOut, Loader2, AlertCircle, ListChecks, ChevronRight, ChevronLeft, ChevronDown, Play, Layers, Bookmark as BookmarkIcon, BookMarked, Trash2, Shield, Crown, Zap, Flame, Star, History, RotateCcw, RotateCw, Calculator, Compass, Languages, Globe2, Clock, Target, Search, Filter, X, XCircle, Landmark, Scale, TrendingUp, Atom, Sparkles, FileText, Smartphone, Check, CheckSquare } from 'lucide-react';
 import { Chapter, SubjectData, QuizResult, Bookmark, Question } from './types';
 import { detectTopic, normalizeTopicTitle } from './utils/topicDetector';
 import { GK_SUBJECT_CONFIGS, GK_SUBJECT_LIST, GKSubjectId, getChapterGKSubject, getTopicGKSubject, formatGKSubTopicTitle } from './utils/gkSubjectHelper';
@@ -39,6 +39,7 @@ import { getMurphyUnitForChapter, MurphyMapping, FULL_MURPHY_PORTAL, getMurphyUn
 import { Rule120ChapterMeta, RULES_120_CATALOG, get120RulesForGrammarChapter } from './utils/rules120Grammar';
 import { BookmarksView } from './components/BookmarksView';
 import { PerformanceDashboard } from './components/PerformanceDashboard';
+import BankCorner from './components/BankCorner';
 import { getSubjectTheme, getQuestionId, formatAttemptDate, computeDashboardStats } from './utils/subjectThemes';
 import { findQuestionRca, RCA_TAG_CONFIG, loadBundledMockRcaMap, matchesSillySubFilter, SILLY_SUB_TYPES, syncRcaFromFirestore } from './utils/rcaHelper';
 import { RCATagType, RCAClassification } from './types';
@@ -158,6 +159,7 @@ export default function App() {
       window.removeEventListener('popstate', handleUrlChange);
     };
   }, []);
+  const [navMoreOpen, setNavMoreOpen] = useState(false);
   const [dailyThoughtSalt, setDailyThoughtSalt] = useState(0);
   const dailyThought = useMemo(() => getDailyThought(dailyThoughtSalt), [dailyThoughtSalt]);
   const [mockReportsList, setMockReportsList] = useState<MockScoreReport[]>(() => {
@@ -2637,40 +2639,31 @@ export default function App() {
       {view !== 'quiz' && view !== 'review' && (
         <nav className="bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-0 z-50 transition-colors">
           <div className="max-w-[1520px] mx-auto px-3 sm:px-6">
-            <div className="flex items-center justify-between h-14">
+            <div className="flex items-center justify-between h-14 gap-2">
               
-              {/* Brand & Context Switcher */}
-              <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+              {/* Brand */}
+              <div className="flex items-center gap-2.5 shrink-0">
                 <button
-                  onClick={resetToHome}
+                  onClick={() => { setNavMoreOpen(false); resetToHome(); }}
                   className="flex items-center gap-2.5 group cursor-pointer focus:outline-none"
-                  title="Go to Home"
+                  title="Go to Study Hub"
                 >
                   <div className="w-8 h-8 bg-blue-600 rounded-xl flex items-center justify-center shadow-xs shadow-blue-200 group-hover:scale-105 transition-transform">
                     <GraduationCap className="text-white w-4 h-4" />
                   </div>
-                  <span className="text-lg font-black tracking-tight text-slate-800">mock</span>
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="text-lg font-black tracking-tight text-slate-800">Sankalp</span>
+                    <span className="hidden sm:inline text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-100">
+                      CGL Prep
+                    </span>
+                  </div>
                 </button>
-
-                <div className="h-4 w-px bg-slate-200" />
-
-                <a
-                  href="https://cat-nu-ruby.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-2 py-0.5 rounded-full bg-purple-50 text-purple-700 hover:bg-purple-100 hover:text-purple-800 border border-purple-200/80 text-[11px] font-bold tracking-wide transition-all inline-flex items-center gap-1 shadow-2xs"
-                  title="Switch to CAT practice"
-                >
-                  <span>CAT</span>
-                  <span className="text-[9px] opacity-60">↗</span>
-                </a>
               </div>
 
-              {/* Desktop Nav Items */}
+              {/* Desktop Nav Items (Deduplicated & Grouped) */}
               <div className="hidden lg:flex items-center gap-1 xl:gap-1.5">
-                {/* 1. Practice */}
                 <button
-                  onClick={resetToHome}
+                  onClick={() => { setNavMoreOpen(false); resetToHome(); }}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     view === 'home'
                       ? 'bg-blue-50 text-blue-700 shadow-2xs'
@@ -2678,12 +2671,11 @@ export default function App() {
                   }`}
                 >
                   <BookOpen className="w-3.5 h-3.5" />
-                  <span>Practice</span>
+                  <span>Study Hub</span>
                 </button>
 
-                {/* 2. Drills */}
                 <button
-                  onClick={() => { setView('drill'); setSelectedSubject(null); setSelectedTopic(null); }}
+                  onClick={() => { setNavMoreOpen(false); setView('drill'); setSelectedSubject(null); setSelectedTopic(null); }}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     view === 'drill'
                       ? 'bg-blue-50 text-blue-700 shadow-2xs'
@@ -2694,9 +2686,8 @@ export default function App() {
                   <span>Drills</span>
                 </button>
 
-                {/* 3. Saved */}
                 <button
-                  onClick={() => { setView('bookmarks'); setSelectedBookmarkSubject(null); }}
+                  onClick={() => { setNavMoreOpen(false); setView('bookmarks'); setSelectedBookmarkSubject(null); }}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     view === 'bookmarks'
                       ? 'bg-blue-50 text-blue-700 shadow-2xs'
@@ -2710,9 +2701,8 @@ export default function App() {
                   )}
                 </button>
 
-                {/* 5. Analytics */}
                 <button
-                  onClick={() => setView('dashboard')}
+                  onClick={() => { setNavMoreOpen(false); setView('dashboard'); }}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     view === 'dashboard'
                       ? 'bg-blue-50 text-blue-700 shadow-2xs'
@@ -2723,9 +2713,8 @@ export default function App() {
                   <span>Analytics</span>
                 </button>
 
-                {/* 6. Mock Scores */}
                 <button
-                  onClick={() => setView('mockScores')}
+                  onClick={() => { setNavMoreOpen(false); setView('mockScores'); }}
                   className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     view === 'mockScores'
                       ? 'bg-blue-50 text-blue-700 shadow-2xs'
@@ -2736,25 +2725,79 @@ export default function App() {
                   <span>Scores</span>
                 </button>
 
-                {/* 7. My Mistakes */}
-                <button
-                  onClick={() => setView('botErrors')}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
-                    view === 'botErrors'
-                      ? 'bg-rose-50 text-rose-700 shadow-2xs'
-                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/70'
-                  }`}
-                  title="Personal Mistake Notebook"
-                >
-                  <span className="text-xs">📕</span>
-                  <span>My Mistakes</span>
-                </button>
+                {/* Grouped Secondary Tools Dropdown */}
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={() => setNavMoreOpen(prev => !prev)}
+                    aria-expanded={navMoreOpen}
+                    className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs xl:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer ${
+                      view === 'botErrors' || navMoreOpen
+                        ? 'bg-slate-100 text-slate-900'
+                        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/70'
+                    }`}
+                  >
+                    <span>More</span>
+                    <ChevronDown className={`w-3.5 h-3.5 transition-transform ${navMoreOpen ? 'rotate-180' : ''}`} />
+                  </button>
+
+                  {navMoreOpen && (
+                    <div
+                      className="absolute right-0 mt-1.5 w-52 rounded-xl bg-white border border-slate-200 shadow-lg py-1.5 z-50"
+                      onMouseLeave={() => setNavMoreOpen(false)}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => { setView('botErrors'); setNavMoreOpen(false); }}
+                        className={`w-full px-3.5 py-2 text-left text-xs font-semibold flex items-center gap-2 hover:bg-slate-50 cursor-pointer ${
+                          view === 'botErrors' ? 'text-rose-700 bg-rose-50/70' : 'text-slate-700'
+                        }`}
+                      >
+                        <span>📕</span>
+                        <span>My Mistakes</span>
+                      </button>
+
+                      <a
+                        href="https://cat-nu-ruby.vercel.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => setNavMoreOpen(false)}
+                        className="w-full px-3.5 py-2 text-left text-xs font-semibold text-purple-700 hover:bg-purple-50 flex items-center justify-between"
+                      >
+                        <span>CAT Practice</span>
+                        <span className="text-[10px] opacity-70">↗</span>
+                      </a>
+
+                      {deferredPrompt && !isAppInstalled && (
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            setNavMoreOpen(false);
+                            if (!deferredPrompt) return;
+                            deferredPrompt.prompt();
+                            const choice = await deferredPrompt.userChoice;
+                            if (choice && choice.outcome === 'accepted') {
+                              setDeferredPrompt(null);
+                            }
+                          }}
+                          className="w-full px-3.5 py-2 text-left text-xs font-semibold text-emerald-700 hover:bg-emerald-50 flex items-center gap-2 cursor-pointer"
+                        >
+                          <Smartphone className="w-3.5 h-3.5" />
+                          <span>Install App</span>
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
               </div>
 
               {/* Utility & Actions Right Cluster */}
-              <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-                {/* Mode Switcher Segmented Control */}
-                <div className="flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200/90 text-xs font-semibold">
+              <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                {/* Quiz Mode Switcher */}
+                <div
+                  className="flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200/90 text-xs font-semibold"
+                  title="Default quiz mode: Practice or Timed Mock"
+                >
                   <button
                     onClick={() => setQuizModePersisted('practice')}
                     className={`px-2.5 py-1 rounded-md transition-all flex items-center gap-1 cursor-pointer text-xs ${
@@ -2796,25 +2839,6 @@ export default function App() {
 
                 {/* Theme Selector */}
                 <ThemeSelector isCompact />
-
-                {/* PWA Install Button */}
-                {deferredPrompt && !isAppInstalled && (
-                  <button
-                    onClick={async () => {
-                      if (!deferredPrompt) return;
-                      deferredPrompt.prompt();
-                      const choice = await deferredPrompt.userChoice;
-                      if (choice && choice.outcome === 'accepted') {
-                        setDeferredPrompt(null);
-                      }
-                    }}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-all shadow-2xs cursor-pointer animate-pulse"
-                    title="Install SSC CGL App to your Home Screen"
-                  >
-                    <Smartphone className="w-3.5 h-3.5" />
-                    <span className="hidden sm:inline">Install App</span>
-                  </button>
-                )}
 
                 {/* User / Login */}
                 {user ? (
@@ -2869,8 +2893,22 @@ export default function App() {
               >
                 {!selectedSubject ? (
                   <>
-                    {/* ─── Minimalist Practice & Preparation Hub (Stitch Design) ─── */}
-                    {/* Dashboard Header Hero */}
+                    {/* Exam Track Switcher Bar: SSC CGL (active) vs Banking Track (Bank Corner) */}
+                    <div className="mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-white px-4 py-3 shadow-xs">
+                      <div className="flex items-center gap-2.5 flex-wrap">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-600 text-white text-[11px] font-bold tracking-wide">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-300" />
+                          Active Track: SSC CGL
+                        </span>
+                        <span className="text-xs text-slate-500 font-medium">
+                          {category === 'chapterBank' ? 'Chapter Bank Practice' : 'Mock Error Revision'} · {quizMode === 'mock' ? 'Timed Mock Mode' : 'Practice Mode'}
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2.5 flex-wrap">
+                        <span className="text-[11px] font-semibold text-slate-500">Banking Exams (SBI PO Prelims):</span>
+                        <BankCorner owner={user?.uid ?? 'guest'} />
+                      </div>
+                    </div>
                     <section className="bg-white rounded-2xl border border-slate-200/80 p-5 sm:p-6 shadow-xs relative overflow-hidden mb-5" data-purpose="hero-header">
                       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600"></div>
                       <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5">
@@ -3037,10 +3075,10 @@ export default function App() {
                                         e.stopPropagation();
                                         handleAskAiSubject(subject);
                                       }}
-                                      className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-semibold bg-purple-50 text-purple-700 border border-purple-100 hover:bg-purple-100 transition-colors cursor-pointer"
-                                      title={`Ask Tommy AI about ${subject}`}
+                                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-600 hover:text-white transition-colors cursor-pointer"
+                                      title={`Subject AI Tutor: analyze ${subject} chapters & weak areas`}
                                     >
-                                      <Sparkles className="w-2.5 h-2.5 text-purple-600" />
+                                      <Sparkles className="w-2.5 h-2.5" />
                                       <span>AI Tutor</span>
                                     </button>
                                     <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600">
@@ -3317,8 +3355,33 @@ export default function App() {
                             })}
                           </div>
                         ) : (
-                          <div className="py-6 text-center text-xs text-slate-400">
-                            No quiz attempts recorded yet. Select any subject above to begin practicing.
+                          <div className="my-3 rounded-xl border border-dashed border-slate-200 bg-slate-50/70 p-5 text-center">
+                            <p className="text-sm font-bold text-slate-800">Start your first practice session</p>
+                            <p className="mt-1 text-xs text-slate-500 max-w-md mx-auto">
+                              No quiz attempts recorded yet. Pick a subject above or launch a quick drill to begin tracking accuracy and speed.
+                            </p>
+                            <div className="mt-3.5 flex items-center justify-center gap-2.5 flex-wrap">
+                              <button
+                                type="button"
+                                onClick={() => setView('drill')}
+                                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition-colors cursor-pointer"
+                              >
+                                <Zap className="w-3.5 h-3.5" />
+                                <span>Start Speed Drill</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setSelectedSubject('Mathematics');
+                                  setSelectedMathSection('top500');
+                                  setSelectedTopic(null);
+                                }}
+                                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 text-xs font-bold transition-colors cursor-pointer"
+                              >
+                                <Calculator className="w-3.5 h-3.5 text-blue-600" />
+                                <span>Practice Math</span>
+                              </button>
+                            </div>
                           </div>
                         )}
                       </div>
@@ -3339,29 +3402,46 @@ export default function App() {
                             </span>
                           </div>
 
-                          {/* 2x2 Metric Stat Boxes */}
-                          <div className="grid grid-cols-2 gap-2 mb-3">
-                            {/* Solved Metric */}
-                            <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
-                              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">SOLVED</span>
-                              <div className="text-xl font-extrabold text-slate-900 leading-tight">{dashboardStats.totalQuestions}</div>
+                          {/* 2x2 Metric Stat Boxes or Guided Empty State */}
+                          {dashboardStats.totalQuizzes === 0 ? (
+                            <div className="rounded-xl border border-dashed border-slate-200 bg-slate-50/70 p-4 text-center mb-3">
+                              <p className="text-xs font-bold text-slate-800">Readiness metrics unlock after 1 quiz</p>
+                              <p className="mt-1 text-[11px] text-slate-500">
+                                Solve a chapter set or speed drill to see your accuracy, speed per question, and progress.
+                              </p>
+                              <button
+                                type="button"
+                                onClick={() => setView('drill')}
+                                className="mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-colors cursor-pointer"
+                              >
+                                <Zap className="w-3.5 h-3.5" />
+                                <span>Start Quick Drill</span>
+                              </button>
                             </div>
-                            {/* Accuracy Metric */}
-                            <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
-                              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">ACCURACY</span>
-                              <div className="text-xl font-extrabold text-emerald-600 leading-tight">{dashboardStats.overallAccuracy}%</div>
+                          ) : (
+                            <div className="grid grid-cols-2 gap-2 mb-3">
+                              {/* Solved Metric */}
+                              <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">SOLVED</span>
+                                <div className="text-xl font-extrabold text-slate-900 leading-tight">{dashboardStats.totalQuestions}</div>
+                              </div>
+                              {/* Accuracy Metric */}
+                              <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">ACCURACY</span>
+                                <div className="text-xl font-extrabold text-emerald-600 leading-tight">{dashboardStats.overallAccuracy}%</div>
+                              </div>
+                              {/* Quizzes Metric */}
+                              <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">QUIZZES</span>
+                                <div className="text-xl font-extrabold text-blue-600 leading-tight">{dashboardStats.totalQuizzes}</div>
+                              </div>
+                              {/* Avg Time Metric */}
+                              <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
+                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">AVG TIME</span>
+                                <div className="text-xl font-extrabold text-amber-600 leading-tight">{dashboardStats.avgTimePerQ}s</div>
+                              </div>
                             </div>
-                            {/* Quizzes Metric */}
-                            <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
-                              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">QUIZZES</span>
-                              <div className="text-xl font-extrabold text-blue-600 leading-tight">{dashboardStats.totalQuizzes}</div>
-                            </div>
-                            {/* Avg Time Metric */}
-                            <div className="p-2.5 rounded-xl bg-slate-50/70 border border-slate-100">
-                              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-0.5">AVG TIME</span>
-                              <div className="text-xl font-extrabold text-amber-600 leading-tight">{dashboardStats.avgTimePerQ}s</div>
-                            </div>
-                          </div>
+                          )}
                         </div>
 
                         {/* Action Button */}

@@ -1,0 +1,1852 @@
+{
+  "id": "ibps-po-pre-20260822-2",
+  "title": "IBPS PO Pre 2026 · 22 Aug 2026 · Shift 2",
+  "questions": [
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: H = J ≥ K; K < L; L ≤ G < B\nConclusions:\nI. J > L\nII. K < B\nIn this question, the relationship between different element is shown in the statements. The statements\nare followed by two conclusions. Give answer:",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If neither conclusion I nor II is true",
+        "If both conclusions I and II are true"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the following information carefully and answer the questions given below.\nSix persons – A, B, C, D, E and F – were born on either the 13th or 26th of three different months – April,\nMay and June of the same year. Each person likes a different cuisine – Chinese, Italian, Mexican, Thai,\nKorean and Lebanese. Two persons were born between F and the one who likes Mexican cuisine. F was\nnot born in the month having even number of days. D was born on an even date two persons before the\none who likes Thai cuisine. C was born before D but doesn’t like Mexican cuisine. Only one person was\nborn between C and the one who likes Chinese cuisine. The one who likes Chinese was not born after\nthe one who likes Korean. A was born two persons after the one who likes Italian. E was born in June\nmonth.",
+      "text": "**Who among the following likes Lebanese cuisine?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the following information carefully and answer the questions given below.\nSix persons – A, B, C, D, E and F – were born on either the 13th or 26th of three different months – April,\nMay and June of the same year. Each person likes a different cuisine – Chinese, Italian, Mexican, Thai,\nKorean and Lebanese. Two persons were born between F and the one who likes Mexican cuisine. F was\nnot born in the month having even number of days. D was born on an even date two persons before the\none who likes Thai cuisine. C was born before D but doesn’t like Mexican cuisine. Only one person was\nborn between C and the one who likes Chinese cuisine. The one who likes Chinese was not born after\nthe one who likes Korean. A was born two persons after the one who likes Italian. E was born in June\nmonth.",
+      "text": "**On which of the following dates was B born?",
+      "options": [
+        "13th May",
+        "26th June",
+        "13th June",
+        "26th May",
+        "13th April"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/25aed512197b6cd79a4cce1b813dc208f6de345d9274b8db2efc5a9527047501.jpg",
+          "alt": "Question 3 figure",
+          "type": "img"
+        },
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/1216af403a7d566b01bf7f47e78cd7e893fe87143c2b2f6198054337c2f22097.jpg",
+          "alt": "Question 3 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the following information carefully and answer the questions given below.\nSix persons – A, B, C, D, E and F – were born on either the 13th or 26th of three different months – April,\nMay and June of the same year. Each person likes a different cuisine – Chinese, Italian, Mexican, Thai,\nKorean and Lebanese. Two persons were born between F and the one who likes Mexican cuisine. F was\nnot born in the month having even number of days. D was born on an even date two persons before the\none who likes Thai cuisine. C was born before D but doesn’t like Mexican cuisine. Only one person was\nborn between C and the one who likes Chinese cuisine. The one who likes Chinese was not born after\nthe one who likes Korean. A was born two persons after the one who likes Italian. E was born in June\nmonth.",
+      "text": "**Which of the following combinations is correct?",
+      "options": [
+        "C – 13th May – Thai",
+        "E – 26th April – Mexican",
+        "F – 26th May – Korean",
+        "A – 13th June – Chinese",
+        "B – 26th June – Mexican"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the following information carefully and answer the questions given below.\nSix persons – A, B, C, D, E and F – were born on either the 13th or 26th of three different months – April,\nMay and June of the same year. Each person likes a different cuisine – Chinese, Italian, Mexican, Thai,\nKorean and Lebanese. Two persons were born between F and the one who likes Mexican cuisine. F was\nnot born in the month having even number of days. D was born on an even date two persons before the\none who likes Thai cuisine. C was born before D but doesn’t like Mexican cuisine. Only one person was\nborn between C and the one who likes Chinese cuisine. The one who likes Chinese was not born after\nthe one who likes Korean. A was born two persons after the one who likes Italian. E was born in June\nmonth.",
+      "text": "**Who among the following was born on 26th May?",
+      "options": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the following information carefully and answer the questions given below.\nSix persons – A, B, C, D, E and F – were born on either the 13th or 26th of three different months – April,\nMay and June of the same year. Each person likes a different cuisine – Chinese, Italian, Mexican, Thai,\nKorean and Lebanese. Two persons were born between F and the one who likes Mexican cuisine. F was\nnot born in the month having even number of days. D was born on an even date two persons before the\none who likes Thai cuisine. C was born before D but doesn’t like Mexican cuisine. Only one person was\nborn between C and the one who likes Chinese cuisine. The one who likes Chinese was not born after\nthe one who likes Korean. A was born two persons after the one who likes Italian. E was born in June\nmonth.",
+      "text": "**Four of the following five are alike in a certain way and thus form a group. Find the one which doesn’t\nbelong to the group?",
+      "options": [
+        "The one who likes Lebanese",
+        "E",
+        "B",
+        "The one who was born in the same month as F.",
+        "The one who likes Chinese"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Month scheduling with attributes"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**If in the given word “ ABBREVIATORY” vowel is replaced with its immediately succeeding letter and\nconsonant is replaced with its immediately preceding letter. Then the repeated letters are dropped.\nWhich among the following letter is second letter from the right end after arrangement?",
+      "options": [
+        "F",
+        "U",
+        "J",
+        "P",
+        "S"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nSome trees are green.\nNo wood is brown.\nOnly a few brown are green.\nConclusions:\nI. All trees are wood.\nII. Some trees are not wood.\nIn the questions below, some statements are given followed by some conclusions. You have to take the\ngiven statements to be true even if they seem to be at variance with commonly known facts. Read all the\nconclusions and then decide which of the given conclusions logically follow from the given statements,\ndisregarding commonly known facts.",
+      "options": [
+        "If only II follows",
+        "If only I follows",
+        "If either I or II follows",
+        "If neither I nor II follows",
+        "If both I and II follow"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nA few 345 are 836\nOnly 836 is 912\nNo 345 is 523\nConclusions:\nI. Some 523 being 836 is a possibility\nII. Some 912 is 345\nIn the question below, some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts and then decide which of the given conclusions logically follows from the given statements,\ndisregarding commonly known facts. Give answer:",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either conclusion I or II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nSeven persons – A, B, C, D, E, F and G – sit around a circular table, but not necessarily in the same order.\nSome of them face the centre, while others face outside. The number of persons facing inside is more\nthan the number of persons facing outside.\nG sits fifth to the right of E. One person sits between G and D. A sits immediate right of D. A is not the\nimmediate neighbour of B and G. F sits third to the left of A. Immediate neighbours of F doesn’t face the\nsame direction. B sits second to the right of F. F and B faces the same direction. C and B doesn’t face the\nsame direction.",
+      "text": "**Who among the following sits second to the right of C?",
+      "options": [
+        "A",
+        "B",
+        "D",
+        "C",
+        "F"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Circular seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nSeven persons – A, B, C, D, E, F and G – sit around a circular table, but not necessarily in the same order.\nSome of them face the centre, while others face outside. The number of persons facing inside is more\nthan the number of persons facing outside.\nG sits fifth to the right of E. One person sits between G and D. A sits immediate right of D. A is not the\nimmediate neighbour of B and G. F sits third to the left of A. Immediate neighbours of F doesn’t face the\nsame direction. B sits second to the right of F. F and B faces the same direction. C and B doesn’t face the\nsame direction.",
+      "text": "**How many persons sit between A and B when counted from the left of B?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "None"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Circular seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nSeven persons – A, B, C, D, E, F and G – sit around a circular table, but not necessarily in the same order.\nSome of them face the centre, while others face outside. The number of persons facing inside is more\nthan the number of persons facing outside.\nG sits fifth to the right of E. One person sits between G and D. A sits immediate right of D. A is not the\nimmediate neighbour of B and G. F sits third to the left of A. Immediate neighbours of F doesn’t face the\nsame direction. B sits second to the right of F. F and B faces the same direction. C and B doesn’t face the\nsame direction.",
+      "text": "**What is the position of E with respect to the one who sits immediate right of F?",
+      "options": [
+        "Immediate right",
+        "Second to the left",
+        "Third to the right",
+        "Second to the right",
+        "Immediate left"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Circular seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nSeven persons – A, B, C, D, E, F and G – sit around a circular table, but not necessarily in the same order.\nSome of them face the centre, while others face outside. The number of persons facing inside is more\nthan the number of persons facing outside.\nG sits fifth to the right of E. One person sits between G and D. A sits immediate right of D. A is not the\nimmediate neighbour of B and G. F sits third to the left of A. Immediate neighbours of F doesn’t face the\nsame direction. B sits second to the right of F. F and B faces the same direction. C and B doesn’t face the\nsame direction.",
+      "text": "**Four of the following five are alike in a certain manner and form a group. Which of the following\ndoes not belong to the group?",
+      "options": [
+        "G",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Circular seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nSeven persons – A, B, C, D, E, F and G – sit around a circular table, but not necessarily in the same order.\nSome of them face the centre, while others face outside. The number of persons facing inside is more\nthan the number of persons facing outside.\nG sits fifth to the right of E. One person sits between G and D. A sits immediate right of D. A is not the\nimmediate neighbour of B and G. F sits third to the left of A. Immediate neighbours of F doesn’t face the\nsame direction. B sits second to the right of F. F and B faces the same direction. C and B doesn’t face the\nsame direction.",
+      "text": "**Which of the following statements is/are true?",
+      "options": [
+        "No one sits between C and F.",
+        "As many persons sit between D and E when counting from right of D as between G and B when counting from left of B.",
+        "A faces outside.",
+        "E is not the immediate neighbour of F.",
+        "None is true."
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Circular seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nIn a certain coded language:\n“Exam stress accelerates difficulty” is coded as “dx tg mb ep”\n“Stress curtail focus exam” is coded as “sa mb vw dx”\n“Difficulty requires full focus” is coded as “tg lp sa vd”\n“Full stress curtail accelerates” is coded as “lp mb vw ep”",
+      "text": "**What is the code for ‘curtail’ in the given code language?",
+      "options": [
+        "dx",
+        "mb",
+        "ep",
+        "tg",
+        "vw"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter / substitution coding"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nIn a certain coded language:\n“Exam stress accelerates difficulty” is coded as “dx tg mb ep”\n“Stress curtail focus exam” is coded as “sa mb vw dx”\n“Difficulty requires full focus” is coded as “tg lp sa vd”\n“Full stress curtail accelerates” is coded as “lp mb vw ep”",
+      "text": "**Which word is coded as ‘dx lp’?",
+      "options": [
+        "Focus difficulty",
+        "Full focus",
+        "Requires exam",
+        "Requires full",
+        "Full exam"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter / substitution coding"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nIn a certain coded language:\n“Exam stress accelerates difficulty” is coded as “dx tg mb ep”\n“Stress curtail focus exam” is coded as “sa mb vw dx”\n“Difficulty requires full focus” is coded as “tg lp sa vd”\n“Full stress curtail accelerates” is coded as “lp mb vw ep”",
+      "text": "**Which statement is definitely correct?",
+      "options": [
+        "Exam - mb",
+        "Stress - ep",
+        "Curtail - tg",
+        "Focus - sa",
+        "None of these"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter / substitution coding"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nIn a certain coded language:\n“Exam stress accelerates difficulty” is coded as “dx tg mb ep”\n“Stress curtail focus exam” is coded as “sa mb vw dx”\n“Difficulty requires full focus” is coded as “tg lp sa vd”\n“Full stress curtail accelerates” is coded as “lp mb vw ep”",
+      "text": "**Which among the following words is coded as ‘Requires difficulty’?",
+      "options": [
+        "dx vd",
+        "vd tg",
+        "lp sa",
+        "tg dx",
+        "mb ep"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Coding-Decoding",
+      "subtopic": "Letter / substitution coding"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**If we form a four-letter meaningful word by using the 1st, 3rd, 5th and 6th letters from the left end\nof the word “IMPORTANCE”, then which of the following will be the first letter of the meaningful word\nthus formed? If more than one meaningful word is formed mark Y as your answer. If no meaningful word\nis formed, mark X as your answer.",
+      "options": [
+        "R",
+        "Y",
+        "T",
+        "P",
+        "X"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Word formation"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**The given statements establish relationships among different elements, followed by two\nconclusions. Carefully evaluate the conclusions and choose the correct answer.\nStatements: F > R ≥ D > M ≤ V < L; M > G > Q\nConclusions:\nI. R > Q\nII. L < G",
+      "options": [
+        "If only conclusion I is true.",
+        "If only conclusion II is true.",
+        "If either conclusion I or II is true.",
+        "If neither conclusion I nor II is true.",
+        "If both conclusions I and II are true."
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**In the following questions, certain relationships among various elements are given in the\nstatements. Each set of statements is followed by two conclusions. Carefully analyze the statements and\ndetermine which of the given conclusions logically follow from them.\nStatements: A = B < C < D; F > G = H < J; D ≤ E = GConclusions:\nI. J > A\nII. E ≤ C",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If both conclusions I and II are true",
+        "If neither conclusion I nor II is true"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Inequalities",
+      "subtopic": "Coded / direct inequalities"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**The one who likes Cake lives on which floor?\nGo through the given information carefully and answer the question based on it.\nA, B, C, D, E, and F occupy different floors of a six-storey building, with Floor 1 being the lowest and Floor\n6 the highest. Each of them likes a unique dessert—Cake, Ice Cream, Pastry, Pudding, Brownie, or\nCookie—not necessarily in the same order.\nE lives on a prime number floor. The one who likes Icecream lives two floors below E. The number of\nfloors below the floor on which the one who likes Icecream lives is same as the number of floors above\nthe floor on which B lives. One person lives between B and F. F lives immediately above the one who\nlikes Pastry. F doesn't live on the topmost floor. The one who likes Pudding lives two floors above A. A\nlives above the one who likes Brownie but below C. C doesn't like Cookie.",
+      "options": [
+        "Second",
+        "Third",
+        "Fourth",
+        "Fifth",
+        "Sixth"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Which dessert does F like?\nGo through the given information carefully and answer the question based on it.\nA, B, C, D, E, and F occupy different floors of a six-storey building, with Floor 1 being the lowest and Floor\n6 the highest. Each of them likes a unique dessert—Cake, Ice Cream, Pastry, Pudding, Brownie, or\nCookie—not necessarily in the same order.\nE lives on a prime number floor. The one who likes Icecream lives two floors below E. The number of\nfloors below the floor on which the one who likes Icecream lives is same as the number of floors above\nthe floor on which B lives. One person lives between B and F. F lives immediately above the one who\nlikes Pastry. F doesn't live on the topmost floor. The one who likes Pudding lives two floors above A. A\nlives above the one who likes Brownie but below C. C doesn't like Cookie.",
+      "options": [
+        "Cake",
+        "Icecream",
+        "Brownie",
+        "Cookie",
+        "Pudding"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How many persons live between D and the one who likes Pudding?\nGo through the given information carefully and answer the question based on it.\nA, B, C, D, E, and F occupy different floors of a six-storey building, with Floor 1 being the lowest and Floor\n6 the highest. Each of them likes a unique dessert—Cake, Ice Cream, Pastry, Pudding, Brownie, or\nCookie—not necessarily in the same order.\nE lives on a prime number floor. The one who likes Icecream lives two floors below E. The number of\nfloors below the floor on which the one who likes Icecream lives is same as the number of floors above\nthe floor on which B lives. One person lives between B and F. F lives immediately above the one who\nlikes Pastry. F doesn't live on the topmost floor. The one who likes Pudding lives two floors above A. A\nlives above the one who likes Brownie but below C. C doesn't like Cookie.",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Which of the following should be the correct combination?\nGo through the given information carefully and answer the question based on it.\nA, B, C, D, E, and F occupy different floors of a six-storey building, with Floor 1 being the lowest and Floor\n6 the highest. Each of them likes a unique dessert—Cake, Ice Cream, Pastry, Pudding, Brownie, or\nCookie—not necessarily in the same order.\nE lives on a prime number floor. The one who likes Icecream lives two floors below E. The number of\nfloors below the floor on which the one who likes Icecream lives is same as the number of floors above\nthe floor on which B lives. One person lives between B and F. F lives immediately above the one who\nlikes Pastry. F doesn't live on the topmost floor. The one who likes Pudding lives two floors above A. A\nlives above the one who likes Brownie but below C. C doesn't like Cookie.",
+      "options": [
+        "B – Cookie, 6th floor",
+        "A – Pudding, 2nd floor",
+        "E – Pudding, 5th floor",
+        "D – Cookie, 1st floor",
+        "None is correct"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Who lives immediately below C?\nGo through the given information carefully and answer the question based on it.\nA, B, C, D, E, and F occupy different floors of a six-storey building, with Floor 1 being the lowest and Floor\n6 the highest. Each of them likes a unique dessert—Cake, Ice Cream, Pastry, Pudding, Brownie, or\nCookie—not necessarily in the same order.\nE lives on a prime number floor. The one who likes Icecream lives two floors below E. The number of\nfloors below the floor on which the one who likes Icecream lives is same as the number of floors above\nthe floor on which B lives. One person lives between B and F. F lives immediately above the one who\nlikes Pastry. F doesn't live on the topmost floor. The one who likes Pudding lives two floors above A. A\nlives above the one who likes Brownie but below C. C doesn't like Cookie.",
+      "options": [
+        "The one who likes Cake",
+        "B",
+        "F",
+        "The one who likes Pudding",
+        "The one who likes Pastry"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**In the number ‘6537189243’, how many pair of digits have the same number of digits between\nthem as in the number series (forward and backward order both)?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Three",
+        "More than four"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nR is the only son of F and is not married. P is the brother-in-law of L. F and G are brothers. T is the\ndaughter-in-law of L. Q is the grandchild of K who is the mother of G. M is the son-in-law of F. G doesn’t\nhave a child and is not married. K has a sibling.",
+      "text": "**How is uncle of Q related to L?",
+      "options": [
+        "Uncle",
+        "Nephew",
+        "Grandson",
+        "Son",
+        "Cannot be determined"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nR is the only son of F and is not married. P is the brother-in-law of L. F and G are brothers. T is the\ndaughter-in-law of L. Q is the grandchild of K who is the mother of G. M is the son-in-law of F. G doesn’t\nhave a child and is not married. K has a sibling.",
+      "text": "**How R related to M?",
+      "options": [
+        "Father",
+        "Uncle",
+        "Grandfather",
+        "Father-in-law",
+        "Brother-in-law"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below.\nR is the only son of F and is not married. P is the brother-in-law of L. F and G are brothers. T is the\ndaughter-in-law of L. Q is the grandchild of K who is the mother of G. M is the son-in-law of F. G doesn’t\nhave a child and is not married. K has a sibling.",
+      "text": "**If G is married to S, then how many female members are there in the family?",
+      "options": [
+        "Five",
+        "Four",
+        "Three",
+        "Six",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Blood Relations",
+      "subtopic": "Family relationships"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information given below carefully and answer the questions that follow.\nNine persons—A, B, C, D, E, F, G, H, and I—belong to three different countries: India, the USA, and Japan,\nthough not necessarily in the same order. At least two but no more than four persons belong to each\ncountry.\nD and H are from the same country. G and D are from different countries but G is not from Japan. C and\nE are from different countries. E is neither from USA nor from the same country as G. H and E are from\ndifferent countries. C is not from USA. G and C are from different countries. Even number of persons are\nfrom USA. A and I are from the same country. B, G and I are from different countries. B is not from India.",
+      "text": "**Who among the following is from Japan?",
+      "options": [
+        "A",
+        "C",
+        "E",
+        "I",
+        "F"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information given below carefully and answer the questions that follow.\nNine persons—A, B, C, D, E, F, G, H, and I—belong to three different countries: India, the USA, and Japan,\nthough not necessarily in the same order. At least two but no more than four persons belong to each\ncountry.\nD and H are from the same country. G and D are from different countries but G is not from Japan. C and\nE are from different countries. E is neither from USA nor from the same country as G. H and E are from\ndifferent countries. C is not from USA. G and C are from different countries. Even number of persons are\nfrom USA. A and I are from the same country. B, G and I are from different countries. B is not from India.",
+      "text": "**Who among the following is from India?",
+      "options": [
+        "F",
+        "H",
+        "A",
+        "I",
+        "Both A and I"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information given below carefully and answer the questions that follow.\nNine persons—A, B, C, D, E, F, G, H, and I—belong to three different countries: India, the USA, and Japan,\nthough not necessarily in the same order. At least two but no more than four persons belong to each\ncountry.\nD and H are from the same country. G and D are from different countries but G is not from Japan. C and\nE are from different countries. E is neither from USA nor from the same country as G. H and E are from\ndifferent countries. C is not from USA. G and C are from different countries. Even number of persons are\nfrom USA. A and I are from the same country. B, G and I are from different countries. B is not from India.",
+      "text": "**Which among the following pairs is from the same country?",
+      "options": [
+        "A and H",
+        "C and E",
+        "F and I",
+        "B and D",
+        "E and G"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information given below carefully and answer the questions that follow.\nNine persons—A, B, C, D, E, F, G, H, and I—belong to three different countries: India, the USA, and Japan,\nthough not necessarily in the same order. At least two but no more than four persons belong to each\ncountry.\nD and H are from the same country. G and D are from different countries but G is not from Japan. C and\nE are from different countries. E is neither from USA nor from the same country as G. H and E are from\ndifferent countries. C is not from USA. G and C are from different countries. Even number of persons are\nfrom USA. A and I are from the same country. B, G and I are from different countries. B is not from India.",
+      "text": "**Which of the following statements is not true?\nI. A is from India.\nII. I and F are from the same country.\nIII. More than three persons are from Japan",
+      "options": [
+        "Only I and III",
+        "Only III",
+        "Only II",
+        "Only I and II",
+        "All I, II and III"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Read the information given below carefully and answer the questions that follow.\nNine persons—A, B, C, D, E, F, G, H, and I—belong to three different countries: India, the USA, and Japan,\nthough not necessarily in the same order. At least two but no more than four persons belong to each\ncountry.\nD and H are from the same country. G and D are from different countries but G is not from Japan. C and\nE are from different countries. E is neither from USA nor from the same country as G. H and E are from\ndifferent countries. C is not from USA. G and C are from different countries. Even number of persons are\nfrom USA. A and I are from the same country. B, G and I are from different countries. B is not from India.",
+      "text": "**Which of the following combinations is correct?",
+      "options": [
+        "G – India",
+        "C – India",
+        "E – USA",
+        "F – Japan",
+        "H – Japan"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Order & Ranking",
+      "subtopic": "Comparison ranking"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The clean technology (A) project is an effort (B) to deliver solar power (C) to remote villages\n(D) using modern energy (E).\nIn the question below few words are given in bold. These words may not be in their correct position.\nThe sentence is then followed by options with the correct combination of words that should replace\neach other in order to make the sentence grammatically and contextually correct. Find the correct\ncombination of the words that should be interchanged.",
+      "options": [
+        "A-E",
+        "A-E & B-C",
+        "B-C",
+        "A-C & B-D",
+        "No interchange required"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**He _____________ the oversight and explained why the remaining data was still ___________ to the\nanalysis.\nIn the sentence below, there are two blank spaces. Choose the correct pair of words from the given\noptions to fill in the blanks in the respective order, ensuring grammatical accuracy and coherence.",
+      "options": [
+        "exclaimed, assistant",
+        "distinguished, significant",
+        "consider, irrelevant",
+        "admitted, relevant",
+        "ignored, essential"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The findings were _____________ to the panel, prompting officials to ______________ a policy shift.\nIn the sentence below, there are two blank spaces. Choose the correct pair of words from the given\noptions to fill in the blanks in the respective order, ensuring grammatical accuracy and coherence.",
+      "options": [
+        "discarded, prove",
+        "authorized, verify",
+        "presented, declare",
+        "withheld, justify",
+        "misplaced, accuse"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The committee explored an _____________ strategy after the primary resources were ______________.\nIn the sentence below, there are two blank spaces. Choose the correct pair of words from the given\noptions to fill in the blanks in the respective order, ensuring grammatical accuracy and coherence.",
+      "options": [
+        "admissive, deployed",
+        "alternative, depleted",
+        "guaranteed, over",
+        "sufficient, increased",
+        "natural, exhausted"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**Which of the following is the most appropriate antonym of the word “most” as used in the passage?",
+      "options": [
+        "Multiple",
+        "Least",
+        "Wicked",
+        "Principal",
+        "Dominant"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Antonyms"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**Which of the following is the closest synonym of the word “abandon” as used in the passage?",
+      "options": [
+        "Pursue",
+        "Meager",
+        "Forsake",
+        "Reinforce",
+        "Rattle"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Synonyms"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**Which of the following is the closest synonym of the word “setting” as used in the passage?",
+      "options": [
+        "Environment",
+        "Application",
+        "Occasion",
+        "Rivaled",
+        "Sanction"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Synonyms"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**Fill in the blank (A) with the most appropriate word.",
+      "options": [
+        "Hastiness",
+        "Reluctance",
+        "Inclination",
+        "Willingness",
+        "Visibility"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**What can be inferred about Group M's view of flexible work arrangements?",
+      "options": [
+        "They found them appealing but risky",
+        "They found them irrelevant to security",
+        "They found them unnecessary given tenure",
+        "They found them insufficient to outweigh stability",
+        "They found them useful only for advancement"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Inference"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**The contrast between Group M and Group Q suggests that career flexibility is most valued when:",
+      "options": [
+        "Tenure is short and roles are new",
+        "Compensation is already guaranteed",
+        "Skill development is discouraged",
+        "Autonomy is already established",
+        "Advancement is slow but steady"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**Group T's composition implies that remote work status, as a grouping factor, was treated as:",
+      "options": [
+        "Less relevant than tenure",
+        "Independent of tenure entirely",
+        "A proxy for career stage",
+        "A subset of compensation",
+        "Secondary to office policy"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**The finding that work setting mattered more than salary implies which limitation in prior\nassumptions?",
+      "options": [
+        "Compensation was overestimated as a factor",
+        "Tenure was underestimated as a factor",
+        "Flexibility was overestimated as a factor",
+        "Autonomy was underestimated as a factor",
+        "Career stage was overestimated as a factor"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**The recommendation to study internal groups implies organizations previously relied on:",
+      "options": [
+        "Individual employee interviews",
+        "Broad, undifferentiated assumptions",
+        "Tenure-based salary structures",
+        "Remote-work default policies",
+        "Generational hiring quotas"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the passage and answer the following questions.\nUnderstanding what corporate employees value most has become a pressing concern for organizations\nnavigating hybrid work, shifting economic conditions, and changing generational expectations. To\nexplore this question, researchers designed a controlled experiment involving three groups of\nemployees, labeled M, Q, and T, drawn from mid-sized corporations across different industries.\nGroup M consisted of employees with over ten years of tenure. When asked to rank their professional\npriorities, this group overwhelmingly favored job security and stable compensation over rapid career\nadvancement. Most participants in Group M expressed ___________ (A) to abandon the predictable\nstructures they had built their careers around, even when presented with more flexible or experimental\nwork arrangements.\nGroup Q, composed of employees within their first five years of employment, showed a markedly\ndifferent pattern. Setting clear boundaries between work and personal life emerged as their top\nconcern, followed closely by opportunities for skill development. Unlike Group M, many in Group Q were\nwilling to abandon traditional career paths entirely if it meant greater autonomy or purpose-driven\nwork.\nGroup T, a mixed cohort spanning various tenure lengths but united by remote-work status, prioritized\nflexibility above all else. Most respondents in this group placed a premium on setting their own\nschedules and locations, viewing rigid office policies as a primary source of dissatisfaction.\nAcross all three groups, one finding stood out: the setting in which employees worked, whether office,\nhybrid, or fully remote, significantly shaped their priorities more than salary alone. Researchers\nconcluded that organizations hoping to retain talent must move beyond one-size-fits-all policies.\nInstead, companies should study their own internal groups, much like M, Q, and T, to identify what\nemployees are unwilling to abandon and what they most desire preserved or changed.\nThe experiment ultimately suggests that corporate priorities are not universal but deeply contextual,\nshaped by tenure, life stage, and work environment alike.",
+      "text": "**The passage's structure, comparing three distinct groups, primarily serves to:",
+      "options": [
+        "Rank employee priorities by importance",
+        "Prove salary is universally secondary",
+        "Demonstrate variation across contexts",
+        "Recommend remote work as ideal",
+        "Validate tenure as the key variable"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FIRST sentence after rearrangement? Rearrange the sentences\nprovided below in the correct order to form a coherent and meaningful paragraph. After arranging them,\nanswer the related questions based on the logical sequence you have identified.\n(A) Recently, France proposed introducing French into schools instead of several South African\nlanguages.\n(B) Language colonialism describes how powerful nations impose their tongue upon weaker, colonized\nsocieties.\n(C) This practice has deep roots across Africa, where colonizers once dictated official languages.\n(D) This proposal has alarmed educators who fear indigenous languages like Zulu will weaken.\n(E) This debate ultimately reveals the tension between global integration and preserving native\nlinguistic heritage.\n(F) Supporters, however, believe French fluency could offer students valuable global and economic\nopportunities.",
+      "options": [
+        "F",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the SECOND sentence after rearrangement? Rearrange the sentences\nprovided below in the correct order to form a coherent and meaningful paragraph. After arranging them,\nanswer the related questions based on the logical sequence you have identified.\n(A) Recently, France proposed introducing French into schools instead of several South African\nlanguages.\n(B) Language colonialism describes how powerful nations impose their tongue upon weaker, colonized\nsocieties.\n(C) This practice has deep roots across Africa, where colonizers once dictated official languages.\n(D) This proposal has alarmed educators who fear indigenous languages like Zulu will weaken.\n(E) This debate ultimately reveals the tension between global integration and preserving native\nlinguistic heritage.\n(F) Supporters, however, believe French fluency could offer students valuable global and economic\nopportunities.",
+      "options": [
+        "E",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the SIXTH sentence after rearrangement? Rearrange the sentences\nprovided below in the correct order to form a coherent and meaningful paragraph. After arranging them,\nanswer the related questions based on the logical sequence you have identified.\n(A) Recently, France proposed introducing French into schools instead of several South African\nlanguages.\n(B) Language colonialism describes how powerful nations impose their tongue upon weaker, colonized\nsocieties.\n(C) This practice has deep roots across Africa, where colonizers once dictated official languages.\n(D) This proposal has alarmed educators who fear indigenous languages like Zulu will weaken.\n(E) This debate ultimately reveals the tension between global integration and preserving native\nlinguistic heritage.\n(F) Supporters, however, believe French fluency could offer students valuable global and economic\nopportunities.",
+      "options": [
+        "F",
+        "A",
+        "B",
+        "E",
+        "D"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FIFTH sentence after rearrangement? Rearrange the sentences\nprovided below in the correct order to form a coherent and meaningful paragraph. After arranging them,\nanswer the related questions based on the logical sequence you have identified.\n(A) Recently, France proposed introducing French into schools instead of several South African\nlanguages.\n(B) Language colonialism describes how powerful nations impose their tongue upon weaker, colonized\nsocieties.\n(C) This practice has deep roots across Africa, where colonizers once dictated official languages.\n(D) This proposal has alarmed educators who fear indigenous languages like Zulu will weaken.\n(E) This debate ultimately reveals the tension between global integration and preserving native\nlinguistic heritage.\n(F) Supporters, however, believe French fluency could offer students valuable global and economic\nopportunities.",
+      "options": [
+        "F",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following is the FOURTH sentence after rearrangement? Rearrange the sentences\nprovided below in the correct order to form a coherent and meaningful paragraph. After arranging them,\nanswer the related questions based on the logical sequence you have identified.\n(A) Recently, France proposed introducing French into schools instead of several South African\nlanguages.\n(B) Language colonialism describes how powerful nations impose their tongue upon weaker, colonized\nsocieties.\n(C) This practice has deep roots across Africa, where colonizers once dictated official languages.\n(D) This proposal has alarmed educators who fear indigenous languages like Zulu will weaken.\n(E) This debate ultimately reveals the tension between global integration and preserving native\nlinguistic heritage.\n(F) Supporters, however, believe French fluency could offer students valuable global and economic\nopportunities.",
+      "options": [
+        "A",
+        "E",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**In the question below few words are given in bold. These words may not be in their correct\nposition. The sentence is then followed by options with the correct combination of words that should\nreplace each other in order to make the sentence grammatically and contextually correct. Find the\ncorrect combination of the words that should be interchanged.\nevolving (A) geopolitical alliances (B) are fundamentally frameworks (C) regional security redefining\n(D) across several continents (E) today.",
+      "options": [
+        "A-E",
+        "A-E & B-C",
+        "C-D",
+        "A-C & B-D",
+        "No interchange required"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**In the question below few words are given in bold. These words may not be in their correct\nposition. The sentence is then followed by options with the correct combination of words that should\nreplace each other in order to make the sentence grammatically and contextually correct. Find the\ncorrect combination of the words that should be interchanged.\nRising living costs reforms (A) the urgent need (B) in (C) comprehensive housing highlight (D) for\n(E) metropolitan areas.",
+      "options": [
+        "A-D",
+        "A-E & B-C",
+        "B-C",
+        "C-E & A-D",
+        "No interchange required"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The sudden shift in company policy led to a widespread decrease in employee productivity.\nThe sentence below contains a phrase in bold. Choose the option that should replace the highlighted\nphrase to make the sentence grammatically correct and contextually meaningful.",
+      "options": [
+        "turned a blind eye to",
+        "brought about a state of",
+        "put an abrupt end to",
+        "resulted in a direct",
+        "held back the growth of"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Sentence Improvement / Phrase Replacement",
+      "subtopic": "Phrase replacement"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The engineering team was forced to call off the product launch due to critical system bugs.\nThe sentence below contains a phrase in bold. Choose the option that should replace the highlighted\nphrase to make the sentence grammatically correct and contextually meaningful.",
+      "options": [
+        "speed up the timeline of",
+        "push forward the date of",
+        "decide to cancel the",
+        "keep close control over",
+        "put on full display for"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Sentence Improvement / Phrase Replacement",
+      "subtopic": "Phrase replacement"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Management decided to bring up the issue of workplace safety during the annual general meeting.\nThe sentence below contains a phrase in bold. Choose the option that should replace the highlighted\nphrase to make the sentence grammatically correct and contextually meaningful.",
+      "options": [
+        "sweep under the rug",
+        "raise for discussion",
+        "keep out of sight from",
+        "delay until next year",
+        "turn down requests for"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Sentence Improvement / Phrase Replacement",
+      "subtopic": "Phrase replacement"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The research team had to look into the discrepancies found in the quarterly financial reports.\nThe sentence below contains a phrase in bold. Choose the option that should replace the highlighted\nphrase to make the sentence grammatically correct and contextually meaningful.",
+      "options": [
+        "gloss over details of",
+        "conduct an inquiry into",
+        "keep a distance from",
+        "put off findings from",
+        "make zero sense out of"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Sentence Improvement / Phrase Replacement",
+      "subtopic": "Phrase replacement"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**In the question below few words are given in bold. These words may not be in their correct\nposition. The sentence is then followed by options with the correct combination of words that should\nreplace each other in order to make the sentence grammatically and contextually correct. Find the\ncorrect combination of the words that should be interchanged.\nPublic health infrastructure (A) must constantly emerging (B) to adapt (C) global threats (D) and\nshifting population demographics (E).",
+      "options": [
+        "B-C",
+        "A-E & B-C",
+        "A-C",
+        "A-C & B-D",
+        "No interchange required"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**In each question a word is given in bold, using this word three sentences are given. Choose the set\nof sentence(s) that has/have the correct usage of the given word.\nGraze\n(A) The sheep were moved to a higher field so they could graze on fresh grass.\n(B) She decided to graze the paint off the wooden chair using coarse sandpaper.\n(C) High interest rates will graze the company's ability to secure new loans this year.",
+      "options": [
+        "Only A",
+        "Only B",
+        "Only C",
+        "Only A and B",
+        "All of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Identify the sentence that is grammatically correct.",
+      "options": [
+        "Each of the boys have submitted their assignment on time.",
+        "The jury are still debating on their's verdict.",
+        "One of the biggest challenges we face is climate change.",
+        "The data supports the hypothesis, isn't it?",
+        "All are incorrect"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Identify the sentence that is grammatically incorrect.",
+      "options": [
+        "The children were playing happily in the garden when it started to rain.",
+        "Neither of the answers are correct according to the answer key.",
+        "He has been working at this firm since 2015.",
+        "The manager, along with his team, is attending the conference.",
+        "All are correct."
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Identify the sentence that is grammatically incorrect.",
+      "options": [
+        "Scarcely had she entered the room when the lights went out.",
+        "The team is confident of winning the tournament this year.",
+        "Everyone of the workers were given a bonus for their efforts.",
+        "He is taller than any other boy in his class.",
+        "All are correct"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/4a97d95e43229287ee18b60beb513371877b504e05c413e478a659845005541c.png",
+          "alt": "Question 65 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the ratio of the total articles sold by Shop A in 2021 and 2022 together to the total articles\nsold by Shop C in 2021 and 2022 together.",
+      "options": [
+        "11:6",
+        "6:11",
+        "5:9",
+        "9:17",
+        "1:1"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Articles sold by Shop B in 2022 is what percent more than articles sold by Shop A in 2021?",
+      "options": [
+        "100%",
+        "110%",
+        "120%",
+        "130%",
+        "140%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**If Shop B sold 20% more articles in 2022 than actually shown, and 20% of the articles sold by Shop\nC in 2022 were returned, find the total number of articles sold (after these changes) by Shop B and Shop\nC in 2022 combined.",
+      "options": [
+        "350",
+        "358",
+        "360",
+        "366",
+        "372"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What is the average number of articles sold by the three shops taking both years (2021 and 2022)\ntogether?",
+      "options": [
+        "120",
+        "122.5",
+        "125",
+        "127.5",
+        "130"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The total articles sold by all three shops in 2022 is approximately what percent more than the total\narticles sold by all three shops in 2021",
+      "options": [
+        "58%",
+        "63%",
+        "68%",
+        "73%",
+        "78%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the difference between the total articles sold by Shop A and Shop B together in 2022, and the\ntotal articles sold by Shop C in 2021.",
+      "options": [
+        "130",
+        "140",
+        "150",
+        "160",
+        "170"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |\n| --- | --- | --- |\n| A | 330 | 50 |\n| B | 270 | 80 |\n| C | 360 | 90 |\n| D | 305 | 15 |",
+      "text": "**Total females in Company A and Company D together is what percentage more or less than total\nmales in Company C (approx.)?",
+      "options": [
+        "46%",
+        "51%",
+        "56%",
+        "61%",
+        "66%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |\n| --- | --- | --- |\n| A | 330 | 50 |\n| B | 270 | 80 |\n| C | 360 | 90 |\n| D | 305 | 15 |",
+      "text": "**Total employees (males + females) in Company X is 20% more than that in Company C. If the\naverage of males in Company A and Company X is 160, then find the total females in Company X.",
+      "options": [
+        "232",
+        "240",
+        "248",
+        "252",
+        "260"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |\n| --- | --- | --- |\n| A | 330 | 50 |\n| B | 270 | 80 |\n| C | 360 | 90 |\n| D | 305 | 15 |",
+      "text": "**Find the ratio of total males in Company B and Company C together to total females in Company A\nand Company D together.",
+      "options": [
+        "7:8",
+        "8:7",
+        "9:8",
+        "8:9",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |  |\n| --- | --- | --- | --- |\n| A | 330 | 50 |  |\n| B | 270 | 80 |  |\n| C | 360 | 90 |  |\n| D | 305 | 15 |  |",
+      "text": "**In Company B, 3/5th of the male employees work in Department P and the remaining work in\nDepartment Q. If the ratio of male to female employees working in Department Q is 7:5, then find the\ndifference between the total employees (males + females) working in Department P and Department Q\nin Company B.",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |\n| --- | --- | --- |\n| A | 330 | 50 |\n| B | 270 | 80 |\n| C | 360 | 90 |\n| D | 305 | 15 |",
+      "text": "**If 20% of the males and 40% of the females in Company D leave and join Company A, then the new\ntotal number of employees (males + females) in Company A is how many more/less than the total\nnumber of employees in Company C?",
+      "options": [
+        "53",
+        "58",
+        "63",
+        "68",
+        "73"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "The table below shows the total number of males and females in four companies and the difference\nbetween the numbers of males and females in each company.\n\n| Companies | Sum of males + females | Difference between males and females |\n| --- | --- | --- |\n| A | 330 | 50 |\n| B | 270 | 80 |\n| C | 360 | 90 |\n| D | 305 | 15 |",
+      "text": "**The total number of females in Company A and Company D together is approximately what percent\nof the total number of employees (males + females) in all four companies together?",
+      "options": [
+        "18%",
+        "23%",
+        "28%",
+        "33%",
+        "38%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the wrong number in the given series.\n10,1343, 2343, 3072, 3584, 3927, 4143",
+      "options": [
+        "1343",
+        "2343",
+        "10",
+        "3072",
+        "3584"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Wrong term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**In the given series, one term is wrong. Find out the wrong term in the series given below.\n32, 16, 24, 65, 210, 945, 5197.5",
+      "options": [
+        "945",
+        "16",
+        "24",
+        "210",
+        "65"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Wrong term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find out the wrong number.\n6, 12, 28, 59, 120, 241",
+      "options": [
+        "120",
+        "241",
+        "12",
+        "6",
+        "28"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Wrong term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find what approximate value should come in place of question (?) mark?",
+      "options": [
+        "155",
+        "190",
+        "120",
+        "135",
+        "205"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/515d16bd4137d51b959d3dd6005de16d74426690372b2507ff34bf440e25ba92.png",
+          "alt": "Question 81 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find what approximate value should come in place of question (?) mark?\n12.123 × 15.03 +26.89 - ? = 28.09% of 400.003",
+      "options": [
+        "95",
+        "80",
+        "100",
+        "125",
+        "60"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following questions? (You\nare not expected to calculate the exact value)",
+      "options": [
+        "805",
+        "800",
+        "815",
+        "840",
+        "865"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/acca976931adc80cb528345b3c916984c885001a7d761620fbcfbdda8b1a42c6.png",
+          "alt": "Question 83 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following questions? (You\nare not expected to calculate the exact value)",
+      "options": [
+        "266",
+        "254",
+        "247",
+        "222",
+        "212"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/be12427eeaa75d8d4d8229cf3968430d665f927285053c8f53129b488a1c908c.png",
+          "alt": "Question 84 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Aarav and Kabir started a business by investing Rs. 8,000 and Rs. 12,000, respectively. After 8\nmonths, Aarav increased his investment by 50%, while Kabir withdrew 25% of his investment. The\nbusiness continued for a total of 20 months and earned a profit of Rs. 41,200. Find Aarav's share in the\nprofit.",
+      "options": [
+        "Rs. 20,000",
+        "Rs. 20,400",
+        "Rs. 20,100",
+        "Rs. 20,900",
+        "Rs. 20,800"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Container X contains 72 liters of orange juice and water in the ratio 5 : 4, while Container Y\ncontains 48 liters of pure water. 12 liters of mixture is transferred from Container X to Container Y. Find\nthe ratio of orange juice to water in Container Y after the transfer.",
+      "options": [
+        "1 : 6",
+        "1 : 7",
+        "1 : 8",
+        "1 : 9",
+        "3 : 26"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Averages & Mixtures",
+      "subtopic": "Mixtures"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: Present age of A is three times the age of B. Eight years ago, the ratio of their ages was\n5 : 1. Find A's present age.\nQuantity II: The present ages of C and D are in the ratio 7 : 5. Four years later, the ratio becomes 9 : 7.\nFind C's present age.",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A boat takes 2 hours less to travel 32 km downstream than to travel the same distance upstream.\nThe speed of the boat in still water is 12 km/h. Find the speed of the stream.",
+      "options": [
+        "2 km/h",
+        "3 km/h",
+        "4 km/h",
+        "5 km/h",
+        "6 km/h"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time, Speed & Distance (TSD)",
+      "subtopic": "Boats and streams"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The present age ratio of Neha and Priya is 6 : 7. The average of their present ages is 4 years less\nthan the present age of their brother Rohit. The sum of Priya's and Rohit's present ages is 58 years. Find\nNeha's age after 6 years.",
+      "options": [
+        "24 years",
+        "30 years",
+        "36 years",
+        "42 years",
+        "48 years"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Set P contains 5 consecutive even numbers, while Set Q contains 4 consecutive odd numbers. The\naverage of Set P is 40, and the average of Set Q is 42. Find the difference between the largest number of\nSet Q and the smallest number of Set P.",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**An electronics store purchased two gadgets for a total cost of Rs. 1200. Both gadgets were marked\nup by 40% on their respective cost prices. The marked price of Gadget A is Rs. 280 less than the marked\nprice of Gadget B. Find the cost price of Gadget A.",
+      "options": [
+        "Rs. 480",
+        "Rs. 500",
+        "Rs. 520",
+        "Rs. 540",
+        "Rs. 560"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The speed ratio of a delivery van and a scooter is 4 : 5. The distance covered by the van in 4 hours\nis 120 km less than the distance covered by the scooter in 6 hours. Find the distance covered by the van\nin 7 hours.",
+      "options": [
+        "224 km",
+        "240 km",
+        "252 km",
+        "280 km",
+        "308 km"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time, Speed & Distance (TSD)",
+      "subtopic": "Trains"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A and B together can complete a piece of work in 15 days, while A alone can complete the same\nwork in 40 days. They start the work by working on alternate days, with A working on the first day. How\nmany days will they take to complete the work?",
+      "options": [
+        "30 days",
+        "25 days",
+        "26 days",
+        "27 days",
+        "28 days"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time & Work",
+      "subtopic": "Time and work"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Rohan invested Rs. P at 25% per annum compound interest for 2 years. The difference between\nthe maturity amount and the compound interest earned is Rs. 2000. If he had invested Rs. (P + 800) at\nthe same rate for the same period, then find the compound interest received.",
+      "options": [
+        "Rs. 1500",
+        "Rs. 1525",
+        "Rs. 1550",
+        "Rs. 1575",
+        "Rs. 1600"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Interest"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The difference between a two-digit number and the number obtained by reversing its digits is 36.\nThe sum of the digits is 10. Find the original number.",
+      "options": [
+        "64",
+        "73",
+        "82",
+        "91",
+        "55"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The length of a rectangular garden is 14 m more than its width. Its perimeter is 84 m. The width\nof the garden is 4 m less than the side of a square fountain. Find the area of the square fountain.",
+      "options": [
+        "196 m²",
+        "225 m²",
+        "256 m²",
+        "289 m²",
+        "324 m²"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Mensuration (2D & 3D)",
+      "subtopic": "Rectangle and circle"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: The average marks of 12 students is 64. After including one more student, the average\nbecomes 66. Find the marks obtained by the new student.\nQuantity II: The average age of 15 employees is 32 years. When 3 new employees join, the average\nbecomes 34 years. Find the average age of the three new employees.",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/5bc4d3afba6f3f2db8e56c94d59f14991a164780b81c78d615971e43d91ab14c.jpg",
+          "alt": "Question 97 figure",
+          "type": "img"
+        },
+        {
+          "src": "/bank/images/ibps-po-pre-20260822-2/32501e72ec64e9fbdfc2aa3568237fa51c8aa0d07e17c9d139514becb6a96719.jpg",
+          "alt": "Question 97 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the ratio of the total events organized by A in July and August together to the total events\norganized by C in July and August together. Three event organizers — A, B and C — organized different\nnumbers of events in July and August. The ratio of B's July events to A's August events is 1:2, and A\norganized 70 more events in July than in August. The average events organized by A, B and C in August\nis 95, while A's July count exceeds C's August count by 30. B's total events (July + August) is 185, and C\norganized 15 more events in August than in July.",
+      "options": [
+        "29:30",
+        "30:29",
+        "15:14",
+        "31:28",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Events organized by A in July is what percent of events organized by B in August? Three event\norganizers — A, B and C — organized different numbers of events in July and August. The ratio of B's\nJuly events to A's August events is 1:2, and A organized 70 more events in July than in August. The\naverage events organized by A, B and C in August is 95, while A's July count exceeds C's August count by\n30. B's total events (July + August) is 185, and C organized 15 more events in August than in July.",
+      "options": [
+        "55%",
+        "60%",
+        "66.67%",
+        "70%",
+        "75%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the average number of events organized by A, B and C in July. Three event organizers — A,\nB and C — organized different numbers of events in July and August. The ratio of B's July events to A's\nAugust events is 1:2, and A organized 70 more events in July than in August. The average events\norganized by A, B and C in August is 95, while A's July count exceeds C's August count by 30. B's total\nevents (July + August) is 185, and C organized 15 more events in August than in July.",
+      "options": [
+        "55",
+        "60",
+        "65",
+        "70",
+        "75"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    }
+  ]
+}

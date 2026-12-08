@@ -1,0 +1,1834 @@
+{
+  "id": "ibps-po-pre-20241019-4",
+  "title": "IBPS PO Pre · 19 Oct 2024 · Shift 4",
+  "questions": [
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix people A, B, C, D, G and F visit different places viz. Meerut, Goa, Kashmir, Haridwar, Mathura and\nGujarat (but not necessarily in the same order) on different days of the same week starting from Monday\nand ending on Saturday.\nF visits Gujarat and visit before Saturday and after Wednesday. Two people visits between F and the one\nwho visits Kashmir. The one visits Meerut visits just before A and just after G. The one who visits\nHaridwar visits after A. D visit before G. C does not visit before A. The one who visit Goa visit before the\none who visit Mathura.",
+      "text": "**D visit on which among the following days?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Day scheduling"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix people A, B, C, D, G and F visit different places viz. Meerut, Goa, Kashmir, Haridwar, Mathura and\nGujarat (but not necessarily in the same order) on different days of the same week starting from Monday\nand ending on Saturday.\nF visits Gujarat and visit before Saturday and after Wednesday. Two people visits between F and the one\nwho visits Kashmir. The one visits Meerut visits just before A and just after G. The one who visits\nHaridwar visits after A. D visit before G. C does not visit before A. The one who visit Goa visit before the\none who visit Mathura.",
+      "text": "**The one who visit Mathura visit on which among the following days?",
+      "options": [
+        "Saturday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday",
+        "Monday"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Day scheduling"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix people A, B, C, D, G and F visit different places viz. Meerut, Goa, Kashmir, Haridwar, Mathura and\nGujarat (but not necessarily in the same order) on different days of the same week starting from Monday\nand ending on Saturday.\nF visits Gujarat and visit before Saturday and after Wednesday. Two people visits between F and the one\nwho visits Kashmir. The one visits Meerut visits just before A and just after G. The one who visits\nHaridwar visits after A. D visit before G. C does not visit before A. The one who visit Goa visit before the\none who visit Mathura.",
+      "text": "**The one who visits on Wednesday visits which among the following place?",
+      "options": [
+        "Kashmir",
+        "Meerut",
+        "Mathura",
+        "Goa",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20241019-4/25aed512197b6cd79a4cce1b813dc208f6de345d9274b8db2efc5a9527047501.jpg",
+          "alt": "Question 3 figure",
+          "type": "img"
+        },
+        {
+          "src": "/bank/images/ibps-po-pre-20241019-4/1216af403a7d566b01bf7f47e78cd7e893fe87143c2b2f6198054337c2f22097.jpg",
+          "alt": "Question 3 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Puzzles",
+      "subtopic": "Day scheduling"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix people A, B, C, D, G and F visit different places viz. Meerut, Goa, Kashmir, Haridwar, Mathura and\nGujarat (but not necessarily in the same order) on different days of the same week starting from Monday\nand ending on Saturday.\nF visits Gujarat and visit before Saturday and after Wednesday. Two people visits between F and the one\nwho visits Kashmir. The one visits Meerut visits just before A and just after G. The one who visits\nHaridwar visits after A. D visit before G. C does not visit before A. The one who visit Goa visit before the\none who visit Mathura.",
+      "text": "**Who among the following visit two days after B?",
+      "options": [
+        "The one who visit the Haridwar",
+        "A",
+        "F",
+        "The one who visit the Mathura",
+        "D"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Day scheduling"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nSix people A, B, C, D, G and F visit different places viz. Meerut, Goa, Kashmir, Haridwar, Mathura and\nGujarat (but not necessarily in the same order) on different days of the same week starting from Monday\nand ending on Saturday.\nF visits Gujarat and visit before Saturday and after Wednesday. Two people visits between F and the one\nwho visits Kashmir. The one visits Meerut visits just before A and just after G. The one who visits\nHaridwar visits after A. D visit before G. C does not visit before A. The one who visit Goa visit before the\none who visit Mathura.",
+      "text": "**How many persons visit between D and the one who visit Haridwar?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "One",
+        "None"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Day scheduling"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nFourteen persons sit in two parallel rows in such a way that seven persons sit in each row. M, N, O, P, E,\nF, G sit in row 1 and face north while A, B, C, D, J, K, L sit in row 2 and face south (but not in the same\norder as given). Persons of both rows face each other.\nF is the only neighbor of M. Three persons sit between K and the one who faces F. A sits adjacent to K\nwho does not sit opposite to N. Number of persons sit to the left of A and to the left of P are same. J sits\nopposite to the one who sits second to the left of O. G sits to the right of O but does not sit at the end. J\ndoesn’t sit opposite to F. C sits immediate left of B and second to the right of L. B doesn’t sit at the extreme\nends of the row.",
+      "text": "**How many persons sit between J and the one who faces M?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "One",
+        "Five"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nFourteen persons sit in two parallel rows in such a way that seven persons sit in each row. M, N, O, P, E,\nF, G sit in row 1 and face north while A, B, C, D, J, K, L sit in row 2 and face south (but not in the same\norder as given). Persons of both rows face each other.\nF is the only neighbor of M. Three persons sit between K and the one who faces F. A sits adjacent to K\nwho does not sit opposite to N. Number of persons sit to the left of A and to the left of P are same. J sits\nopposite to the one who sits second to the left of O. G sits to the right of O but does not sit at the end. J\ndoesn’t sit opposite to F. C sits immediate left of B and second to the right of L. B doesn’t sit at the extreme\nends of the row.",
+      "text": "**What is the position of B with respect to L?",
+      "options": [
+        "Fourth to the right",
+        "Third to the right",
+        "Third to the left",
+        "Fourth to the left",
+        "Second to the right"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nFourteen persons sit in two parallel rows in such a way that seven persons sit in each row. M, N, O, P, E,\nF, G sit in row 1 and face north while A, B, C, D, J, K, L sit in row 2 and face south (but not in the same\norder as given). Persons of both rows face each other.\nF is the only neighbor of M. Three persons sit between K and the one who faces F. A sits adjacent to K\nwho does not sit opposite to N. Number of persons sit to the left of A and to the left of P are same. J sits\nopposite to the one who sits second to the left of O. G sits to the right of O but does not sit at the end. J\ndoesn’t sit opposite to F. C sits immediate left of B and second to the right of L. B doesn’t sit at the extreme\nends of the row.",
+      "text": "**Four of the following five are alike in a certain way and thus form a group. Find the one who doesn’t\nbelong to the group?",
+      "options": [
+        "M",
+        "N",
+        "J",
+        "O",
+        "L"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nFourteen persons sit in two parallel rows in such a way that seven persons sit in each row. M, N, O, P, E,\nF, G sit in row 1 and face north while A, B, C, D, J, K, L sit in row 2 and face south (but not in the same\norder as given). Persons of both rows face each other.\nF is the only neighbor of M. Three persons sit between K and the one who faces F. A sits adjacent to K\nwho does not sit opposite to N. Number of persons sit to the left of A and to the left of P are same. J sits\nopposite to the one who sits second to the left of O. G sits to the right of O but does not sit at the end. J\ndoesn’t sit opposite to F. C sits immediate left of B and second to the right of L. B doesn’t sit at the extreme\nends of the row.",
+      "text": "**Who among the following person sits immediate right of E?",
+      "options": [
+        "The one who sits opposite to B",
+        "The one who sits opposite to A",
+        "C",
+        "J",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nFourteen persons sit in two parallel rows in such a way that seven persons sit in each row. M, N, O, P, E,\nF, G sit in row 1 and face north while A, B, C, D, J, K, L sit in row 2 and face south (but not in the same\norder as given). Persons of both rows face each other.\nF is the only neighbor of M. Three persons sit between K and the one who faces F. A sits adjacent to K\nwho does not sit opposite to N. Number of persons sit to the left of A and to the left of P are same. J sits\nopposite to the one who sits second to the left of O. G sits to the right of O but does not sit at the end. J\ndoesn’t sit opposite to F. C sits immediate left of B and second to the right of L. B doesn’t sit at the extreme\nends of the row.",
+      "text": "**. Which among the following statement(s) is/are not true?\nI. J faces the one who sits immediate left of E\nII. One person sits between E and the one who faces B\nIII. B sits immediate right of A",
+      "options": [
+        "Both I and II",
+        "Both II and III",
+        "Only III",
+        "Only I",
+        "All I, II and III"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Parallel rows"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nB > K ≥ L ≤ P; M= N ≥ O > L < U\nConclusions\nI: B > N\nII: M ≥ B\nIn this question, the relationship between different element is shown in the statements. The statements\nare followed by two conclusions. Give answer",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If neither conclusion I nor II is true",
+        "If both conclusion I and II are true"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nG> T ≥ E>P> I ≤ Y = D < F\nConclusions\nI: G > I\nII: T>D\nIn this question, the relationship between different element is shown in the statements. The statements\nare followed by two conclusions. Give answer",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If neither conclusion I nor II is true",
+        "If both conclusion I and II are true"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements:\nK > O <U =B ≤ A< X< D ≥ S = H\nConclusions\nI: U > D\nII: A ≥ H\nIn this question, the relationship between different element is shown in the statements. The statements\nare followed by two conclusions. Give answer",
+      "options": [
+        "If only conclusion I is true",
+        "If only conclusion II is true",
+        "If either conclusion I or II is true",
+        "If neither conclusion I nor II is true",
+        "If both conclusion I and II are true"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**How many pairs of letters are in the word “ PODCAST” in both forward and backward directions,\neach of which has as many letters between them as in the English alphabetical series?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "One",
+        "More than four"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Letter series"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the question given below:\nSix persons –R, P, Q, U, V and W– were born in different years among 1966, 1977, 1980, 1985, 1995 and\n2000. The base year for calculating age is 2025. Each of them likes different colors among Red, White,\nGrey, Yellow, Green, and Blue (not necessarily in the same order).\nR is five years elder than the person who likes Red. One person was born between the persons who likes\nRed and Green. W is immediately elder than the person who likes Green. U is two persons elder than Q.\nThe one who likes Grey is immediately younger than the Q. R doesn’t like Grey. The one who likes Blue\nis two persons elder than the one who likes Yellow. P doesn’t like Grey. P is elder than V.",
+      "text": "**What is the sum of ages of R, U and W?",
+      "options": [
+        "124",
+        "123",
+        "122",
+        "120",
+        "121"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Year-based puzzles"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the question given below:\nSix persons –R, P, Q, U, V and W– were born in different years among 1966, 1977, 1980, 1985, 1995 and\n2000. The base year for calculating age is 2025. Each of them likes different colors among Red, White,\nGrey, Yellow, Green, and Blue (not necessarily in the same order).\nR is five years elder than the person who likes Red. One person was born between the persons who likes\nRed and Green. W is immediately elder than the person who likes Green. U is two persons elder than Q.\nThe one who likes Grey is immediately younger than the Q. R doesn’t like Grey. The one who likes Blue\nis two persons elder than the one who likes Yellow. P doesn’t like Grey. P is elder than V.",
+      "text": "**What is the age of the person who likes green?",
+      "options": [
+        "40",
+        "45",
+        "48",
+        "30",
+        "25"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Year-based puzzles"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the question given below:\nSix persons –R, P, Q, U, V and W– were born in different years among 1966, 1977, 1980, 1985, 1995 and\n2000. The base year for calculating age is 2025. Each of them likes different colors among Red, White,\nGrey, Yellow, Green, and Blue (not necessarily in the same order).\nR is five years elder than the person who likes Red. One person was born between the persons who likes\nRed and Green. W is immediately elder than the person who likes Green. U is two persons elder than Q.\nThe one who likes Grey is immediately younger than the Q. R doesn’t like Grey. The one who likes Blue\nis two persons elder than the one who likes Yellow. P doesn’t like Grey. P is elder than V.",
+      "text": "**Which of the following combination is correctly matched?",
+      "options": [
+        "U-1977",
+        "V- Grey",
+        "R- Red",
+        "Q- Green",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Year-based puzzles"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the question given below:\nSix persons –R, P, Q, U, V and W– were born in different years among 1966, 1977, 1980, 1985, 1995 and\n2000. The base year for calculating age is 2025. Each of them likes different colors among Red, White,\nGrey, Yellow, Green, and Blue (not necessarily in the same order).\nR is five years elder than the person who likes Red. One person was born between the persons who likes\nRed and Green. W is immediately elder than the person who likes Green. U is two persons elder than Q.\nThe one who likes Grey is immediately younger than the Q. R doesn’t like Grey. The one who likes Blue\nis two persons elder than the one who likes Yellow. P doesn’t like Grey. P is elder than V.",
+      "text": "**Which among the following statement is/are true?\nI. Q is elder than V.\nII. W is 5 years elder than V.\nIII. R doesn’t like Yellow",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Only III",
+        "Both I and III"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Year-based puzzles"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the question given below:\nSix persons –R, P, Q, U, V and W– were born in different years among 1966, 1977, 1980, 1985, 1995 and\n2000. The base year for calculating age is 2025. Each of them likes different colors among Red, White,\nGrey, Yellow, Green, and Blue (not necessarily in the same order).\nR is five years elder than the person who likes Red. One person was born between the persons who likes\nRed and Green. W is immediately elder than the person who likes Green. U is two persons elder than Q.\nThe one who likes Grey is immediately younger than the Q. R doesn’t like Grey. The one who likes Blue\nis two persons elder than the one who likes Yellow. P doesn’t like Grey. P is elder than V.",
+      "text": "**. How many persons were born between P and the one who likes Grey?",
+      "options": [
+        "Four",
+        "Two",
+        "One",
+        "Three",
+        "None"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Year-based puzzles"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Find the odd one out?",
+      "options": [
+        "ACE",
+        "GIK",
+        "MRP",
+        "SUW",
+        "VXZ"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Letter series"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nAn uncertain number of people are sitting in a row facing north. R sits fifth to the left of S. E is an\nimmediate neighbour of S. G sits second to the left of R and second from one of the extreme ends of the\nrow. Only one person sits between S and J. E is not an immediate neighbour of J. K sits fourth to the right\nof J. Three persons sit between K and Y. The persons sit to the left of E is two more than the persons sit\nto the right of K. K sits sixth from the right end of the row.",
+      "text": "**Who among the following person sits fourth to the right of R?",
+      "options": [
+        "E",
+        "S",
+        "J",
+        "K",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nAn uncertain number of people are sitting in a row facing north. R sits fifth to the left of S. E is an\nimmediate neighbour of S. G sits second to the left of R and second from one of the extreme ends of the\nrow. Only one person sits between S and J. E is not an immediate neighbour of J. K sits fourth to the right\nof J. Three persons sit between K and Y. The persons sit to the left of E is two more than the persons sit\nto the right of K. K sits sixth from the right end of the row.",
+      "text": "**Who among the following person fourth from the left end of the row?",
+      "options": [
+        "S",
+        "E",
+        "R",
+        "J",
+        "Unknown person"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nAn uncertain number of people are sitting in a row facing north. R sits fifth to the left of S. E is an\nimmediate neighbour of S. G sits second to the left of R and second from one of the extreme ends of the\nrow. Only one person sits between S and J. E is not an immediate neighbour of J. K sits fourth to the right\nof J. Three persons sit between K and Y. The persons sit to the left of E is two more than the persons sit\nto the right of K. K sits sixth from the right end of the row.",
+      "text": "**How many persons are sitting in the row?",
+      "options": [
+        "18",
+        "20",
+        "15",
+        "21",
+        "19"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Seating Arrangements",
+      "subtopic": "Linear seating"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nGuru starts walking from point Q in south direction after walking 15m he reaches at point U. From there\nhe takes a right turn and walks 16m to reach at point R. From there he takes again right turn and walks\n12m to reach at point T. Now, from point T he takes a left turn and walks 14m to reach at point A. From\npoint A he takes a right turn and walks 3m to reach at the point B.",
+      "text": "**In which direction is point B with respect to point R?",
+      "options": [
+        "South-west",
+        "East",
+        "North-east",
+        "South-east",
+        "North-West"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nGuru starts walking from point Q in south direction after walking 15m he reaches at point U. From there\nhe takes a right turn and walks 16m to reach at point R. From there he takes again right turn and walks\n12m to reach at point T. Now, from point T he takes a left turn and walks 14m to reach at point A. From\npoint A he takes a right turn and walks 3m to reach at the point B.",
+      "text": "**What is the total distance covered by Guru?",
+      "options": [
+        "61m",
+        "62m",
+        "60m",
+        "45m",
+        "54m"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nGuru starts walking from point Q in south direction after walking 15m he reaches at point U. From there\nhe takes a right turn and walks 16m to reach at point R. From there he takes again right turn and walks\n12m to reach at point T. Now, from point T he takes a left turn and walks 14m to reach at point A. From\npoint A he takes a right turn and walks 3m to reach at the point B.",
+      "text": "**What is the shortest distance between point T and point U?",
+      "options": [
+        "√430m",
+        "20m",
+        "√165m",
+        "165m",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Distribution and matching"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nEight persons J, K, L, M, N, O, P and Q are living in a four-storey building such that the ground floor is\nnumbered as 1, just above it is floor 2 then the topmost floor is numbered as 4.\nEach of the floors has 2 flats in it as flat-1 and flat-2. Flat-1 is in the west of flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on.\nIn the same way, flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of\nfloor-3 and so on.\nOne person lives between P and J in the same numbered flat. Q lives to the east of P. J lives on an even-\nnumbered floor. M lives to the west of L. L does not live on the first floor. N lives just above K in the same\nnumbered flat.",
+      "text": "**How many persons live below K in the same numbered flat?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "One",
+        "None"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nEight persons J, K, L, M, N, O, P and Q are living in a four-storey building such that the ground floor is\nnumbered as 1, just above it is floor 2 then the topmost floor is numbered as 4.\nEach of the floors has 2 flats in it as flat-1 and flat-2. Flat-1 is in the west of flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on.\nIn the same way, flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of\nfloor-3 and so on.\nOne person lives between P and J in the same numbered flat. Q lives to the east of P. J lives on an even-\nnumbered floor. M lives to the west of L. L does not live on the first floor. N lives just above K in the same\nnumbered flat.",
+      "text": "**Who among the following person lives in flat 2?",
+      "options": [
+        "M",
+        "N",
+        "O",
+        "P",
+        "J"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nEight persons J, K, L, M, N, O, P and Q are living in a four-storey building such that the ground floor is\nnumbered as 1, just above it is floor 2 then the topmost floor is numbered as 4.\nEach of the floors has 2 flats in it as flat-1 and flat-2. Flat-1 is in the west of flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on.\nIn the same way, flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of\nfloor-3 and so on.\nOne person lives between P and J in the same numbered flat. Q lives to the east of P. J lives on an even-\nnumbered floor. M lives to the west of L. L does not live on the first floor. N lives just above K in the same\nnumbered flat.",
+      "text": "**How many floor gaps are there between P and K?",
+      "options": [
+        "None",
+        "Two",
+        "Either ‘None’ or ‘One’",
+        "One",
+        "Either ‘One’ or ‘Two’"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nEight persons J, K, L, M, N, O, P and Q are living in a four-storey building such that the ground floor is\nnumbered as 1, just above it is floor 2 then the topmost floor is numbered as 4.\nEach of the floors has 2 flats in it as flat-1 and flat-2. Flat-1 is in the west of flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on.\nIn the same way, flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of\nfloor-3 and so on.\nOne person lives between P and J in the same numbered flat. Q lives to the east of P. J lives on an even-\nnumbered floor. M lives to the west of L. L does not live on the first floor. N lives just above K in the same\nnumbered flat.",
+      "text": "**Who among the following persons lives just above O in the same numbered flat?",
+      "options": [
+        "P",
+        "Q",
+        "M",
+        "J",
+        "None of these"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "Study the following information carefully and answer the questions given below:\nEight persons J, K, L, M, N, O, P and Q are living in a four-storey building such that the ground floor is\nnumbered as 1, just above it is floor 2 then the topmost floor is numbered as 4.\nEach of the floors has 2 flats in it as flat-1 and flat-2. Flat-1 is in the west of flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on.\nIn the same way, flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of\nfloor-3 and so on.\nOne person lives between P and J in the same numbered flat. Q lives to the east of P. J lives on an even-\nnumbered floor. M lives to the west of L. L does not live on the first floor. N lives just above K in the same\nnumbered flat.",
+      "text": "**. Who among the following person live on the bottommost floor?",
+      "options": [
+        "O",
+        "K",
+        "N",
+        "L",
+        "Both O and K"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Puzzles",
+      "subtopic": "Floors and flats"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**If a four-letter meaningful word is formed by using first, third, fifth, and seventh letter from left\nend of the word ‘ GARBAGE’, then what will be the second letter from left end of that meaningful word\nthus formed. If more than one meaningful word is formed, mark the answer as Y and if no meaningful\nword is formed, mark the answer as Z.",
+      "options": [
+        "G",
+        "A",
+        "Z",
+        "E",
+        "Y"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Alphanumeric & Alphabet Series",
+      "subtopic": "Word formation"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: Only a few cold is dry\nNo dry is tea\nSome tea is hot\nConclusions:\nI. All cold being tea is a possibility\nII. Some hot is not dry\nIn this question below some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: Only a few night is dark\nAll dark is great\nAll great is trouble\nConclusions:\nI. Some night is trouble\nII. No dark is trouble\nIn this question below some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "Reasoning",
+      "passage": "",
+      "text": "**Statements: Only a few inspire is source\nSome source is harm\nSome harm is investigate\nConclusions:\nI. Some inspire is investigate\nII. No inspire is investigate\nIn this question below some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I nor II follows",
+        "If both conclusions I and II follow"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Syllogism",
+      "subtopic": "Only a few and possibility"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "text": "**Which of the following statements can be definitely deduced about WFH from the passage?\n(I)Work from home became more prevalent after the breakout of the COVID-19 pandemic. (II)Offices\nvoluntarily decided to make their employees work from home. (III)System of working from home was\nnew for everyone during the COVID-19 pandemic.",
+      "options": [
+        "Only (I)",
+        "None of these",
+        "Both (III) & (I)",
+        "Only (III)",
+        "Both (I) & (II)"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**What has been the trend of energy consumption in office in the past years? Read the following\npassage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "options": [
+        "A huge decline has been observed in energy consumption.",
+        "There has been a significant rise in the energy demand in offices.",
+        "Offices have had the same energy consumption over many years.",
+        "Though energy consumption has increased, only in a negligible amount.",
+        "None of these"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "text": "**Which of the following is a concern after the reopening of buildings, cities and countries?",
+      "options": [
+        "Revival of economic activities after a long pause due to the COVID-19 pandemic.",
+        "Decline in power consumption in households as people now stay less at their home.",
+        "Compressing the curve for energy consumption and CO2 emission to mitigate climate change.",
+        "Make people follow COVID-19 protocols as the pandemic isn’t fully over yet.",
+        "None of these"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "text": "**What is the consumption pattern of electricity in the offices?",
+      "options": [
+        "More energy is dissipated during non-working hours in offices.",
+        "Offices with enhanced technologies consume less electricity.",
+        "Electricity demand in offices depend mainly on a total number of present employees.",
+        "Offices have more demand for electricity during occupied hours.",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following words is a synonym of ‘steadily’? Read the following passage carefully and\nanswer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "options": [
+        "astonishingly",
+        "meekly",
+        "incessantly",
+        "concomitantly",
+        "intermittently"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Synonyms"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**What is/are the reason(s) for the high cooling demand in the workplace? Read the following\npassage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "options": [
+        "Increasing temperature of the earth due to global warming.",
+        "A huge crowd and electronic devices in congested office space.",
+        "Higher internal gains due to increased use of IT equipment",
+        "All of these",
+        "None of these"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "Read the following passage carefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "text": "**Which of the following statement is False as per the passage?",
+      "options": [
+        "Offices often take care that no light remains on after the space is being used.",
+        "Online platforms and technology-enabled solutions eased work from home.",
+        "In recent years, there has been a significant rise in energy use in offices.",
+        "Enhanced building envelope efficiency has somehow contributed to reducing energy use in offices.",
+        "All are true"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Statement evaluation"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following word can replace ‘extensive’ in the passage? Read the following passage\ncarefully and answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "options": [
+        "minute",
+        "diverse",
+        "trivial",
+        "profuse",
+        "vast"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Detail"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**. Which of the following words is an antonym of ‘expansion’? Read the following passage carefully\nand answer the questions given below them.\nA review into the history of offices illustrates how office design has always been led by dynamic changes\nin society. Across the world, work-from-home (WFH) has been rising steadily for over a decade, peaking\nsuddenly in spring 2020 due to the COVID-19 pandemic. The governments' restrictions imposed\ninternationally to fight COVID-19 mandated people to stay in their homes and triggered the largest ever\n‘experiment’ of home working. Online platforms and technology-enabled solutions facilitated the full\ntransition of white-collar working activities from office-based to remote, home-based working. Now as\nwe see buildings, cities and countries reopening, it is important not to lose focus on flattening the curve\nfor energy use and CO2 emissions, as a way to tackle climate change. Energy use in office buildings has\nseen a considerable rise in recent years due to the expansion in office floor space and the increase in\nbuilding utilisation, the prolonged occupancy hours, the significant growth in information technology,\nand the extensive use of air-conditioning. Although this trend is partly offset by considerable\nimprovements in building envelope efficiency, evidence shows that small power and lighting account\nfor a significant proportion of energy end-use. In offices, especially open plan ones, lights often remain\non even when the space is no longer being used. Masoso et al. conducted a monitoring study of five office\nbuildings and revealed the “shocking quantities of energy being wasted during non-occupied hours in\ncommercial buildings”, with more energy used out of hours (56%) than during working hours (44%)\ndue to occupants leaving lighting and equipment on at the end of the day. Space cooling is also cited as\na significant cause of energy use in offices. Uncontrolled solar gains due to extensive glazing facades,\nhigher internal gains due to increased use of IT equipment, and poorly controlled artificial lighting can\nall cause overheating and result in increased cooling demand in the workspace.",
+      "options": [
+        "subsume",
+        "dissemination",
+        "relegation",
+        "dwindle",
+        "fervent"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Reading Comprehension (RC)",
+      "subtopic": "Antonyms"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Combining motherhood and her career proved no stumbling block for the ___________________ Marian.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+      "options": [
+        "trivial",
+        "indomitable",
+        "gruesome",
+        "prudent",
+        "wallowing"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Sixties music has come back into ___________________.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+      "options": [
+        "vogue",
+        "health",
+        "synergy",
+        "argument",
+        "rigidity"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**A doctor who gives away ______________________ information about patients is not behaving\nprofessionally.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+      "options": [
+        "consequential",
+        "potential",
+        "confidential",
+        "residential",
+        "sequential"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The _______________________ teacher could tell from the student’s guilty look he had cheated on his\nfinal exam.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+      "options": [
+        "guardian",
+        "rigid",
+        "intuitive",
+        "denoting",
+        "strenuous"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Because several customers complained that the employee was disrespectful and ill-mannered, the\nclerk was fired for her ___________________.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+      "options": [
+        "apprehension",
+        "immaturity",
+        "benevolence",
+        "audacity",
+        "impudence"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Exercise feels like (A)/an addiction of the obsessed (B)/bodybuilder, so he goes to the gym (C)/\nfor five or six hours a day (D).\nThe question is divided into four parts in which one part has the error. Choose the segment that has the\nerror as the answer choice. If all the parts are error free, then choose “No Error” as the correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No Error"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**If I stayed (A)/ longer, I would (B)/ have learned (C)/ a new language (D).\nThe question is divided into four parts in which one part has the error. Choose the segment that has the\nerror as the answer choice. If all the parts are error free, then choose “No Error” as the correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No Error"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**As long as the children are(A)/ old enough, many parents allow them(B)/ to stay in separate but\nadjacent (C)/hotel rooms on family vacations (D).\nThe question is divided into four parts in which one part has the error. Choose the segment that has the\nerror as the answer choice. If all the parts are error free, then choose “No Error” as the correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No Error"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Scarcely a day does not (A)/goes by without me thinking (B)/of my poor friend Akbar, (C)/who\nwas killed in the war (D).\nThe question is divided into four parts in which one part has the error. Choose the segment that has the\nerror as the answer choice. If all the parts are error free, then choose “No Error” as the correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No Error"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Flight attendants will (A)/ be circulate around (B)/the cabin to offer (C)/you refreshments (D).\nThe question is divided into four parts in which one part has the error. Choose the segment that has the\nerror as the answer choice. If all the parts are error free, then choose “No Error” as the correct answer.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "No Error"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Error Spotting",
+      "subtopic": "Error detection"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following statements should be the third statement after the rearrangement?\nIn the given question, six statements are given which are not arranged logically. Choose the correct order\nof the rearrangement required to answer the following questions.\na Too often, we assume we are getting better simply because we are gaining experience.\n(B) While regular practice might include mindless repetitions, deliberate practice requires focused\nattention.\n(C) Deliberate practice refers to a special type of practice that is purposeful and systematic.\n(D) In reality, we are merely reinforcing our current habits—not improving them.\n(E) However, mindless activity is the enemy of deliberate practice.\n(F) The danger of practicing the same thing again and again is that progress becomes assumed.",
+      "options": [
+        "A",
+        "E",
+        "D",
+        "F",
+        "B"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following statements should be the last statement after the rearrangement?\nIn the given question, six statements are given which are not arranged logically. Choose the correct order\nof the rearrangement required to answer the following questions.\na Too often, we assume we are getting better simply because we are gaining experience.\n(B) While regular practice might include mindless repetitions, deliberate practice requires focused\nattention.\n(C) Deliberate practice refers to a special type of practice that is purposeful and systematic.\n(D) In reality, we are merely reinforcing our current habits—not improving them.\n(E) However, mindless activity is the enemy of deliberate practice.\n(F) The danger of practicing the same thing again and again is that progress becomes assumed.",
+      "options": [
+        "A",
+        "E",
+        "D",
+        "F",
+        "B"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following statements should be the second statement after the rearrangement?\nIn the given question, six statements are given which are not arranged logically. Choose the correct order\nof the rearrangement required to answer the following questions.\na Too often, we assume we are getting better simply because we are gaining experience.\n(B) While regular practice might include mindless repetitions, deliberate practice requires focused\nattention.\n(C) Deliberate practice refers to a special type of practice that is purposeful and systematic.\n(D) In reality, we are merely reinforcing our current habits—not improving them.\n(E) However, mindless activity is the enemy of deliberate practice.\n(F) The danger of practicing the same thing again and again is that progress becomes assumed.",
+      "options": [
+        "F",
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Which of the following statements should be the first statement after the rearrangement?\nIn the given question, six statements are given which are not arranged logically. Choose the correct order\nof the rearrangement required to answer the following questions.\na Too often, we assume we are getting better simply because we are gaining experience.\n(B) While regular practice might include mindless repetitions, deliberate practice requires focused\nattention.\n(C) Deliberate practice refers to a special type of practice that is purposeful and systematic.\n(D) In reality, we are merely reinforcing our current habits—not improving them.\n(E) However, mindless activity is the enemy of deliberate practice.\n(F) The danger of practicing the same thing again and again is that progress becomes assumed.",
+      "options": [
+        "F",
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**. Which of the following statements should be the fifth statement after the rearrangement?\nIn the given question, six statements are given which are not arranged logically. Choose the correct order\nof the rearrangement required to answer the following questions.\na Too often, we assume we are getting better simply because we are gaining experience.\n(B) While regular practice might include mindless repetitions, deliberate practice requires focused\nattention.\n(C) Deliberate practice refers to a special type of practice that is purposeful and systematic.\n(D) In reality, we are merely reinforcing our current habits—not improving them.\n(E) However, mindless activity is the enemy of deliberate practice.\n(F) The danger of practicing the same thing again and again is that progress becomes assumed.",
+      "options": [
+        "E",
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Para Jumbles / Sentence Rearrangement",
+      "subtopic": "Paragraph ordering"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**TWIST\n(I) The plot of the novel had an unexpected twist that shocked all the readers.\n(II) She gave the jar lid a twist and it popped open easily.\n(III) He made a twist to the resume to highlight his weaknesses.\nA word has been given in the question and used in the sentences below. Identify the statements where\nthe word has been used in a contextually and grammatically correct manner.",
+      "options": [
+        "Only (I)",
+        "Both (I) and (II)",
+        "Both (II) and (III)",
+        "All (I), (II), and (III)",
+        "Only (III)"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**INTRICATE\n(I) The necklace had an intricate design made of tiny gold filaments.\n(II) She maintained an intricate pace during her morning jog to avoid exhaustion.\n(III) The company’s intricate schedule made it easy to coordinate everyone.\nA word has been given in the question and used in the sentences below. Identify the statements where\nthe word has been used in a contextually and grammatically correct manner.",
+      "options": [
+        "Only (I)",
+        "Both (I) and (II)",
+        "Only (II)",
+        "Both (I) and (III)",
+        "All (I), (II), and (III)"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Fill in the Blanks",
+      "subtopic": "Fillers"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**Despite (A)the fact that I was feeling exhausted (B)and overwhelmed after a long day at work, I\nmotivation (C)up the energy and mustered (D)to cook a healthy and delicious meal.\nIn the question below, four words are given in bold which are not arranged in the correct order. Choose\nthe replacement needed to make the sentence grammatically and contextually correct.",
+      "options": [
+        "Only (A)-(B)",
+        "Only (C)-(D)",
+        "Both (A)-(C) and (B)-(D)",
+        "Both (A)-(D) and (B)-(C)",
+        "No replacement needed"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The old man slowly a gazed (B)down the street, leaning (C)on his cane, while he walked (D)at\nthe colorful autumn leaves falling from the trees.\nIn the question below, four words are given in bold which are not arranged in the correct order. Choose\nthe replacement needed to make the sentence grammatically and contextually correct.",
+      "options": [
+        "Only (A)-(C)",
+        "Only (B)-(D)",
+        "Both (A)-(B) and (C)-(D)",
+        "Both (A)-(D) and (B)-(C)",
+        "No replacement needed"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**After studying (A)for several hours, she decided (B)to take (C)a break and go for a walk in the park\nto clear (D)her mind.\nIn the question below, four words are given in bold which are not arranged in the correct order. Choose\nthe replacement needed to make the sentence grammatically and contextually correct.",
+      "options": [
+        "Only (A)-(B)",
+        "Only (C)-(D)",
+        "Both (A)-(C) and (B)-(D)",
+        "Both (A)-(D) and (B)-(C)",
+        "No replacement needed"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "English",
+      "passage": "",
+      "text": "**The sun was casting a lush (B)in the clear blue sky, shining (C)a warm glow over the brightly\n(D)green fields.\nIn the question below, four words are given in bold which are not arranged in the correct order. Choose\nthe replacement needed to make the sentence grammatically and contextually correct.",
+      "options": [
+        "Only (A)-(B)",
+        "Only (C)-(D)",
+        "Both (A)-(C) and (B)-(D)",
+        "Both (A)-(D) and (B)-(C)",
+        "No replacement needed"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Word Swap / Word Rearrangement",
+      "subtopic": "Word interchange"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**Find the ratio of the total male postgraduates in 2023 to the total female graduates in 2021.",
+      "options": [
+        "11:8",
+        "10:9",
+        "8:9",
+        "7:10",
+        "11: 7"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**Find the difference between the total female postgraduates in 2023 and 2021 together and the\ntotal male graduates in 2021 and 2022 together.",
+      "options": [
+        "10",
+        "11",
+        "8",
+        "9",
+        "14"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**The total female graduates in 2022 is what percentage more or less than the total male\npostgraduates in 2023?",
+      "options": [
+        "37.5%",
+        "32.5%",
+        "33.33%",
+        "35%",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**If the total male graduates in 2024 is 25% less than that of 2022 and the ratio of the female\ngraduates in 2024 to 2021 is 5:9, respectively, then find the total male and female graduates together in\n2024.",
+      "options": [
+        "50",
+        "70",
+        "60",
+        "40",
+        "80"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**Find the average male postgraduates in 2021 and the female graduates in 2022.",
+      "options": [
+        "60",
+        "50",
+        "70",
+        "90",
+        "80"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "Read the following table carefully and answer the questions given below. The table shows the number\nof male and number of female graduates and postgraduates in three different years.\n\n| Year | Male graduates | % of female graduates is more than that of male graduates | Male graduates: Male postgraduates | % of female postgraduates is less than that of male postgraduates |\n| --- | --- | --- | --- | --- |\n| 2021 | 60 | 20% | 2:3 | 30% |\n| 2022 | 40 | 25% | 8:5 | 20% |\n| 2023 | 50 | 30% | 5:8 | 40% |\n\n% of female graduates is\n% of female postgraduates is",
+      "text": "**The male postgraduates in 2020 are the average of the female postgraduates in 2022 and 2023. If\nthe number of female postgraduates in 2020 is 20% less than the number of male postgraduates in\n2021, then the number of male postgraduates in 2020 is how many more or less than that of female\npostgraduates?",
+      "options": [
+        "34",
+        "33",
+        "38",
+        "35",
+        "39"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Standard Graphs",
+      "subtopic": "Percentage table"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The ratio of the present ages of Alia to Riya is 7:10, respectively, and the present age of Kritika is\nfive years more than that of Alia. 10 years hence the age of Alia will be equal to the present average age\nof Kritika and Riya. Find the age of Kritika after 5 years (in years).",
+      "options": [
+        "45",
+        "40",
+        "35",
+        "30",
+        "55"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A man invested Rs P in simple interest at 15% p.a. for four years, and he invested Rs 1.2P in simple\ninterest at the same rate and same time period. If the difference between the interests is Rs 840, then\nfind the value of P.",
+      "options": [
+        "4500",
+        "6000",
+        "5000",
+        "7000",
+        "5500"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Interest"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The monthly income of a man is Rs 45000. He spent 20% of his income on education, one-third of\nthe remaining income on rent, and the rest he invested in SIP. Find the 8 times of the SIP amount (in Rs).",
+      "options": [
+        "192000",
+        "204000",
+        "123400",
+        "145600",
+        "156700"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**X and Y can complete a piece of work in 5 days and 10 days respectively. They work together for 2\ndays and then leave. Z completes the remaining work alone, working with an efficiency that is 4/3 times\nthe combined efficiency of X and Y. In how many total days will the work be completed?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time & Work",
+      "subtopic": "Time and work"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Set A contains four consecutive odd numbers such that the sum of the first and last terms is 84.\nThe sum of numbers in Set B, which contains five consecutive even numbers, exceeds the sum of Set A\nby 112. Find the sum of the smallest number in Set A and the largest number in Set B.",
+      "options": [
+        "91",
+        "93",
+        "96",
+        "94",
+        "99"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following question. (You\nare not expected to calculate the exact value)\n22.022² - 99.89 = ? – 4/5th of 224",
+      "options": [
+        "564",
+        "489",
+        "345",
+        "402",
+        "540"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following question. (You\nare not expected to calculate the exact value)\n√1370 - 13.01 + 25.02% of 80 = ?",
+      "options": [
+        "44",
+        "49",
+        "32",
+        "38",
+        "23"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following question. (You\nare not expected to calculate the exact value)\n∛2200 + 12.02 + 45.01% of 399 = ?",
+      "options": [
+        "211",
+        "205",
+        "214",
+        "202",
+        "229"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What approximate value will come in place of question mark (?) in the following question. (You\nare not expected to calculate the exact value)\n5.01³ + 19.99% of 240 = ?² - (22.99 × 1.02)",
+      "options": [
+        "15",
+        "12",
+        "11",
+        "14",
+        "16"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Simplification & Approximation",
+      "subtopic": "Approximation"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Three numbers P, Q, and R are less than a certain number 'Y' by 25%, 40%, and 10% respectively.\nIf the value of Q is 180, then what is the difference between P and R?",
+      "options": [
+        "45",
+        "50",
+        "30",
+        "25",
+        "60"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The ratio of Asha to Bimal investments in a business is 7:9, while the ratio of Bimal to Chetan\ninvestments is 3:4. If the ratio of their investment periods of Asha to Bimal to Chetan is 6 : 5 : 3,\nrespectively, then the profit of Chetan is what percent of the profit of Asha?",
+      "options": [
+        "33.33%",
+        "14.28%",
+        "85.71%",
+        "16.67%",
+        "82.25%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**There are 500 students in a school, out of which 35% are girls. If 60% of the girls and 40% of the\nboys participated in the science exhibition, how many students did not participate in the science\nexhibition?",
+      "options": [
+        "235",
+        "275",
+        "245",
+        "255",
+        "265"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**A container contains 720 ml of a mixture of milk and water in the ratio 5:3. If 240 ml of this mixture\nis removed and then 180 ml of water is added to the container, what will be the quantity of water in the\nfinal mixture (in ml)?",
+      "options": [
+        "300",
+        "320",
+        "360",
+        "440",
+        "280"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Averages & Mixtures",
+      "subtopic": "Mixtures"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The speeds of two cyclists P and Q are in the ratio 4:5. Cyclist P covers 6 km less than cyclist Q in\nthe same time. What is the distance (in km) travelled by cyclist Q during that time?",
+      "options": [
+        "50 km",
+        "40 km",
+        "20 km",
+        "30 km",
+        "10 km"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Time, Speed & Distance (TSD)",
+      "subtopic": "Trains"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What should come in place of the question mark (?) in the following number series.\n3456, 864, 216, 54, ?, 3.375",
+      "options": [
+        "13.5",
+        "14",
+        "14.5",
+        "15",
+        "11.5"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Missing term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What should come in place of the question mark (?) in the following number series.\n108, 252, 504, 840, 1120, ?",
+      "options": [
+        "1124",
+        "1108",
+        "1120",
+        "1090",
+        "1455"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Missing term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What should come in place of the question mark (?) in the following number series.\n310, ?, 319, 346, 410, 535",
+      "options": [
+        "340",
+        "323",
+        "311",
+        "345",
+        "304"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Missing term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What should come in place of the question mark (?) in the following number series.\n172, ?, 1548, 4644, 13932, 41796",
+      "options": [
+        "409",
+        "498",
+        "423",
+        "540",
+        "516"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Missing term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**What should come in place of the question mark (?) in the following number series.\n?, 94, 109, 126, 145, 166",
+      "options": [
+        "90",
+        "81",
+        "88",
+        "74",
+        "45"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Number Series",
+      "subtopic": "Missing term"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The average weight of 40 boys in a class is 60 kg. Two boys with weights 72 kg and 78 kg leave the\nclass, and two new boys with weights 60 kg and 58 kg join. Find the new average weight of the class (in\nkg).",
+      "options": [
+        "59.2",
+        "44.5",
+        "49.3",
+        "51.8",
+        "57.3"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: The ratio of the monthly income of Aarav to Meera is 4:7 respectively, and the ratio of\nthe monthly income of Aarav to Vikram is 8:5. If Meera's monthly income is Rs. 56000, then find the\ndifference between the monthly incomes of Vikram and Aarav (in Rs).\nQuantity II: Rs 11000",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: The heights of 4 boys are 150 cm, 155 cm, 160 cm, and 165 cm. The average height of\n4 other boys is 20 cm more than the average height of the first 4 boys. What is the average height of all\n8 boys (in cm)?\nQuantity II: 167.5 cm\nIn the given questions, two quantities are given, one as ‘Quantity I’ and another as ‘Quantity II’. You must\ndetermine the relationship between numerical values of these two quantities and choose the\nappropriate option:",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: Ava is 5 years older than Leo, and Leo is 3 years older than Nia. Four years from now,\nthe ratio of ages of Ava is Leo is 5:4 respectively. What is the sum of the present ages of Ava, Leo, and\nNia?\nQuantity II: 54 years",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 1,
+      "solution": "Ans. (b)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Quantity I: Anjali bought an article for Rs. 15000. She marked the price of the article 20% above\nthe cost price and allowed a discount of 10% while selling it to Sameer. Sameer marked the price of the\narticle 20% above his cost price and allowed a discount of 25% while selling. Find the profit or loss\nearned by Sameer (in Rs).\nQuantity II: Rs 1620",
+      "options": [
+        "Quantity I > Quantity II",
+        "Quantity I < Quantity II",
+        "Quantity I ≥ Quantity II",
+        "Quantity I ≤ Quantity II",
+        "Quantity I = Quantity II or no relation"
+      ],
+      "answer": 4,
+      "solution": "Ans. (e)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20241019-4/e3e2fae76032685e4406ad2eb6a9f06b61a25ae26df518e1a0f530e1a9f6be6c.png",
+          "alt": "Question 95 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Profit, Loss & Interest",
+      "subtopic": "Profit and loss"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The total marks scored by Aman in 12th class in Economics are 20 marks more than the average\nmarks scored by Raman in Math and English in 11th class. Find the difference between the marks scored\nby Aman in 12th class in Economics and the marks scored by Raman in Accounts in 11th class.",
+      "options": [
+        "8",
+        "10",
+        "4",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [
+        {
+          "src": "/bank/images/ibps-po-pre-20241019-4/5bc4d3afba6f3f2db8e56c94d59f14991a164780b81c78d615971e43d91ab14c.jpg",
+          "alt": "Question 96 figure",
+          "type": "img"
+        },
+        {
+          "src": "/bank/images/ibps-po-pre-20241019-4/32501e72ec64e9fbdfc2aa3568237fa51c8aa0d07e17c9d139514becb6a96719.jpg",
+          "alt": "Question 96 figure",
+          "type": "img"
+        }
+      ],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The marks scored by Raman in business studies are 25% more than the marks scored by Aman in\nEnglish. If the average marks scored by Aman and Raman in business studies is 65, then the marks\nscored by Aman in business studies are how many more or less than the marks scored by Aman in\nEconomics?",
+      "options": [
+        "4.5",
+        "5.6",
+        "6.5",
+        "7.8",
+        "8.5"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The marks scored by Aman in Accounts and Economics together are what percentage more or less\nthan the marks scored by Raman in English and Math together (approx.)?",
+      "options": [
+        "11%",
+        "17%",
+        "20%",
+        "25%",
+        "29%"
+      ],
+      "answer": 2,
+      "solution": "Ans. (c)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Age ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**Find the ratio of the total marks scored by Aman in English, Math, and Economins together to the\nmarks scored by Raman in Math, Accounts, and English together.",
+      "options": [
+        "37:42",
+        "42:31",
+        "41:37",
+        "43:38",
+        "None of these"
+      ],
+      "answer": 0,
+      "solution": "Ans. (a)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    },
+    {
+      "section": "Quant",
+      "passage": "",
+      "text": "**The marks scored by Chaman in Economics are 11/19th of those of Raman, and the marks scored\nby Chaman in English are 10 more than half the marks scored by Aman in English. Find the total marks\nscored by Chaman in Economics and English together.",
+      "options": [
+        "54",
+        "59",
+        "55",
+        "51",
+        "53"
+      ],
+      "answer": 3,
+      "solution": "Ans. (d)",
+      "avg": "—",
+      "images": [],
+      "topic": "Percentages & Ratio",
+      "subtopic": "Percentages and ratios"
+    }
+  ]
+}

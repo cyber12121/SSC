@@ -1,0 +1,210 @@
+{
+  "generatedAt": "2026-12-07T20:49:07.848Z",
+  "totalFiles": 1535,
+  "parsedFiles": 1534,
+  "failedFiles": 1,
+  "totalQuestions": 21418,
+  "subjects": {
+    "Quant": {
+      "file": "quant.json",
+      "sets": 689,
+      "questions": 8265,
+      "topics": [
+        {
+          "topic": "Approximation",
+          "sets": 14,
+          "questions": 380
+        },
+        {
+          "topic": "Arithmetic & Application Sums",
+          "sets": 18,
+          "questions": 210
+        },
+        {
+          "topic": "Averages",
+          "sets": 24,
+          "questions": 240
+        },
+        {
+          "topic": "Data Interpretation & Caselets",
+          "sets": 170,
+          "questions": 1918
+        },
+        {
+          "topic": "Data Sufficiency (Quant)",
+          "sets": 15,
+          "questions": 167
+        },
+        {
+          "topic": "Mixture & Alligation",
+          "sets": 18,
+          "questions": 179
+        },
+        {
+          "topic": "Percentage",
+          "sets": 42,
+          "questions": 431
+        },
+        {
+          "topic": "Permutation, Combination & Probability",
+          "sets": 33,
+          "questions": 339
+        },
+        {
+          "topic": "Problems on Ages",
+          "sets": 16,
+          "questions": 159
+        },
+        {
+          "topic": "Profit, Loss & Discount",
+          "sets": 17,
+          "questions": 182
+        },
+        {
+          "topic": "Quadratic & Quantity Comparison",
+          "sets": 32,
+          "questions": 562
+        },
+        {
+          "topic": "Quant Miscellaneous",
+          "sets": 100,
+          "questions": 1196
+        },
+        {
+          "topic": "Ratio & Partnership",
+          "sets": 78,
+          "questions": 771
+        },
+        {
+          "topic": "Simple & Compound Interest",
+          "sets": 28,
+          "questions": 280
+        },
+        {
+          "topic": "Simplification",
+          "sets": 23,
+          "questions": 630
+        },
+        {
+          "topic": "Time, Speed, Boats & Trains",
+          "sets": 28,
+          "questions": 294
+        },
+        {
+          "topic": "Time, Work & Pipes",
+          "sets": 33,
+          "questions": 327
+        }
+      ]
+    },
+    "Reasoning": {
+      "file": "reasoning.json",
+      "sets": 584,
+      "questions": 9147,
+      "topics": [
+        {
+          "topic": "Alphanumeric & Letter Series",
+          "sets": 66,
+          "questions": 1335
+        },
+        {
+          "topic": "Blood Relations",
+          "sets": 13,
+          "questions": 210
+        },
+        {
+          "topic": "Coding-Decoding",
+          "sets": 23,
+          "questions": 330
+        },
+        {
+          "topic": "Critical Reasoning",
+          "sets": 8,
+          "questions": 80
+        },
+        {
+          "topic": "Direction Sense",
+          "sets": 32,
+          "questions": 363
+        },
+        {
+          "topic": "Inequalities",
+          "sets": 19,
+          "questions": 331
+        },
+        {
+          "topic": "Input-Output",
+          "sets": 12,
+          "questions": 160
+        },
+        {
+          "topic": "Miscellaneous Reasoning",
+          "sets": 19,
+          "questions": 270
+        },
+        {
+          "topic": "Order & Ranking",
+          "sets": 13,
+          "questions": 170
+        },
+        {
+          "topic": "Puzzles & Seating Arrangement",
+          "sets": 356,
+          "questions": 5557
+        },
+        {
+          "topic": "Syllogism",
+          "sets": 23,
+          "questions": 341
+        }
+      ]
+    },
+    "English": {
+      "file": "english.json",
+      "sets": 261,
+      "questions": 4006,
+      "topics": [
+        {
+          "topic": "Cloze Test",
+          "sets": 23,
+          "questions": 378
+        },
+        {
+          "topic": "Error Spotting",
+          "sets": 23,
+          "questions": 390
+        },
+        {
+          "topic": "Fillers",
+          "sets": 34,
+          "questions": 555
+        },
+        {
+          "topic": "Para Jumbles & Rearrangement",
+          "sets": 42,
+          "questions": 690
+        },
+        {
+          "topic": "Reading Comprehension",
+          "sets": 28,
+          "questions": 442
+        },
+        {
+          "topic": "Sentence Connectors & Completion",
+          "sets": 42,
+          "questions": 519
+        },
+        {
+          "topic": "Sentence Improvement",
+          "sets": 15,
+          "questions": 281
+        },
+        {
+          "topic": "Vocabulary & Word Usage",
+          "sets": 54,
+          "questions": 751
+        }
+      ]
+    }
+  }
+}
