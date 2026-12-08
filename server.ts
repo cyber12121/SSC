@@ -1172,6 +1172,89 @@ async function startServer() {
     res.json({ status: "ok", message: "SSC CGL Backend is running" });
   });
 
+  // Local Disk Persistence (local-data/*.json) - survives browser cache clears
+  const LOCAL_DATA_DIR = path.join(process.cwd(), "local-data");
+  const ALLOWED_BUCKETS = new Set([
+    "results",
+    "bookmarks",
+    "rca",
+    "bank",
+    "deleted_questions",
+    "mistakes",
+    "notes"
+  ]);
+  if (!fs.existsSync(LOCAL_DATA_DIR)) {
+    fs.mkdirSync(LOCAL_DATA_DIR, { recursive: true });
+  }
+
+  const writeBucketAtomic = (bucket: string, data: unknown) => {
+    if (!fs.existsSync(LOCAL_DATA_DIR)) {
+      fs.mkdirSync(LOCAL_DATA_DIR, { recursive: true });
+    }
+    const target = path.join(LOCAL_DATA_DIR, `${bucket}.json`);
+    const tmp = path.join(LOCAL_DATA_DIR, `.${bucket}.${Date.now()}.tmp`);
+    fs.writeFileSync(tmp, JSON.stringify(data, null, 2), "utf8");
+    fs.renameSync(tmp, target);
+  };
+
+  app.get("/api/local-store/:bucket", (req, res) => {
+    try {
+      const { bucket } = req.params;
+      if (!ALLOWED_BUCKETS.has(bucket)) {
+        return res.status(400).json({ error: "Invalid bucket" });
+      }
+      const target = path.join(LOCAL_DATA_DIR, `${bucket}.json`);
+      if (!fs.existsSync(target)) {
+        return res.json({ data: null });
+      }
+      const raw = fs.readFileSync(target, "utf8");
+      return res.json({ data: JSON.parse(raw) });
+    } catch (e: any) {
+      return res.status(500).json({ error: e.message });
+    }
+  });
+
+  app.put("/api/local-store/:bucket", (req, res) => {
+    try {
+      const { bucket } = req.params;
+      if (!ALLOWED_BUCKETS.has(bucket)) {
+        return res.status(400).json({ error: "Invalid bucket" });
+      }
+      writeBucketAtomic(bucket, req.body?.data ?? null);
+      return res.json({ ok: true });
+    } catch (e: any) {
+      return res.status(500).json({ error: e.message });
+    }
+  });
+
+  app.patch("/api/local-store/:bucket", (req, res) => {
+    try {
+      const { bucket } = req.params;
+      if (!ALLOWED_BUCKETS.has(bucket)) {
+        return res.status(400).json({ error: "Invalid bucket" });
+      }
+      const key = String(req.body?.key || "");
+      if (!key) {
+        return res.status(400).json({ error: "Missing key" });
+      }
+      const target = path.join(LOCAL_DATA_DIR, `${bucket}.json`);
+      let current: Record<string, unknown> = {};
+      if (fs.existsSync(target)) {
+        try {
+          const parsed = JSON.parse(fs.readFileSync(target, "utf8"));
+          if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+            current = parsed;
+          }
+        } catch {}
+      }
+      current[key] = req.body?.value ?? null;
+      writeBucketAtomic(bucket, current);
+      return res.json({ ok: true });
+    } catch (e: any) {
+      return res.status(500).json({ error: e.message });
+    }
+  });
+
   // Fast Aggregated Subject & Question Bank Data
   app.get("/api/subject-data", subjectDataHandler);
 

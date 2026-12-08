@@ -15,10 +15,12 @@ import {
   AlertTriangle,
   X,
   BookOpen,
-  Search
+  Search,
+  Trash2
 } from 'lucide-react'
 import original from '../data/bank-sbi-2026.json'
 import catalog from '../data/bank-syllabus.json'
+import { readLocalBucket, patchLocalBucketKey } from '../utils/localStore'
 import './bank.css'
 
 type Paper = typeof original
@@ -41,6 +43,22 @@ interface AttemptState {
   saved: boolean[]
   marked: boolean[]
   visited?: boolean[]
+}
+
+interface BankAttemptRecord {
+  id: string
+  title: string
+  section: string
+  timed: boolean
+  completedAt: string
+  totalQuestions: number
+  correct: number
+  incorrect: number
+  unattempted: number
+  score: number
+  totalTime: number
+  state: AttemptState
+  qs: Questions
 }
 
 const shiftPapers = [
@@ -146,7 +164,8 @@ interface GuidelyManifest {
 }
 
 function Library({ owner, close }: { owner: string; close: () => void }) {
-  const [sourceMode, setSourceMode] = useState<'exams' | 'guidely'>('exams')
+  const historyStorageKey = 'bank:history:' + owner
+  const [sourceMode, setSourceMode] = useState<'exams' | 'guidely' | 'analytics'>('exams')
   const [selectedExams, setSelectedExams] = useState<ExamKey[]>(['SBI'])
   const [timedMode, setTimedMode] = useState(false)
   const [section, select] = useState<keyof typeof labelsBySection>('Quant')
@@ -156,7 +175,60 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
   const [guidelyManifest, setGuidelyManifest] = useState<GuidelyManifest | null>(null)
   const [guidelyCache, setGuidelyCache] = useState<Record<string, GuidelySubjectData>>({})
   const [guidelyLoading, setGuidelyLoading] = useState(false)
-  const [run, start] = useState<{ rows: Questions; id: string; title?: string } | null>(null)
+  const [history, setHistory] = useState<BankAttemptRecord[]>(() => {
+    try {
+      const raw = localStorage.getItem(historyStorageKey)
+      const parsed = raw ? JSON.parse(raw) : []
+      return Array.isArray(parsed) ? parsed : []
+    } catch {
+      return []
+    }
+  })
+  const [run, start] = useState<{
+    rows: Questions
+    id: string
+    title?: string
+    reviewAttempt?: BankAttemptRecord
+  } | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    readLocalBucket<Record<string, unknown>>('bank').then(disk => {
+      if (cancelled || !disk) return
+      const diskHistory = disk[historyStorageKey]
+      if (Array.isArray(diskHistory) && diskHistory.length && !localStorage.getItem(historyStorageKey)) {
+        setHistory(diskHistory as BankAttemptRecord[])
+        try {
+          localStorage.setItem(historyStorageKey, JSON.stringify(diskHistory))
+        } catch {}
+      }
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [historyStorageKey])
+
+  function saveAttemptToHistory(record: BankAttemptRecord) {
+    setHistory(prev => {
+      const next = [record, ...prev.filter(r => r.id !== record.id)].slice(0, 100)
+      try {
+        localStorage.setItem(historyStorageKey, JSON.stringify(next))
+      } catch {}
+      void patchLocalBucketKey('bank', historyStorageKey, next)
+      return next
+    })
+  }
+
+  function deleteAttemptFromHistory(id: string) {
+    setHistory(prev => {
+      const next = prev.filter(r => r.id !== id)
+      try {
+        localStorage.setItem(historyStorageKey, JSON.stringify(next))
+      } catch {}
+      void patchLocalBucketKey('bank', historyStorageKey, next)
+      return next
+    })
+  }
 
   useEffect(() => {
     if (guidelyManifest) return
@@ -214,7 +286,9 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
       <Mock
         paper={activePaper}
         qs={run.rows}
-        timed={timedMode}
+        timed={run.reviewAttempt ? run.reviewAttempt.timed : timedMode}
+        reviewAttempt={run.reviewAttempt}
+        onRecordAttempt={saveAttemptToHistory}
         storage={
           'bank:' +
           owner +
@@ -290,20 +364,20 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
       <div className="bank-library-scroll">
         <div className="bank-library-inner space-y-5">
           {/* Source Switcher Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
             <button
               type="button"
               onClick={() => {
                 setSourceMode('exams')
                 expand('')
               }}
-              className={`flex items-center justify-between gap-4 p-4 rounded-2xl border text-left transition-all ${
+              className={`flex items-center justify-between gap-3 p-4 rounded-2xl border text-left transition-all ${
                 sourceMode === 'exams'
                   ? 'bg-white border-cyan-600 ring-2 ring-cyan-600/15 shadow-sm'
                   : 'bg-white/80 border-slate-200 hover:border-slate-300 hover:bg-white shadow-2xs'
               }`}
             >
-              <div className="flex items-center gap-3.5 min-w-0">
+              <div className="flex items-center gap-3 min-w-0">
                 <div
                   className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${
                     sourceMode === 'exams'
@@ -316,7 +390,7 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
                 <div className="min-w-0">
                   <div className="font-bold text-sm text-slate-900">SBI &amp; IBPS Prelims</div>
                   <div className="text-xs text-slate-500 mt-0.5 truncate">
-                    Combined memory-based &amp; mock pool
+                    Combined PO Prelims pool
                   </div>
                 </div>
               </div>
@@ -337,13 +411,13 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
                 setSourceMode('guidely')
                 expand('')
               }}
-              className={`flex items-center justify-between gap-4 p-4 rounded-2xl border text-left transition-all ${
+              className={`flex items-center justify-between gap-3 p-4 rounded-2xl border text-left transition-all ${
                 sourceMode === 'guidely'
                   ? 'bg-white border-cyan-600 ring-2 ring-cyan-600/15 shadow-sm'
                   : 'bg-white/80 border-slate-200 hover:border-slate-300 hover:bg-white shadow-2xs'
               }`}
             >
-              <div className="flex items-center gap-3.5 min-w-0">
+              <div className="flex items-center gap-3 min-w-0">
                 <div
                   className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${
                     sourceMode === 'guidely'
@@ -356,7 +430,7 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
                 <div className="min-w-0">
                   <div className="font-bold text-sm text-slate-900">Guidely</div>
                   <div className="text-xs text-slate-500 mt-0.5 truncate">
-                    Subject &amp; topic-wise English sets
+                    Subject &amp; topic-wise sets
                   </div>
                 </div>
               </div>
@@ -370,9 +444,49 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
                 {guidelyManifest ? `${guidelyManifest.parsedFiles} sets` : 'Load'}
               </span>
             </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setSourceMode('analytics')
+                expand('')
+              }}
+              className={`flex items-center justify-between gap-3 p-4 rounded-2xl border text-left transition-all ${
+                sourceMode === 'analytics'
+                  ? 'bg-white border-cyan-600 ring-2 ring-cyan-600/15 shadow-sm'
+                  : 'bg-white/80 border-slate-200 hover:border-slate-300 hover:bg-white shadow-2xs'
+              }`}
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <div
+                  className={`w-11 h-11 rounded-xl flex items-center justify-center shrink-0 ${
+                    sourceMode === 'analytics'
+                      ? 'bg-cyan-600 text-white shadow-xs'
+                      : 'bg-slate-100 text-slate-600'
+                  }`}
+                >
+                  <BarChart3 size={20} />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-bold text-sm text-slate-900">Analytics</div>
+                  <div className="text-xs text-slate-500 mt-0.5 truncate">
+                    Review past attempts &amp; scores
+                  </div>
+                </div>
+              </div>
+              <span
+                className={`px-2.5 py-1 rounded-full text-xs font-bold shrink-0 ${
+                  sourceMode === 'analytics'
+                    ? 'bg-cyan-50 text-cyan-800 border border-cyan-200'
+                    : 'bg-slate-100 text-slate-600'
+                }`}
+              >
+                {history.length}
+              </span>
+            </button>
           </div>
 
-          {/* Control Toolbar Card */}
+          {sourceMode !== 'analytics' && (
           <div className="bg-white rounded-2xl border border-slate-200/90 p-3.5 shadow-2xs flex flex-wrap items-center justify-between gap-3">
             {sourceMode === 'exams' ? (
               <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Banking Exams (multi-select)">
@@ -478,8 +592,147 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
               )}
             </div>
           </div>
+          )}
 
-          {sourceMode === 'exams' ? (
+          {sourceMode === 'analytics' ? (
+            <div className="space-y-4">
+              {(() => {
+                const totalAttempts = history.length
+                const totalAttemptedQs = history.reduce((s, r) => s + r.correct + r.incorrect, 0)
+                const totalCorrect = history.reduce((s, r) => s + r.correct, 0)
+                const totalTimeAll = history.reduce((s, r) => s + r.totalTime, 0)
+                const overallAcc = totalAttemptedQs > 0 ? Math.round((totalCorrect / totalAttemptedQs) * 100) : 0
+                const avgSecPerQ = totalAttemptedQs > 0 ? Math.round(totalTimeAll / totalAttemptedQs) : 0
+                return (
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Attempts</div>
+                      <div className="text-2xl font-extrabold text-slate-900 mt-1">{totalAttempts}</div>
+                    </div>
+                    <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Questions Solved</div>
+                      <div className="text-2xl font-extrabold text-cyan-700 mt-1">{totalAttemptedQs}</div>
+                    </div>
+                    <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Accuracy</div>
+                      <div className="text-2xl font-extrabold text-emerald-600 mt-1">{overallAcc}%</div>
+                    </div>
+                    <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Avg Time / Q</div>
+                      <div className="text-2xl font-extrabold text-amber-600 mt-1">{avgSecPerQ}s</div>
+                    </div>
+                  </div>
+                )
+              })()}
+
+              <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
+                <div className="p-4 border-b border-slate-200 bg-slate-50/70 flex items-center justify-between">
+                  <div>
+                    <h2 className="text-sm font-bold text-slate-900">Submitted Attempts</h2>
+                    <p className="text-xs text-slate-500 mt-0.5">
+                      Review solutions and timing for any completed Bank Corner test
+                    </p>
+                  </div>
+                </div>
+
+                {!history.length ? (
+                  <div className="p-10 text-center">
+                    <p className="text-sm font-semibold text-slate-700">No submitted attempts yet</p>
+                    <p className="text-xs text-slate-500 mt-1">
+                      Submit any SBI/IBPS or Guidely test to review your score, accuracy, and solutions here.
+                    </p>
+                    <div className="mt-4 flex items-center justify-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setSourceMode('exams')}
+                        className="px-3.5 py-2 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold"
+                      >
+                        Practice SBI &amp; IBPS
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setSourceMode('guidely')}
+                        className="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold"
+                      >
+                        Browse Guidely
+                      </button>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="divide-y divide-slate-100">
+                    {history.map(rec => {
+                      const attempted = rec.correct + rec.incorrect
+                      const acc = attempted > 0 ? Math.round((rec.correct / attempted) * 100) : 0
+                      return (
+                        <div
+                          key={rec.id}
+                          className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-slate-50/70 transition-colors"
+                        >
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-2 flex-wrap">
+                              <span className="text-sm font-bold text-slate-900 truncate">{rec.title}</span>
+                              <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-bold">
+                                {rec.section}
+                              </span>
+                              <span
+                                className={`px-2 py-0.5 rounded-md text-[10px] font-bold ${
+                                  rec.timed
+                                    ? 'bg-amber-50 text-amber-800 border border-amber-200'
+                                    : 'bg-slate-50 text-slate-600 border border-slate-200'
+                                }`}
+                              >
+                                {rec.timed ? 'Timed' : 'Normal'}
+                              </span>
+                            </div>
+                            <div className="text-xs text-slate-500 mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono">
+                              <span className="font-bold text-slate-700">
+                                Score: {rec.score} / {rec.totalQuestions}
+                              </span>
+                              <span className="text-emerald-700">✓ {rec.correct}</span>
+                              <span className="text-rose-600">✕ {rec.incorrect}</span>
+                              <span>− {rec.unattempted}</span>
+                              <span>Acc: {acc}%</span>
+                              <span>Time: {clock(rec.totalTime)}</span>
+                              <span className="text-slate-400 font-sans">
+                                {new Date(rec.completedAt).toLocaleString()}
+                              </span>
+                            </div>
+                          </div>
+
+                          <div className="flex items-center gap-2 shrink-0">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                start({
+                                  rows: rec.qs,
+                                  id: '/review/' + rec.id,
+                                  title: rec.title,
+                                  reviewAttempt: rec
+                                })
+                              }
+                              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold shadow-2xs"
+                            >
+                              <BarChart3 size={13} />
+                              <span>Review</span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => deleteAttemptFromHistory(rec.id)}
+                              className="p-2 rounded-xl border border-slate-200 text-slate-400 hover:text-rose-600 hover:border-rose-200 hover:bg-rose-50 transition-colors"
+                              title="Delete attempt"
+                              aria-label="Delete attempt"
+                            >
+                              <Trash2 size={14} />
+                            </button>
+                          </div>
+                        </div>
+                      )
+                    })}
+                  </div>
+                )}
+              </div>
+            </div>
+          ) : sourceMode === 'exams' ? (
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
               {/* Section Tabs & Action Header */}
               <div className="p-4 border-b border-slate-200 bg-slate-50/70 flex flex-wrap items-center justify-between gap-3">
@@ -712,23 +965,36 @@ function Mock({
   close,
   qs,
   paper,
-  timed = false
+  timed = false,
+  reviewAttempt,
+  onRecordAttempt
 }: {
   paper: Paper
   storage: string
   close: () => void
   qs: Questions
   timed?: boolean
+  reviewAttempt?: BankAttemptRecord
+  onRecordAttempt?: (record: BankAttemptRecord) => void
 }) {
   const sections = [...new Set(qs.map(q => q.section))]
 
   const [s, set] = useState<AttemptState>(() => {
+    if (reviewAttempt) {
+      return {
+        ...fresh(qs),
+        ...reviewAttempt.state,
+        done: true,
+        i: 0
+      }
+    }
     try {
       const parsed = JSON.parse(localStorage.getItem(storage) || 'null')
-      if (parsed && Array.isArray(parsed.answers) && parsed.answers.length === qs.length) {
+      if (parsed && !parsed.done && Array.isArray(parsed.answers) && parsed.answers.length === qs.length) {
         return {
           ...fresh(qs),
           ...parsed,
+          done: false,
           visited:
             Array.isArray(parsed.visited) && parsed.visited.length === qs.length
               ? parsed.visited
@@ -755,10 +1021,52 @@ function Mock({
   const q = qs[i]
 
   useEffect(() => {
+    if (reviewAttempt) return
+    let cancelled = false
+    readLocalBucket<Record<string, AttemptState>>('bank').then(disk => {
+      if (cancelled || !disk || !disk[storage]) return
+      const savedDisk = disk[storage]
+      if (!savedDisk || savedDisk.done || !Array.isArray(savedDisk.answers) || savedDisk.answers.length !== qs.length) return
+      const hasLocal = Boolean(localStorage.getItem(storage))
+      if (!hasLocal) {
+        set({
+          ...fresh(qs),
+          ...savedDisk,
+          done: false,
+          visited:
+            Array.isArray(savedDisk.visited) && savedDisk.visited.length === qs.length
+              ? savedDisk.visited
+              : qs.map(
+                  (_, idx) =>
+                    idx === (savedDisk.i || 0) ||
+                    savedDisk.answers[idx] >= 0 ||
+                    savedDisk.marked[idx] ||
+                    (savedDisk.time?.[idx] || 0) > 0
+                )
+        })
+      }
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [storage, qs, reviewAttempt])
+
+  useEffect(() => {
+    if (reviewAttempt || s.done) return
+    const payload = { ...s, visited }
     try {
-      localStorage.setItem(storage, JSON.stringify({ ...s, visited }))
+      localStorage.setItem(storage, JSON.stringify(payload))
     } catch {}
-  }, [storage, s, visited])
+  }, [storage, s, visited, reviewAttempt])
+
+  useEffect(() => {
+    if (reviewAttempt || s.done) return
+    const payload = { ...s, visited }
+    const timer = setTimeout(() => {
+      void patchLocalBucketKey('bank', storage, payload)
+    }, 400)
+    return () => clearTimeout(timer)
+  }, [storage, s.i, s.done, s.answers, s.marked, s.saved, reviewAttempt])
 
   useEffect(() => {
     const old = document.body.style.overflow
@@ -839,11 +1147,54 @@ function Mock({
   const totalAllowed = timed ? allowedSeconds(qs) : 0
   const remaining = timed ? Math.max(0, totalAllowed - total) : 0
 
+  function submitAttempt(openSummary = false) {
+    const finalState: AttemptState = { ...s, done: true, i: 0, visited }
+    let correct = 0
+    let incorrect = 0
+    let unattempted = 0
+    let score = 0
+    for (let j = 0; j < qs.length; j++) {
+      if (finalState.answers[j] < 0) unattempted++
+      else if (finalState.answers[j] === qs[j].answer) {
+        correct++
+        score += 1
+      } else {
+        incorrect++
+        score -= 0.25
+      }
+    }
+    if (!reviewAttempt && onRecordAttempt) {
+      onRecordAttempt({
+        id: 'bank_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+        title: paper.title,
+        section: sections.length === 1 ? sections[0] : 'Full / Mixed',
+        timed,
+        completedAt: new Date().toISOString(),
+        totalQuestions: qs.length,
+        correct,
+        incorrect,
+        unattempted,
+        score,
+        totalTime: total,
+        state: finalState,
+        qs
+      })
+    }
+    try {
+      localStorage.removeItem(storage)
+    } catch {}
+    void patchLocalBucketKey('bank', storage, null)
+    set(finalState)
+    toggle(false)
+    choose(-1)
+    select('All')
+    setPaused(false)
+    setModalTab(openSummary ? 'summary' : null)
+  }
+
   useEffect(() => {
     if (timed && !done && totalAllowed > 0 && remaining <= 0) {
-      set(v => ({ ...v, done: true, i: 0 }))
-      setPaused(false)
-      setModalTab('summary')
+      submitAttempt(true)
     }
   }, [timed, done, totalAllowed, remaining])
 
@@ -1508,13 +1859,17 @@ function Mock({
                 type="button"
                 className="bf-btn bf-btn-primary"
                 onClick={() => {
-                  if (done && !confirm('Replace this attempt and its results?')) return
-                  set(done ? { ...fresh(qs), saved } : { ...s, done: true, i: 0 })
-                  toggle(false)
-                  choose(-1)
-                  select('All')
-                  setPaused(false)
-                  setModalTab(null)
+                  if (done) {
+                    if (!confirm('Start a fresh practice attempt?')) return
+                    set({ ...fresh(qs), saved })
+                    toggle(false)
+                    choose(-1)
+                    select('All')
+                    setPaused(false)
+                    setModalTab(null)
+                  } else {
+                    submitAttempt(false)
+                  }
                 }}
               >
                 {done ? 'Start Again' : 'Confirm & Submit'}

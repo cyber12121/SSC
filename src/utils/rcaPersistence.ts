@@ -2,6 +2,7 @@ import { auth, db } from '../firebase';
 import { collection, doc, getDocFromServer, getDocsFromServer, query, runTransaction, where } from 'firebase/firestore';
 import { getIdbKey, getIdbKeys, setIdbKey } from './cache';
 import { safeStorage } from './safeStorage';
+import { readLocalBucket, writeLocalBucket } from './localStore';
 
 type Entry = Record<string, any>;
 type Store = Record<string, Entry>;
@@ -26,7 +27,7 @@ function state(owner: string, text: string) {
 }
 export function rcaSyncStatus() {
   const owner = rcaOwner();
-  return owner === 'guest' ? 'Guest · device only' : states.get(owner) || 'Checking cloud backup…';
+  return owner === 'guest' ? 'Local disk · local-data/rca.json' : states.get(owner) || 'Checking cloud backup…';
 }
 
 function read(key: string): any {
@@ -35,9 +36,12 @@ function read(key: string): any {
 export function getGlobalRcaStore(owner = rcaOwner()): Store {
   return Object.assign(Object.create(null), read(storeKey(owner)));
 }
-function persist(owner: string, store: Store) {
+function persist(owner: string, store: Store, syncToDisk = true) {
   safeStorage.setItem(storeKey(owner), JSON.stringify(store));
   void setIdbKey(storeKey(owner), store);
+  if (syncToDisk && owner === 'guest') {
+    void writeLocalBucket('rca', store);
+  }
   if (owner === rcaOwner()) window.dispatchEvent(new CustomEvent('cgl_rca_updated'));
 }
 export function rcaKeys(id: unknown, text: unknown) {
@@ -142,11 +146,19 @@ export function syncRcaFromFirestore(): Promise<void> {
   if (running) return running;
   const task = (async () => {
     try {
-      const disk = await getIdbKey<Store>(storeKey(owner));
+      const [disk, localDisk] = await Promise.all([
+        getIdbKey<Store>(storeKey(owner)),
+        owner === 'guest' ? readLocalBucket<Store>('rca') : Promise.resolve(null)
+      ]);
       const store = getGlobalRcaStore(owner);
       if (disk) {
         for (const change of group(disk)) apply(store, change);
-        persist(owner, store);
+      }
+      if (localDisk && typeof localDisk === 'object') {
+        for (const change of group(localDisk)) apply(store, change);
+      }
+      if (disk || localDisk) {
+        persist(owner, store, false);
       }
       if (owner === 'guest' || owner !== rcaOwner()) return;
       state(owner, 'Checking cloud backup…');

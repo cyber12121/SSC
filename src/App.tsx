@@ -19,6 +19,7 @@ import { MockScoreReport } from './types/mockScore';
 import initialMockReports from './data/mock_reports.json';
 import { AiMentorChat } from './components/AiMentorChat';
 import { safeStorage } from './utils/safeStorage';
+import { readLocalBucket, writeLocalBucket } from './utils/localStore';
 import { syncMockReports } from './utils/syncMockReports';
 import { FormattedText } from './components/FormattedText';
 import { cleanSolutionText } from './utils/cleanSolution';
@@ -246,8 +247,14 @@ export default function App() {
   const [selectedChapterKeys, setSelectedChapterKeys] = useState<string[]>([]);
   const [vocabAlphabetFilter, setVocabAlphabetFilter] = useState<string>('all');
   const [activeChapter, setActiveChapter] = useState<Chapter | null>(null);
-  const [user, setUser] = useState<User | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [user, setUser] = useState<User | null>(() => ({
+    uid: 'guest',
+    email: 'local@sankalp',
+    displayName: 'Local Aspirant',
+    emailVerified: true,
+    isAnonymous: true,
+  } as unknown as User));
+  const [loading, setLoading] = useState(false);
   const [deletedQuestionIds, setDeletedQuestionIds] = useState<Set<string>>(() => {
     try {
       const cached = safeStorage.getItem('cgl_deleted_question_ids');
@@ -552,65 +559,31 @@ export default function App() {
 
   const dashboardStats = useMemo(() => computeDashboardStats(userResults), [userResults]);
 
-  // Auth Listener
+  // Local Hydration & Cache Cleanup (No Firebase Login Gate)
   useEffect(() => {
-    // Check if previously logged in as guest on localhost
-    if (typeof window !== 'undefined' && isLocalhost && safeStorage.getItem('cgl_is_guest_login') === 'true') {
-      setUser({
-        uid: 'guest',
-        email: 'guest@localhost',
-        displayName: 'Guest Aspirant',
-        emailVerified: true,
-        isAnonymous: true,
-      } as unknown as User);
-      setLoading(false);
-      try {
-        const cached = safeStorage.getItem('guest_results') || safeStorage.getItem('cgl_user_results_cache_guest');
-        if (cached) {
-          const parsed = JSON.parse(cached);
-          if (Array.isArray(parsed)) setUserResults(parsed);
-        }
-      } catch { }
-    }
-
-    // Clean up bloated mock caches, stale keys, and hydrate RCA from IDB/Firestore
     safeStorage.clearStaleTemporaryCaches();
     safeStorage.compactAndEvictStaleMockCaches();
     purgeBloatedIdbSubjectData().catch(() => {});
-
-
-    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-      if (isLocalhost && safeStorage.getItem('cgl_is_guest_login') === 'true') {
-        return;
-      }
-      setUser(currentUser);
-      setLoading(false);
-      void syncRcaFromFirestore();
-      try {
-        const key = currentUser ? `cgl_user_results_cache_${currentUser.uid}` : 'guest_results';
-        const cached = safeStorage.getItem(key) || safeStorage.getItem('cgl_user_results_cache_guest');
-        if (cached) {
-          const parsed = JSON.parse(cached);
-          if (Array.isArray(parsed)) {
-            parsed.sort((a, b) => {
-              const tA = a.completedAt ? new Date(a.completedAt).getTime() : 0;
-              const tB = b.completedAt ? new Date(b.completedAt).getTime() : 0;
-              return (isNaN(tB) ? 0 : tB) - (isNaN(tA) ? 0 : tA);
-            });
-            setUserResults(parsed);
-          }
-        }
-      } catch { }
-    });
-    const resume = () => { void syncRcaFromFirestore(); };
-    window.addEventListener('online', resume);
-    if (isLocalhost && safeStorage.getItem('cgl_is_guest_login') === 'true') resume();
-    return () => { unsubscribe(); window.removeEventListener('online', resume); };
+    void syncRcaFromFirestore();
   }, []);
 
-  // Fetch Deleted Questions — only when authenticated to avoid unauthenticated Firestore reads
+  // Fetch Deleted Questions — from local-data for guest, or Firestore when authenticated
   useEffect(() => {
     if (!user) return;
+    if (user.uid === 'guest') {
+      readLocalBucket<string[]>('deleted_questions').then(diskIds => {
+        if (!Array.isArray(diskIds) || !diskIds.length) return;
+        setDeletedQuestionIds(prev => {
+          const merged = new Set(prev);
+          diskIds.forEach(id => merged.add(String(id)));
+          try {
+            safeStorage.setItem('cgl_deleted_question_ids', JSON.stringify(Array.from(merged)));
+          } catch { }
+          return merged;
+        });
+      });
+      return;
+    }
     const fetchDeleted = async () => {
       try {
         const querySnapshot = await getDocs(collection(db, 'deleted_questions'));
@@ -636,11 +609,12 @@ export default function App() {
 
   // Fetch Results
   const fetchResults = useCallback(async () => {
-    if (!user) {
+    if (!user || user.uid === 'guest') {
       try {
         const guestHistory = JSON.parse(safeStorage.getItem('guest_results') || '[]');
         const cachedGuest = JSON.parse(safeStorage.getItem('cgl_user_results_cache_guest') || '[]');
-        const combined = [...guestHistory, ...cachedGuest];
+        const diskResults = (await readLocalBucket<QuizResult[]>('results')) || [];
+        const combined = [...guestHistory, ...cachedGuest, ...(Array.isArray(diskResults) ? diskResults : [])];
         const seen = new Set<string>();
         const unique = combined.filter((r: any) => {
           if (!r) return false;
@@ -654,6 +628,12 @@ export default function App() {
           const tB = b.completedAt ? new Date(b.completedAt).getTime() : 0;
           return (isNaN(tB) ? 0 : tB) - (isNaN(tA) ? 0 : tA);
         });
+        if (unique.length) {
+          try {
+            safeStorage.setItem('guest_results', JSON.stringify(unique.slice(0, 100)));
+            safeStorage.setItem('cgl_user_results_cache_guest', JSON.stringify(unique.slice(0, 100)));
+          } catch { }
+        }
         setUserResults(unique);
       } catch (e) {
         console.warn('Error reading local guest results:', e);
@@ -792,7 +772,15 @@ export default function App() {
     if (user.uid === 'guest') {
       try {
         const saved = safeStorage.getItem('cgl_guest_bookmarks');
-        if (saved) setBookmarks(JSON.parse(saved));
+        if (saved) {
+          setBookmarks(JSON.parse(saved));
+        } else {
+          const diskBookmarks = await readLocalBucket<Bookmark[]>('bookmarks');
+          if (Array.isArray(diskBookmarks) && diskBookmarks.length) {
+            setBookmarks(diskBookmarks);
+            safeStorage.setItem('cgl_guest_bookmarks', JSON.stringify(diskBookmarks));
+          }
+        }
       } catch { }
       setLoadingBookmarks(false);
       return;
@@ -835,6 +823,7 @@ export default function App() {
         setBookmarks(prev => {
           const updated = prev.filter(b => b.id !== existing.id);
           try { safeStorage.setItem('cgl_guest_bookmarks', JSON.stringify(updated)); } catch { }
+          void writeLocalBucket('bookmarks', updated);
           return updated;
         });
       } else {
@@ -850,6 +839,7 @@ export default function App() {
         setBookmarks(prev => {
           const updated = [newBookmark, ...prev];
           try { safeStorage.setItem('cgl_guest_bookmarks', JSON.stringify(updated)); } catch { }
+          void writeLocalBucket('bookmarks', updated);
           return updated;
         });
       }
@@ -997,7 +987,9 @@ export default function App() {
       if (qTextClean) next.add(qTextClean);
       if (coreText) next.add(coreText);
       try {
-        safeStorage.setItem('cgl_deleted_question_ids', JSON.stringify(Array.from(next)));
+        const arr = Array.from(next);
+        safeStorage.setItem('cgl_deleted_question_ids', JSON.stringify(arr));
+        void writeLocalBucket('deleted_questions', arr);
       } catch { }
       return next;
     });
@@ -1482,13 +1474,14 @@ export default function App() {
 
     let savedResult: QuizResult;
 
-    if (!user) {
+    if (!user || user.uid === 'guest') {
       const guestSaved: QuizResult = { ...fullResult, id: 'guest-' + Date.now() };
       try {
         const guestHistory: QuizResult[] = JSON.parse(safeStorage.getItem('guest_results') || '[]');
         const updated = [guestSaved, ...guestHistory.filter(r => r.id !== guestSaved.id)].slice(0, 100);
         safeStorage.setItem('guest_results', JSON.stringify(updated));
         safeStorage.setItem('cgl_user_results_cache_guest', JSON.stringify(updated));
+        void writeLocalBucket('results', updated);
       } catch { }
       setUserResults(prev => [guestSaved, ...prev.filter(r => r.id !== guestSaved.id)]);
       savedResult = guestSaved;
@@ -1659,13 +1652,14 @@ export default function App() {
       return;
     }
 
-    if (!user) {
+    if (!user || user.uid === 'guest') {
       if (!window.confirm(`Are you sure you want to clear all ${userResults.length} local practice records? This action cannot be undone.`)) {
         return;
       }
       try {
         safeStorage.removeItem('guest_results');
         safeStorage.removeItem('cgl_user_results_cache_guest');
+        void writeLocalBucket('results', []);
       } catch { }
       setUserResults([]);
       alert('All local practice records have been cleared.');
@@ -2037,12 +2031,13 @@ export default function App() {
     if (!resultId) return;
     if (!window.confirm('Are you sure you want to delete this quiz attempt from your history?')) return;
 
-    if (!user) {
+    if (!user || user.uid === 'guest') {
       try {
         const guestHistory: QuizResult[] = JSON.parse(safeStorage.getItem('guest_results') || '[]');
         const updated = guestHistory.filter(r => r.id !== resultId);
         safeStorage.setItem('guest_results', JSON.stringify(updated));
         safeStorage.setItem('cgl_user_results_cache_guest', JSON.stringify(updated));
+        void writeLocalBucket('results', updated);
       } catch { }
       setUserResults(prev => prev.filter(r => r.id !== resultId));
       return;
@@ -2576,8 +2571,6 @@ export default function App() {
     startQuiz(virtualChapter);
   };
 
-  const isAuthorized = user?.email === 'cyberdevil0101@gmail.com' || (isLocalhost && Boolean(user));
-
   // Group bookmarks by subject and then by chapter — memoized to avoid re-running on unrelated renders
   const bookmarksBySubjectAndChapter = useMemo(() => bookmarks.reduce((acc, b) => {
     const subject = b.subject || 'Unknown Subject';
@@ -2587,55 +2580,6 @@ export default function App() {
     acc[subject][chapter].push(b);
     return acc;
   }, {} as Record<string, Record<string, Bookmark[]>>), [bookmarks]);
-
-  if (!loading && !user) {
-    return (
-      <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
-        <div className="max-w-md w-full bg-white rounded-3xl shadow-2xl p-10 text-center border border-slate-100">
-          <div className="w-20 h-20 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg shadow-blue-200">
-            <GraduationCap className="text-white w-10 h-10" />
-          </div>
-          <h1 className="text-3xl font-black text-slate-900 mb-4">mock</h1>
-          <p className="text-slate-500 mb-8 font-medium">Please login to access your private practice dashboard.</p>
-          <button
-            onClick={handleLogin}
-            className="w-full py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200 flex items-center justify-center cursor-pointer"
-          >
-            <LogIn className="w-5 h-5 mr-2" />
-            Login with Google
-          </button>
-          {isLocalhost && (
-            <button
-              onClick={handleGuestLogin}
-              className="w-full mt-3 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 rounded-2xl font-bold transition-all shadow-2xs flex items-center justify-center cursor-pointer gap-2"
-            >
-              <span>👤 Continue as Guest (Localhost)</span>
-            </button>
-          )}
-        </div>
-      </div>
-    );
-  }
-
-  if (!loading && user && !isAuthorized) {
-    return (
-      <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
-        <div className="max-w-md w-full bg-white rounded-3xl shadow-2xl p-10 text-center border border-red-100">
-          <div className="w-20 h-20 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center mx-auto mb-8">
-            <AlertCircle className="w-10 h-10" />
-          </div>
-          <h1 className="text-3xl font-black text-slate-900 mb-4">Access Restricted</h1>
-          <p className="text-slate-500 mb-8 font-medium">This is a private practice hub. Your account ({user.email}) is not authorized to access this content.</p>
-          <button
-            onClick={handleLogout}
-            className="w-full py-4 bg-slate-900 text-white rounded-2xl font-bold hover:bg-slate-800 transition-all shadow-lg"
-          >
-            Logout
-          </button>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className={`font-sans text-slate-900 ${view === 'quiz' || view === 'review' ? 'h-[100dvh] max-h-[100dvh] overflow-hidden bg-white' : 'min-h-screen bg-slate-100'}`}>
@@ -2843,36 +2787,6 @@ export default function App() {
 
                 {/* Theme Selector */}
                 <ThemeSelector isCompact />
-
-                {/* User / Login */}
-                {user ? (
-                  <button
-                    onClick={handleLogout}
-                    className="p-1.5 text-slate-500 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors cursor-pointer"
-                    title={`Logout (${user.email || user.displayName || 'User'})`}
-                  >
-                    <LogOut className="w-4 h-4" />
-                  </button>
-                ) : (
-                  <div className="flex items-center gap-1.5">
-                    <button
-                      onClick={handleLogin}
-                      className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-bold text-xs transition-colors flex items-center gap-1.5 shadow-2xs cursor-pointer"
-                    >
-                      <LogIn className="w-3.5 h-3.5" />
-                      <span>Login</span>
-                    </button>
-                    {isLocalhost && (
-                      <button
-                        onClick={handleGuestLogin}
-                        className="px-2.5 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300 rounded-lg font-bold text-xs transition-colors flex items-center gap-1 shadow-2xs cursor-pointer"
-                        title="Login as Guest on Localhost"
-                      >
-                        <span>👤 Guest</span>
-                      </button>
-                    )}
-                  </div>
-                )}
               </div>
 
             </div>
@@ -4922,7 +4836,7 @@ export default function App() {
                     onReviewAttempt={handleReviewFromQuiz}
                     bookmarkedIds={new Set(bookmarks.map(b => b.question.question.trim().toLowerCase()))}
                     onBookmarkToggle={toggleBookmark}
-                    isAdmin={isAuthorized}
+                    isAdmin={true}
                     onDeleteQuestion={handleDeleteQuestion}
                   />
                 </React.Suspense>
