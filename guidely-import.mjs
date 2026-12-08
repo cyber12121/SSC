@@ -135,17 +135,29 @@ function classifyFile(fileName, title) {
 
   // 1. Reasoning
   const reasoningRules = [
-    [/puzzle|floor|box|month|year|day|week|designation|post based|age puzzle|uncertain|linear|circular|square|rectangular|triangle|hexagonal|pentagon|concentric|parallel row|seating arrangement/, 'Puzzles & Seating Arrangement'],
+    [/input[-\s]?output|machine input/, 'Input-Output'],
+    [/coding[-\s]?decoding|coding decoding/, 'Coding-Decoding'],
     [/syllogism/, 'Syllogism'],
     [/inequalit|coded inequality/, 'Inequalities'],
-    [/blood relation/, 'Blood Relations'],
+    [/blood relation(?!.*(?:puzzle|seating|arrangement|circular|linear|floor|square|rectangular|triangle|pentagon|hexagon))/, 'Blood Relations'],
     [/direction|distance/, 'Direction Sense'],
-    [/coding[-\s]?decoding|coding decoding/, 'Coding-Decoding'],
-    [/input[-\s]?output|machine input/, 'Input-Output'],
     [/alphanumeric|alphabet.*series|number.*series|symbol.*series|word.*series|letter.*series|series with fillup/, 'Alphanumeric & Letter Series'],
     [/data sufficiency/, null], // could be Quant or Reasoning; check below
-    [/order and ranking|ranking|comparison/, 'Order & Ranking'],
     [/statement.*assumption|assumption|conclusion|inference|course of action|cause and effect|critical reasoning|decision making|data sufficiency.*reason/, 'Critical Reasoning'],
+    // Seating Arrangement Subgroups (SBI & IBPS PO)
+    [/circular|concentric circular|circumference/, 'Seating — Circular & Concentric'],
+    [/linear|parallel row|row based|single row|double row|uncertain.*(?:row|linear|person)|row.*seating/, 'Seating — Linear & Parallel Row'],
+    [/square|rectangular|triangle|triangular|pentagon|hexagonal|octagonal|polygon/, 'Seating — Square, Rectangular & Polygon'],
+    [/seating arrangement|arrangement 123.*seating/, 'Seating — Other & Diagram'],
+    // Puzzle Subgroups (SBI & IBPS PO)
+    [/floor|flat/, 'Puzzles — Floor & Flat'],
+    [/box|stack|shelf|rack/, 'Puzzles — Box & Stack'],
+    [/month|date|day|week|calendar/, 'Puzzles — Month, Date & Day'],
+    [/year|age puzzle|born/, 'Puzzles — Year & Age'],
+    [/designation|post based|hierarchy|department/, 'Puzzles — Designation & Department'],
+    [/comparison|distribution|grouping|city|tabular|table based|matrix|grid|categor|variable|uncertain/, 'Puzzles — Comparison, Distribution & Grid'],
+    [/puzzle/, 'Puzzles — Coded & Miscellaneous'],
+    [/order and ranking|ranking/, 'Order & Ranking'],
     [/word formation|pair formation|meaningful word|odd one out|alphabet test|dictionary|number pair/, 'Miscellaneous Reasoning']
   ]
 

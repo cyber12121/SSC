@@ -1181,7 +1181,11 @@ export default function App() {
     } catch (error: any) {
       console.error('Login failed:', error);
       if (error?.code === 'auth/popup-blocked') {
-        alert('Popup was blocked by your browser. Please allow popups for this site to sign in with Google.');
+        showToast('Popup was blocked by your browser. Please allow popups to sign in with Google.', 'error');
+      } else if (error?.code === 'auth/permission-denied-on-the-service') {
+        showToast('Google Login is blocked (403): enable Identity Toolkit API & check API key / authorized domains in Firebase Console.', 'error');
+      } else {
+        showToast(error?.message || 'Google Login failed.', 'error');
       }
     }
   };

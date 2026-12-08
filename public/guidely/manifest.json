@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:49:07.848Z",
+  "generatedAt": "2026-12-08T08:13:05.558Z",
   "totalFiles": 1535,
   "parsedFiles": 1534,
   "failedFiles": 1,
@@ -7,8 +7,8 @@
   "subjects": {
     "Quant": {
       "file": "quant.json",
-      "sets": 689,
-      "questions": 8265,
+      "sets": 640,
+      "questions": 7739,
       "topics": [
         {
           "topic": "Approximation",
@@ -22,13 +22,13 @@
         },
         {
           "topic": "Averages",
-          "sets": 24,
-          "questions": 240
+          "sets": 23,
+          "questions": 230
         },
         {
           "topic": "Data Interpretation & Caselets",
-          "sets": 170,
-          "questions": 1918
+          "sets": 151,
+          "questions": 1689
         },
         {
           "topic": "Data Sufficiency (Quant)",
@@ -42,23 +42,23 @@
         },
         {
           "topic": "Percentage",
-          "sets": 42,
-          "questions": 431
+          "sets": 37,
+          "questions": 381
         },
         {
           "topic": "Permutation, Combination & Probability",
-          "sets": 33,
-          "questions": 339
+          "sets": 32,
+          "questions": 329
         },
         {
           "topic": "Problems on Ages",
-          "sets": 16,
-          "questions": 159
+          "sets": 15,
+          "questions": 149
         },
         {
           "topic": "Profit, Loss & Discount",
-          "sets": 17,
-          "questions": 182
+          "sets": 16,
+          "questions": 172
         },
         {
           "topic": "Quadratic & Quantity Comparison",
@@ -67,18 +67,18 @@
         },
         {
           "topic": "Quant Miscellaneous",
-          "sets": 100,
-          "questions": 1196
+          "sets": 87,
+          "questions": 1066
         },
         {
           "topic": "Ratio & Partnership",
-          "sets": 78,
-          "questions": 771
+          "sets": 74,
+          "questions": 734
         },
         {
           "topic": "Simple & Compound Interest",
-          "sets": 28,
-          "questions": 280
+          "sets": 27,
+          "questions": 270
         },
         {
           "topic": "Simplification",
@@ -92,15 +92,15 @@
         },
         {
           "topic": "Time, Work & Pipes",
-          "sets": 33,
-          "questions": 327
+          "sets": 30,
+          "questions": 297
         }
       ]
     },
     "Reasoning": {
       "file": "reasoning.json",
-      "sets": 584,
-      "questions": 9147,
+      "sets": 633,
+      "questions": 9673,
       "topics": [
         {
           "topic": "Alphanumeric & Letter Series",
@@ -109,8 +109,8 @@
         },
         {
           "topic": "Blood Relations",
-          "sets": 13,
-          "questions": 210
+          "sets": 26,
+          "questions": 340
         },
         {
           "topic": "Coding-Decoding",
@@ -124,8 +124,8 @@
         },
         {
           "topic": "Direction Sense",
-          "sets": 32,
-          "questions": 363
+          "sets": 43,
+          "questions": 513
         },
         {
           "topic": "Inequalities",
@@ -134,8 +134,8 @@
         },
         {
           "topic": "Input-Output",
-          "sets": 12,
-          "questions": 160
+          "sets": 14,
+          "questions": 180
         },
         {
           "topic": "Miscellaneous Reasoning",
@@ -144,13 +144,63 @@
         },
         {
           "topic": "Order & Ranking",
-          "sets": 13,
-          "questions": 170
+          "sets": 6,
+          "questions": 100
         },
         {
-          "topic": "Puzzles & Seating Arrangement",
-          "sets": 356,
-          "questions": 5557
+          "topic": "Puzzles — Box & Stack",
+          "sets": 24,
+          "questions": 400
+        },
+        {
+          "topic": "Puzzles — Coded & Miscellaneous",
+          "sets": 20,
+          "questions": 200
+        },
+        {
+          "topic": "Puzzles — Comparison, Distribution & Grid",
+          "sets": 84,
+          "questions": 1016
+        },
+        {
+          "topic": "Puzzles — Designation & Department",
+          "sets": 14,
+          "questions": 240
+        },
+        {
+          "topic": "Puzzles — Floor & Flat",
+          "sets": 32,
+          "questions": 550
+        },
+        {
+          "topic": "Puzzles — Month, Date & Day",
+          "sets": 57,
+          "questions": 920
+        },
+        {
+          "topic": "Puzzles — Year & Age",
+          "sets": 25,
+          "questions": 410
+        },
+        {
+          "topic": "Seating — Circular & Concentric",
+          "sets": 24,
+          "questions": 390
+        },
+        {
+          "topic": "Seating — Linear & Parallel Row",
+          "sets": 36,
+          "questions": 610
+        },
+        {
+          "topic": "Seating — Other & Diagram",
+          "sets": 5,
+          "questions": 50
+        },
+        {
+          "topic": "Seating — Square, Rectangular & Polygon",
+          "sets": 65,
+          "questions": 1067
         },
         {
           "topic": "Syllogism",
