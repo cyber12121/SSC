@@ -1,5 +1,6 @@
 import { findQuestionRca } from '../utils/rcaHelper';
 import { rcaCacheKey } from '../utils/rcaPersistence';
+import { classifyMockBatch, MockBatchFilter } from '../utils/testClassifier';
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
@@ -534,6 +535,18 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<'full' | 'sectional'>('full');
   const [selectedTier, setSelectedTier] = useState<'all' | 'tier1' | 'tier2'>('all');
+  const [batchFilter, setBatchFilter] = useState<MockBatchFilter>(() => {
+    try {
+      const saved = safeStorage.getItem('mockBatchFilter');
+      return (saved === 'new' || saved === 'last_year' || saved === 'all') ? saved : 'new';
+    } catch {
+      return 'new';
+    }
+  });
+  const setBatchFilterPersisted = (next: MockBatchFilter) => {
+    setBatchFilter(next);
+    try { safeStorage.setItem('mockBatchFilter', next); } catch { }
+  };
   const [selectedSectionalSubject, setSelectedSectionalSubject] = useState<'Mathematics' | 'Reasoning' | 'English' | 'General Awareness' | 'Computer Knowledge'>('Mathematics');
   const [reports, setReports] = useState<MockScoreReport[]>([]);
   const [loading, setLoading] = useState(true);
@@ -686,9 +699,26 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
     return counts;
   }, [reports]);
 
-  // Filtered reports according to activeTab, selectedSectionalSubject and selectedTier
+  const batchCounts = useMemo(() => {
+    let newCount = 0;
+    let lastYearCount = 0;
+    reports.forEach(r => {
+      const isNew = r.tier === 'tier2' || classifyMockBatch(r) === 'new';
+      if (isNew) newCount++;
+      else lastYearCount++;
+    });
+    return { new: newCount, last_year: lastYearCount, all: reports.length };
+  }, [reports]);
+
+  // Filtered reports according to batchFilter, activeTab, selectedSectionalSubject and selectedTier
   const filteredReports = useMemo(() => {
     let list = reports;
+    if (batchFilter !== 'all') {
+      list = list.filter(r => {
+        const b = r.tier === 'tier2' ? 'new' : classifyMockBatch(r);
+        return b === batchFilter;
+      });
+    }
     if (selectedTier === 'tier1') {
       list = list.filter(r => r.tier === 'tier1' || (!r.tier && (r.maxMarks || 200) <= 200 && (!r.sections || !r.sections.computer)));
     } else if (selectedTier === 'tier2') {
@@ -699,7 +729,7 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
       return list.filter(r => r.type === 'full');
     }
     return list.filter(r => r.type === 'sectional' && getSectionalSubject(r) === selectedSectionalSubject);
-  }, [reports, activeTab, selectedSectionalSubject, selectedTier]);
+  }, [reports, batchFilter, activeTab, selectedSectionalSubject, selectedTier]);
 
   const allCurrentIds = useMemo(() => filteredReports.map(r => r.id), [filteredReports]);
   const isAllSelected = allCurrentIds.length > 0 && allCurrentIds.every(id => selectedMockIds.includes(id));
@@ -2435,9 +2465,9 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 space-y-5">
 
       {/* ─── Minimalist Subheader & Mode Toggle ─── */}
-      <section className="bg-white rounded-2xl border border-slate-200/90 p-3 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 shadow-xs">
+      <section className="bg-white rounded-2xl border border-slate-200/90 p-3.5 flex flex-col xl:flex-row items-start xl:items-center justify-between gap-3 shadow-xs">
         {/* Left Title & Context */}
-        <div className="flex items-center gap-3 min-w-0 flex-1">
+        <div className="flex items-center gap-2.5 shrink-0">
           {onBack && (
             <button
               onClick={onBack}
@@ -2448,32 +2478,57 @@ export const MockScoreDashboard: React.FC<MockScoreDashboardProps> = ({
               <span>Back</span>
             </button>
           )}
-          <div className="h-8 w-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0 shadow-xs">
+          <div className="h-8 w-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 shrink-0">
             {viewMode === 'score_flow' ? (
               <TrendingUp className="w-4 h-4" />
             ) : (
               <Trophy className="w-4 h-4" />
             )}
           </div>
-          <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <h1 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight whitespace-nowrap">
-                {viewMode === 'score_flow' ? 'Score Flow & Analytics' : 'Mock Score Dashboard'}
-              </h1>
-              <span className="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[10px] font-mono uppercase tracking-wider font-semibold shrink-0">
-                CAT / SSC
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 truncate max-w-xl">
-              {viewMode === 'score_flow'
-                ? 'Historical score trajectories, progression momentum, and subject-wise accuracy distribution across mock attempts.'
-                : 'Real exam score calculation, negative marking & subject accuracy'}
-            </p>
-          </div>
+          <h1 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight whitespace-nowrap">
+            {viewMode === 'score_flow' ? 'Score Flow' : 'Mock Scores'}
+          </h1>
         </div>
 
-        {/* Right Toggles: Tier (All/Tier 1/Tier 2), Full vs Sectional, Table View vs Score Flow */}
-        <div className="flex items-center gap-2 shrink-0 flex-nowrap self-stretch sm:self-auto overflow-x-auto pb-0.5 sm:pb-0">
+        {/* Right Toggles: Batch (New+Tier II / Last Year / All), Tier, Full vs Sectional, View */}
+        <div className="flex flex-wrap items-center gap-2 w-full xl:w-auto xl:justify-end">
+          {/* Batch Toggle: New + Tier II vs Last Year */}
+          <div className="inline-flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200/80 text-xs font-medium shrink-0">
+            <button
+              type="button"
+              onClick={() => setBatchFilterPersisted('new')}
+              className={`px-2.5 py-1 text-xs rounded-md transition-all cursor-pointer whitespace-nowrap ${
+                batchFilter === 'new'
+                  ? 'bg-emerald-600 text-white shadow-xs font-bold'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              New + Tier II <span className="ml-1 opacity-75 font-mono text-[10px]">{batchCounts.new}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setBatchFilterPersisted('last_year')}
+              className={`px-2.5 py-1 text-xs rounded-md transition-all cursor-pointer whitespace-nowrap ${
+                batchFilter === 'last_year'
+                  ? 'bg-white text-slate-900 shadow-xs font-bold'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              Last Year <span className="ml-1 opacity-75 font-mono text-[10px]">{batchCounts.last_year}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setBatchFilterPersisted('all')}
+              className={`px-2.5 py-1 text-xs rounded-md transition-all cursor-pointer whitespace-nowrap ${
+                batchFilter === 'all'
+                  ? 'bg-white text-slate-900 shadow-xs font-bold'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              All <span className="ml-1 opacity-75 font-mono text-[10px]">{batchCounts.all}</span>
+            </button>
+          </div>
+
           {/* Tier Toggle: All vs Tier 1 vs Tier 2 */}
           <div className="inline-flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200/80 text-xs font-medium shrink-0">
             <button

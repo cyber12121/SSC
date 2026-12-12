@@ -2,7 +2,7 @@ import { SubjectData, Chapter, Question, RCAClassification, RCATagType } from '.
 import { MockChapterModalData } from '../components/modals/MockChapterErrorsModal';
 import { detectTopic, normalizeTopicTitle } from './topicDetector';
 import { normalizeSubtopic } from './subtopicNormalizer';
-import { classifyTestType, TestScopeFilter } from './testClassifier';
+import { classifyTestType, TestScopeFilter, classifyMockBatch, MockBatchFilter } from './testClassifier';
 import { safeStorage } from './safeStorage';
 import { getDeletedMockIds } from './syncMockReports';
 import { findQuestionRca, getGlobalRcaStore } from './rcaHelper';
@@ -14,6 +14,7 @@ export interface AggregatedMockData {
   clubbedChapters: Record<string, MockChapterModalData[]>;
   mockScopeCounts: Record<string, { all: number; full: number; sectional: number }>;
   overallScopeCounts: { all: number; full: number; sectional: number };
+  mockBatchCounts: { all: number; new: number; last_year: number };
   gkCounts: Record<string, number>;
   subjectRcaData: Record<string, {
     totals: Record<RCATagType | 'unclassified', number>;
@@ -37,6 +38,7 @@ export interface AggregateOptions {
   mockData?: SubjectData;
   bundledQuestions?: any[];
   testScopeFilter?: TestScopeFilter;
+  mockBatchFilter?: MockBatchFilter;
   gkFilter?: string;
   selectedSubject?: string | null;
   deletedQuestionIds?: Set<string>;
@@ -216,6 +218,7 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
     mockData = {},
     bundledQuestions = getCachedBundledQuestionsSync(),
     testScopeFilter = 'all',
+    mockBatchFilter = 'all',
     gkFilter = 'all',
     selectedSubject = null,
     deletedQuestionIds
@@ -237,6 +240,8 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
   const clubbedChapterMaps: Record<string, Record<string, MockChapterModalData>> = {};
 
   const overallScopeCounts = { all: 0, full: 0, sectional: 0 };
+  const mockBatchCounts = { all: 0, new: 0, last_year: 0 };
+  const seenBatchAll = new Set<string>();
   const overallRcaTotals: Record<RCATagType | 'unclassified', number> = {
     C: 0, S: 0, T: 0, G: 0, unclassified: 0
   };
@@ -416,6 +421,19 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
           gkCounts[questionGkSubject] = (gkCounts[questionGkSubject] || 0) + 1;
         }
       }
+    }
+
+    // Track batch counts (New + Tier II vs Last Year) for each unique question
+    const qBatch = classifyMockBatch(q);
+    if (!seenBatchAll.has(dedupKey)) {
+      seenBatchAll.add(dedupKey);
+      mockBatchCounts.all++;
+      mockBatchCounts[qBatch]++;
+    }
+
+    // Apply active batch filter ('new' vs 'last_year' vs 'all')
+    if (mockBatchFilter !== 'all' && qBatch !== mockBatchFilter) {
+      return;
     }
 
     // GK sub-discipline filter check (History, Geography, Polity, Economics, Science, Static GK)
@@ -638,6 +656,7 @@ export function aggregateMockErrors(options: AggregateOptions): AggregatedMockDa
     clubbedChapters,
     mockScopeCounts,
     overallScopeCounts,
+    mockBatchCounts,
     gkCounts,
     subjectRcaData,
     overallRcaTotals,

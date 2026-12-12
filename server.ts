@@ -1255,6 +1255,26 @@ async function startServer() {
     }
   });
 
+  app.get("/api/local-store-export", (_req, res) => {
+    try {
+      const bundle: Record<string, unknown> = { exportedAt: new Date().toISOString() };
+      for (const bucket of ALLOWED_BUCKETS) {
+        const target = path.join(LOCAL_DATA_DIR, `${bucket}.json`);
+        if (fs.existsSync(target)) {
+          try {
+            bundle[bucket] = JSON.parse(fs.readFileSync(target, "utf8"));
+          } catch {}
+        }
+      }
+      const dateStr = new Date().toISOString().slice(0, 10);
+      res.setHeader("Content-Disposition", `attachment; filename="sankalp-backup-${dateStr}.json"`);
+      res.setHeader("Content-Type", "application/json");
+      return res.send(JSON.stringify(bundle, null, 2));
+    } catch (e: any) {
+      return res.status(500).json({ error: e.message });
+    }
+  });
+
   // Fast Aggregated Subject & Question Bank Data
   app.get("/api/subject-data", subjectDataHandler);
 

@@ -45,6 +45,10 @@ interface AttemptState {
   visited?: boolean[]
 }
 
+type SourceRef =
+  | { kind: 'exams'; exams: ExamKey[]; runId: string }
+  | { kind: 'guidely'; subject: string; level: string; runId: string }
+
 interface BankAttemptRecord {
   id: string
   title: string
@@ -58,7 +62,8 @@ interface BankAttemptRecord {
   score: number
   totalTime: number
   state: AttemptState
-  qs: Questions
+  sourceRef?: SourceRef
+  qs?: Questions
 }
 
 const shiftPapers = [
@@ -282,11 +287,17 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
     const activePaper = run.title
       ? { ...paper, id: 'guidely-' + section.toLowerCase(), title: run.title }
       : paper
+    const currentSourceRef: SourceRef | undefined = run.reviewAttempt
+      ? run.reviewAttempt.sourceRef
+      : sourceMode === 'guidely'
+      ? { kind: 'guidely', subject: section, level: guidelyLevel, runId: run.id }
+      : { kind: 'exams', exams: activeKeys, runId: run.id }
     return (
       <Mock
         paper={activePaper}
         qs={run.rows}
         timed={run.reviewAttempt ? run.reviewAttempt.timed : timedMode}
+        sourceRef={currentSourceRef}
         reviewAttempt={run.reviewAttempt}
         onRecordAttempt={saveAttemptToHistory}
         storage={
@@ -300,6 +311,53 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
         close={() => start(null)}
       />
     )
+  }
+
+  async function openReviewAttempt(rec: BankAttemptRecord) {
+    if (rec.qs && rec.qs.length > 0) {
+      start({ rows: rec.qs, id: '/review/' + rec.id, title: rec.title, reviewAttempt: rec })
+      return
+    }
+    const ref = rec.sourceRef
+    if (ref?.kind === 'exams') {
+      const list = examGroups.filter(g => ref.exams.includes(g.key)).flatMap(g => g.papers)
+      const built = buildCombinedPaper('review', rec.title, list).questions as Questions
+      const parts = ref.runId.split('/').filter(Boolean)
+      let rows = built
+      if (parts[0]) rows = rows.filter(q => q.section === parts[0])
+      if (parts[1]) rows = rows.filter(q => q.topic === parts[1])
+      if (parts[2]) rows = rows.filter(q => q.subtopic === parts[2])
+      if (rows.length > 0) {
+        start({ rows, id: '/review/' + rec.id, title: rec.title, reviewAttempt: rec })
+      }
+      return
+    }
+    if (ref?.kind === 'guidely') {
+      let subjectData = guidelyCache[ref.subject]
+      if (!subjectData) {
+        try {
+          const r = await fetch(`/guidely/${ref.subject.toLowerCase()}.json`)
+          if (r.ok) {
+            subjectData = (await r.json()) as GuidelySubjectData
+            setGuidelyCache(prev => ({ ...prev, [ref.subject]: subjectData! }))
+          }
+        } catch {}
+      }
+      if (!subjectData) return
+      let rows: Questions = []
+      if (ref.runId.startsWith('/set/')) {
+        const setId = ref.runId.slice(5)
+        rows = subjectData.sets.find(s => s.id === setId)?.questions || []
+      } else if (ref.runId.startsWith('/topic/')) {
+        const topicName = ref.runId.slice(7)
+        rows = subjectData.sets
+          .filter(s => s.topic === topicName && (ref.level === 'All' || s.level === ref.level))
+          .flatMap(s => s.questions)
+      }
+      if (rows.length > 0) {
+        start({ rows, id: '/review/' + rec.id, title: rec.title, reviewAttempt: rec })
+      }
+    }
   }
 
   function practice(items: Questions, id: string, title?: string) {
@@ -702,14 +760,7 @@ function Library({ owner, close }: { owner: string; close: () => void }) {
                           <div className="flex items-center gap-2 shrink-0">
                             <button
                               type="button"
-                              onClick={() =>
-                                start({
-                                  rows: rec.qs,
-                                  id: '/review/' + rec.id,
-                                  title: rec.title,
-                                  reviewAttempt: rec
-                                })
-                              }
+                              onClick={() => void openReviewAttempt(rec)}
                               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold shadow-2xs"
                             >
                               <BarChart3 size={13} />
@@ -966,6 +1017,7 @@ function Mock({
   qs,
   paper,
   timed = false,
+  sourceRef,
   reviewAttempt,
   onRecordAttempt
 }: {
@@ -974,6 +1026,7 @@ function Mock({
   close: () => void
   qs: Questions
   timed?: boolean
+  sourceRef?: SourceRef
   reviewAttempt?: BankAttemptRecord
   onRecordAttempt?: (record: BankAttemptRecord) => void
 }) {
@@ -1164,6 +1217,7 @@ function Mock({
       }
     }
     if (!reviewAttempt && onRecordAttempt) {
+      const keepInlineQs = !sourceRef || (sourceRef.kind === 'guidely' && qs.length <= 50)
       onRecordAttempt({
         id: 'bank_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
         title: paper.title,
@@ -1177,7 +1231,8 @@ function Mock({
         score,
         totalTime: total,
         state: finalState,
-        qs
+        sourceRef,
+        ...(keepInlineQs ? { qs } : {})
       })
     }
     try {
@@ -1197,6 +1252,41 @@ function Mock({
       submitAttempt(true)
     }
   }, [timed, done, totalAllowed, remaining])
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (paused || modalTab) return
+      const tag = (e.target as HTMLElement | null)?.tagName
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+
+      if (e.key >= '1' && e.key <= '5') {
+        const idx = Number(e.key) - 1
+        if (idx < q.options.length && (!done || retry)) {
+          e.preventDefault()
+          respond(idx)
+        }
+      } else if (e.key === 'ArrowLeft') {
+        if (i > 0) {
+          e.preventDefault()
+          go(i - 1)
+        }
+      } else if (e.key === 'ArrowRight' || e.key === 'Enter') {
+        if (i + 1 < qs.length) {
+          e.preventDefault()
+          go(i + 1)
+        }
+      } else if ((e.key === 'm' || e.key === 'M') && !done) {
+        e.preventDefault()
+        update('marked')
+      } else if (e.key === 's' || e.key === 'S') {
+        e.preventDefault()
+        update('saved')
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [paused, modalTab, i, qs.length, q.options.length, done, retry])
 
   const figures = q.images.map((img, j) => (
     <img key={j} src={img.src} alt={img.alt || 'Question figure'} referrerPolicy="no-referrer" style={{ maxWidth: '100%', margin: '12px auto' }} />

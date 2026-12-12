@@ -3,6 +3,40 @@ import initialMockReports from '../data/mock_reports.json';
 import { safeStorage } from './safeStorage';
 
 export type TestScopeFilter = 'all' | 'full' | 'sectional';
+export type MockBatchFilter = 'new' | 'last_year' | 'all';
+
+// Timestamp cutoff (2026-12-12): newly scanned/imported mocks from today onward are 'new'
+const NEW_MOCK_TIMESTAMP_CUTOFF = 1797000000000;
+
+// Known Tier II mock IDs from bundled mock_reports.json
+const TIER_2_MOCK_IDS = new Set([
+  'mock_1793545350977_f4tko',
+  'mock_1792938094094_mjjid',
+]);
+
+/**
+ * Separates newly scanned / Tier II questions ('new') from last year's SSC CGL pool ('last_year').
+ */
+export function classifyMockBatch(q: any): 'new' | 'last_year' {
+  if (!q) return 'last_year';
+  const explicit = String(q.batch || q.era || '').trim().toLowerCase();
+  if (explicit === 'new') return 'new';
+  if (explicit === 'last_year' || explicit === 'archive') return 'last_year';
+
+  const rawId = String(q.mockId || q.testId || q.test_id || q.mock_id || q.id || '').trim().toLowerCase();
+  if (rawId && TIER_2_MOCK_IDS.has(rawId)) return 'new';
+
+  const tsMatch = rawId.match(/^mock_(\d{12,14})_/);
+  if (tsMatch) {
+    const ts = Number(tsMatch[1]);
+    if (Number.isFinite(ts) && ts >= NEW_MOCK_TIMESTAMP_CUTOFF) return 'new';
+  }
+
+  const title = String(q.testName || q.testTitle || q.mockTitle || q.title || q.chapter_title || '');
+  if (/\btier\s*(?:ii|2)\b|\bmains\b/i.test(title)) return 'new';
+
+  return 'last_year';
+}
 
 // Cache known report title / id -> type mappings
 const reportTypeCache = new Map<string, 'full' | 'sectional'>();

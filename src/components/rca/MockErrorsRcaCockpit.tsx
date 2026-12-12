@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { Question, RCATagType } from '../../types';
 import { MockChapterModalData, ModalFilterType } from '../modals/MockChapterErrorsModal';
-import { TestScopeFilter } from '../../utils/testClassifier';
+import { TestScopeFilter, MockBatchFilter } from '../../utils/testClassifier';
 import { RcaRulesModal } from './RcaRulesModal';
 import { getConsolidatedSubtopicsForQuestions } from '../../utils/subtopicNormalizer';
 import { SILLY_SUB_TYPES, getQuestionSillySubTypes, matchesSillySubFilter } from '../../utils/rcaHelper';
@@ -36,6 +36,9 @@ interface MockErrorsRcaCockpitProps {
   mockTestTypeFilter: TestScopeFilter;
   setMockTestTypeFilter: (filter: TestScopeFilter) => void;
   mockScopeCounts: { all: number; full: number; sectional: number };
+  mockBatchFilter?: MockBatchFilter;
+  setMockBatchFilter?: (filter: MockBatchFilter) => void;
+  mockBatchCounts?: { all: number; new: number; last_year: number };
   mockViewMode: 'chapters' | 'buckets' | 'rca';
   setMockViewMode: (mode: 'chapters' | 'buckets' | 'rca') => void;
   rcaSelectedFilter: 'all' | RCATagType | 'unclassified';
@@ -71,6 +74,9 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
   mockTestTypeFilter,
   setMockTestTypeFilter,
   mockScopeCounts,
+  mockBatchFilter = 'new',
+  setMockBatchFilter,
+  mockBatchCounts,
   mockViewMode,
   setMockViewMode,
   rcaSelectedFilter,
@@ -241,23 +247,67 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
       {/* ========================================================= */}
       <div className="bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-200/90 shadow-xs flex flex-col xl:flex-row items-start xl:items-center justify-between gap-3 sm:gap-4">
         {/* Left Info */}
-        <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
-          <h2 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight">
-            {selectedSubject} Mock Errors
+        <div className="flex flex-wrap items-center gap-2">
+          <h2 className="text-sm font-bold text-slate-900 tracking-tight">
+            {selectedSubject}
           </h2>
-          <span className="bg-slate-100 text-slate-700 text-[11px] font-semibold px-2 py-0.5 rounded-md border border-slate-200/70">
-            {clubbedChapters.length} Topics
-          </span>
-          <span className="text-[11px] text-slate-500 font-medium">
-            {totalMistakes} total mistakes recorded •{' '}
-            <strong className="text-indigo-600 font-semibold">{scopeLabel}</strong>
+          <span className="bg-slate-100 text-slate-700 text-[11px] font-semibold px-2 py-0.5 rounded-md">
+            {totalMistakes} Qs · {clubbedChapters.length} Topics
           </span>
         </div>
 
-        <RcaBackup recovery />
-
         {/* Right Toggle & Launch Buttons */}
         <div className="flex flex-wrap items-center gap-2 w-full xl:w-auto justify-start xl:justify-end">
+          {/* Batch filter segment: New + Tier II vs Last Year */}
+          {setMockBatchFilter && (
+            <div className="bg-slate-100/90 p-0.5 rounded-xl flex items-center text-xs font-medium text-slate-600 border border-slate-200/60">
+              <button
+                type="button"
+                onClick={() => setMockBatchFilter('new')}
+                className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer text-[11px] ${
+                  mockBatchFilter === 'new'
+                    ? 'bg-emerald-600 text-white font-semibold shadow-xs'
+                    : 'hover:text-slate-900'
+                }`}
+              >
+                New + Tier II{' '}
+                {mockBatchCounts && (
+                  <span className={`ml-1 font-normal ${mockBatchFilter === 'new' ? 'text-emerald-100' : 'text-slate-400'}`}>
+                    {mockBatchCounts.new}
+                  </span>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => setMockBatchFilter('last_year')}
+                className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer text-[11px] ${
+                  mockBatchFilter === 'last_year'
+                    ? 'bg-white text-slate-900 font-semibold shadow-xs border border-slate-200/60'
+                    : 'hover:text-slate-900'
+                }`}
+              >
+                Last Year{' '}
+                {mockBatchCounts && (
+                  <span className="ml-1 text-slate-400 font-normal">{mockBatchCounts.last_year}</span>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => setMockBatchFilter('all')}
+                className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer text-[11px] ${
+                  mockBatchFilter === 'all'
+                    ? 'bg-white text-slate-900 font-semibold shadow-xs border border-slate-200/60'
+                    : 'hover:text-slate-900'
+                }`}
+              >
+                All{' '}
+                {mockBatchCounts && (
+                  <span className="ml-1 text-slate-400 font-normal">{mockBatchCounts.all}</span>
+                )}
+              </button>
+            </div>
+          )}
+
           {/* Scope filter segment */}
           <div className="bg-slate-100/90 p-0.5 rounded-xl flex items-center text-xs font-medium text-slate-600 border border-slate-200/60">
             <button
@@ -566,279 +616,111 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
           </article>
         </div>
       ) : (
-        /* RCA MODE: 5 Compact Cards (Concept, Silly, Time Trap, Guesswork, Unclassified) */
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3">
-          {/* Card 1: [C] Concept */}
-          <article
-            onClick={() => setRcaSelectedFilter(rcaSelectedFilter === 'C' ? 'all' : 'C')}
-            className={`bg-white rounded-xl border p-2.5 shadow-xs hover:border-purple-300 transition-all flex flex-col justify-between cursor-pointer ${
-              rcaSelectedFilter === 'C'
-                ? 'border-purple-500 ring-2 ring-purple-500/20 shadow-sm'
-                : 'border-slate-200/90'
-            }`}
-          >
-            <div>
-              <div className="flex items-center justify-between gap-1">
-                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-purple-50 text-purple-700 border border-purple-100">
-                  [C] Concept
+        /* RCA MODE: 5 Minimalist Cards (Concept, Silly, Time Trap, Guesswork, Unclassified) */
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+          {(
+            [
+              {
+                key: 'C' as const,
+                label: '[C] Concept',
+                count: cCount,
+                badge: 'bg-purple-50 text-purple-700 border-purple-100',
+                ring: 'border-purple-500 ring-2 ring-purple-500/15',
+                btn: 'bg-purple-600 hover:bg-purple-700 text-white',
+              },
+              {
+                key: 'S' as const,
+                label: '[S] Silly',
+                count: sCount,
+                badge: 'bg-rose-50 text-rose-700 border-rose-100',
+                ring: 'border-rose-500 ring-2 ring-rose-500/15',
+                btn: 'bg-rose-600 hover:bg-rose-700 text-white',
+              },
+              {
+                key: 'T' as const,
+                label: '[T] Time Trap',
+                count: tCount,
+                badge: 'bg-amber-50 text-amber-700 border-amber-100',
+                ring: 'border-amber-500 ring-2 ring-amber-500/15',
+                btn: 'bg-amber-600 hover:bg-amber-700 text-white',
+              },
+              {
+                key: 'G' as const,
+                label: '[G] Guesswork',
+                count: gCount,
+                badge: 'bg-sky-50 text-sky-700 border-sky-100',
+                ring: 'border-sky-500 ring-2 ring-sky-500/15',
+                btn: 'bg-sky-600 hover:bg-sky-700 text-white',
+              },
+            ] as const
+          ).map(card => (
+            <article
+              key={card.key}
+              onClick={() => setRcaSelectedFilter(rcaSelectedFilter === card.key ? 'all' : card.key)}
+              className={`bg-white rounded-xl border px-3 py-2.5 shadow-2xs hover:border-slate-300 transition-all flex items-center justify-between gap-2 cursor-pointer ${
+                rcaSelectedFilter === card.key ? card.ring : 'border-slate-200/90'
+              }`}
+            >
+              <div className="min-w-0">
+                <span className={`inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold border ${card.badge}`}>
+                  {card.label}
                 </span>
-                <span className="text-base sm:text-lg font-black tracking-tight text-slate-900">{cCount}</span>
+                <div className="text-lg font-black tracking-tight text-slate-900 mt-1 leading-none">
+                  {card.count}
+                </div>
               </div>
-              <p className="mt-1 text-[10px] text-slate-400 truncate leading-tight">
-                Core logic or formula gap
-              </p>
-            </div>
-            <div className="mt-2 pt-1.5 border-t border-slate-100 flex items-center justify-between">
-              <span className="text-[10px] font-semibold text-slate-400">{cCount} Qs</span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  disabled={cCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onAskAiRca('C');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-semibold text-indigo-700 bg-indigo-50/80 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Sparkles className="w-2.5 h-2.5 text-indigo-600" />
-                  AI
-                </button>
-                <button
-                  type="button"
-                  disabled={cCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onStartSubjectRcaQuiz('C');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-bold text-white bg-purple-600 hover:bg-purple-700 px-2 py-0.5 rounded-md transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Play className="w-2 h-2 fill-current" />
-                  Drill
-                </button>
-              </div>
-            </div>
-          </article>
+              <button
+                type="button"
+                disabled={card.count === 0}
+                onClick={e => {
+                  e.stopPropagation();
+                  onStartSubjectRcaQuiz(
+                    card.key,
+                    card.key === 'S' && rcaSelectedFilter === 'S' && sillySubFilter !== 'all'
+                      ? sillySubFilter
+                      : undefined
+                  );
+                }}
+                className={`inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-1 rounded-lg transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shrink-0 ${card.btn}`}
+              >
+                <Play className="w-2.5 h-2.5 fill-current" />
+                <span>Drill</span>
+              </button>
+            </article>
+          ))}
 
-          {/* Card 2: [S] Silly */}
-          <article
-            onClick={() => setRcaSelectedFilter(rcaSelectedFilter === 'S' ? 'all' : 'S')}
-            className={`bg-white rounded-xl border p-2.5 shadow-xs hover:border-rose-300 transition-all flex flex-col justify-between cursor-pointer ${
-              rcaSelectedFilter === 'S'
-                ? 'border-rose-500 ring-2 ring-rose-500/20 shadow-sm'
-                : 'border-slate-200/90'
-            }`}
-          >
-            <div>
-              <div className="flex items-center justify-between gap-1">
-                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-50 text-rose-700 border border-rose-100">
-                  [S] Silly
-                </span>
-                <span className="text-base sm:text-lg font-black tracking-tight text-slate-900">{sCount}</span>
-              </div>
-              <div className="flex items-center justify-between mt-1">
-                <p className="text-[10px] text-slate-400 truncate leading-tight">
-                  Calculation slip, misread or rushed
-                </p>
-              </div>
-            </div>
-            <div className="mt-2 pt-1.5 border-t border-slate-100 flex items-center justify-between">
-              <span className="text-[10px] font-semibold text-slate-400">{sCount} Qs</span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  disabled={sCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onAskAiRca('S', rcaSelectedFilter === 'S' && sillySubFilter !== 'all' ? sillySubFilter : undefined);
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-semibold text-indigo-700 bg-indigo-50/80 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Sparkles className="w-2.5 h-2.5 text-indigo-600" />
-                  AI
-                </button>
-                <button
-                  type="button"
-                  disabled={sCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onStartSubjectRcaQuiz('S', rcaSelectedFilter === 'S' && sillySubFilter !== 'all' ? sillySubFilter : undefined);
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-bold text-white bg-rose-600 hover:bg-rose-700 px-2 py-0.5 rounded-md transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Play className="w-2 h-2 fill-current" />
-                  Drill
-                </button>
-              </div>
-            </div>
-          </article>
-
-          {/* Card 3: [T] Time Trap */}
-          <article
-            onClick={() => setRcaSelectedFilter(rcaSelectedFilter === 'T' ? 'all' : 'T')}
-            className={`bg-white rounded-xl border p-2.5 shadow-xs hover:border-amber-300 transition-all flex flex-col justify-between cursor-pointer ${
-              rcaSelectedFilter === 'T'
-                ? 'border-amber-500 ring-2 ring-amber-500/20 shadow-sm'
-                : 'border-slate-200/90'
-            }`}
-          >
-            <div>
-              <div className="flex items-center justify-between gap-1">
-                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-50 text-amber-700 border border-amber-100">
-                  [T] Time Trap
-                </span>
-                <span className="text-base sm:text-lg font-black tracking-tight text-slate-900">{tCount}</span>
-              </div>
-              <p className="mt-1 text-[10px] text-slate-400 truncate leading-tight">
-                Excessive time (&gt;90s) wasted
-              </p>
-            </div>
-            <div className="mt-2 pt-1.5 border-t border-slate-100 flex items-center justify-between">
-              <span className="text-[10px] font-semibold text-slate-400">{tCount} Qs</span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  disabled={tCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onAskAiRca('T');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-semibold text-indigo-700 bg-indigo-50/80 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Sparkles className="w-2.5 h-2.5 text-indigo-600" />
-                  AI
-                </button>
-                <button
-                  type="button"
-                  disabled={tCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onStartSubjectRcaQuiz('T');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-bold text-white bg-amber-600 hover:bg-amber-700 px-2 py-0.5 rounded-md transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Play className="w-2 h-2 fill-current" />
-                  Drill
-                </button>
-              </div>
-            </div>
-          </article>
-
-          {/* Card 4: [G] Guesswork */}
-          <article
-            onClick={() => setRcaSelectedFilter(rcaSelectedFilter === 'G' ? 'all' : 'G')}
-            className={`bg-white rounded-xl border p-2.5 shadow-xs hover:border-sky-300 transition-all flex flex-col justify-between cursor-pointer ${
-              rcaSelectedFilter === 'G'
-                ? 'border-sky-500 ring-2 ring-sky-500/20 shadow-sm'
-                : 'border-slate-200/90'
-            }`}
-          >
-            <div>
-              <div className="flex items-center justify-between gap-1">
-                <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-sky-50 text-sky-700 border border-sky-100">
-                  [G] Guesswork
-                </span>
-                <span className="text-base sm:text-lg font-black tracking-tight text-slate-900">{gCount}</span>
-              </div>
-              <p className="mt-1 text-[10px] text-slate-400 truncate leading-tight">
-                50-50 elimination failed
-              </p>
-            </div>
-            <div className="mt-2 pt-1.5 border-t border-slate-100 flex items-center justify-between">
-              <span className="text-[10px] font-semibold text-slate-400">{gCount} Qs</span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  disabled={gCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onAskAiRca('G');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-semibold text-indigo-700 bg-indigo-50/80 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Sparkles className="w-2.5 h-2.5 text-indigo-600" />
-                  AI
-                </button>
-                <button
-                  type="button"
-                  disabled={gCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onStartSubjectRcaQuiz('G');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-bold text-white bg-sky-600 hover:bg-sky-700 px-2 py-0.5 rounded-md transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Play className="w-2 h-2 fill-current" />
-                  Drill
-                </button>
-              </div>
-            </div>
-          </article>
-
-          {/* Card 5: Unclassified */}
           <article
             onClick={() => setRcaSelectedFilter(rcaSelectedFilter === 'unclassified' ? 'all' : 'unclassified')}
-            className={`bg-white rounded-xl border p-2.5 shadow-xs hover:border-indigo-300 transition-all flex flex-col justify-between cursor-pointer col-span-2 sm:col-span-1 ${
-              rcaSelectedFilter === 'unclassified'
-                ? 'border-indigo-500 ring-2 ring-indigo-500/20 shadow-sm'
-                : 'border-slate-200/90'
+            className={`bg-white rounded-xl border px-3 py-2.5 shadow-2xs hover:border-slate-300 transition-all flex items-center justify-between gap-2 cursor-pointer col-span-2 sm:col-span-1 ${
+              rcaSelectedFilter === 'unclassified' ? 'border-indigo-500 ring-2 ring-indigo-500/15' : 'border-slate-200/90'
             }`}
           >
-            <div>
-              <div className="flex items-center justify-between gap-1">
-                <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
-                  <span className="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
-                  Unclassified
-                </span>
-                <span className="text-base sm:text-lg font-black tracking-tight text-slate-900">{unclassifiedCount}</span>
-              </div>
-              <div className="mt-1 flex items-center justify-between text-[10px] leading-tight">
-                <span className="text-slate-400 font-medium">{diagnosedPct}% Diagnosed</span>
-                <span className="font-semibold text-indigo-600">
-                  {diagnosedCount}/{totalMistakes}
-                </span>
-              </div>
-              <div className="w-full bg-slate-100 h-1 rounded-full overflow-hidden mt-0.5">
-                <div
-                  className="bg-indigo-600 h-full rounded-full transition-all duration-300"
-                  style={{ width: `${Math.min(100, diagnosedPct)}%` }}
-                />
+            <div className="min-w-0">
+              <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                Unclassified
+              </span>
+              <div className="text-lg font-black tracking-tight text-slate-900 mt-1 leading-none">
+                {unclassifiedCount}
               </div>
             </div>
-            <div className="mt-2 pt-1.5 border-t border-slate-100 flex items-center justify-between">
-              <span className="text-[10px] font-semibold text-slate-400">{unclassifiedCount} Qs</span>
-              <div className="flex items-center gap-1.5">
-                <button
-                  type="button"
-                  disabled={unclassifiedCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    onAskAiRca('unclassified');
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-semibold text-indigo-700 bg-indigo-50/80 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                >
-                  <Sparkles className="w-2.5 h-2.5 text-indigo-600" />
-                  AI
-                </button>
-                <button
-                  type="button"
-                  disabled={unclassifiedCount === 0}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    const unclassifiedQs = subjectRcaData.questionsByTag?.unclassified || [];
-                    if (onOpenQuestionsReview) {
-                      onOpenQuestionsReview(`${selectedSubject} • All Unclassified Mistakes`, unclassifiedQs, selectedSubject);
-                    } else {
-                      onStartSubjectRcaQuiz('unclassified');
-                    }
-                  }}
-                  className="inline-flex items-center gap-1 text-[10px] font-bold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-2 py-0.5 rounded-md border border-indigo-200/70 transition shadow-2xs cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
-                  title={`Review ${unclassifiedCount} unclassified questions`}
-                >
-                  <Eye className="w-2.5 h-2.5" />
-                  Review
-                </button>
-              </div>
-            </div>
+            <button
+              type="button"
+              disabled={unclassifiedCount === 0}
+              onClick={e => {
+                e.stopPropagation();
+                const unclassifiedQs = subjectRcaData.questionsByTag?.unclassified || [];
+                if (onOpenQuestionsReview) {
+                  onOpenQuestionsReview(`${selectedSubject} • All Unclassified Mistakes`, unclassifiedQs, selectedSubject);
+                } else {
+                  onStartSubjectRcaQuiz('unclassified');
+                }
+              }}
+              className="inline-flex items-center gap-1 text-[10px] font-bold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 px-2.5 py-1 rounded-lg border border-indigo-200 transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shrink-0"
+              title={`Review ${unclassifiedCount} unclassified questions`}
+            >
+              <Eye className="w-3 h-3" />
+              <span>Review</span>
+            </button>
           </article>
         </div>
       )}
@@ -909,61 +791,11 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
               >
                 All Topics ({clubbedChapters.length})
               </button>
-              <button
-                type="button"
-                onClick={() => setRcaSelectedFilter('C')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
-                  rcaSelectedFilter === 'C'
-                    ? 'bg-purple-600 text-white border-purple-600 shadow-xs font-bold'
-                    : 'bg-purple-50/70 text-purple-800 border-purple-100 hover:bg-purple-100'
-                }`}
-              >
-                [C] Concept <span className="ml-1 opacity-85 font-mono">{cCount}</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setRcaSelectedFilter('S')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
-                  rcaSelectedFilter === 'S'
-                    ? 'bg-rose-600 text-white border-rose-600 shadow-xs font-bold'
-                    : 'bg-rose-50/70 text-rose-800 border-rose-100 hover:bg-rose-100'
-                }`}
-              >
-                [S] Silly <span className="ml-1 opacity-85 font-mono">{sCount}</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setRcaSelectedFilter('T')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
-                  rcaSelectedFilter === 'T'
-                    ? 'bg-amber-600 text-white border-amber-600 shadow-xs font-bold'
-                    : 'bg-amber-50/70 text-amber-800 border-amber-100 hover:bg-amber-100'
-                }`}
-              >
-                [T] Time Trap <span className="ml-1 opacity-85 font-mono">{tCount}</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setRcaSelectedFilter('G')}
-                className={`px-2.5 py-1 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
-                  rcaSelectedFilter === 'G'
-                    ? 'bg-sky-600 text-white border-sky-600 shadow-xs font-bold'
-                    : 'bg-sky-50/70 text-sky-800 border-sky-100 hover:bg-sky-100'
-                }`}
-              >
-                [G] Guesswork <span className="ml-1 opacity-85 font-mono">{gCount}</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setRcaSelectedFilter('unclassified')}
-                className={`px-2.5 py-1 text-xs font-medium rounded-lg border transition-colors cursor-pointer ${
-                  rcaSelectedFilter === 'unclassified'
-                    ? 'bg-slate-900 text-white border-slate-900 shadow-xs font-bold'
-                    : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
-                }`}
-              >
-                Unclassified <span className="ml-1 font-bold font-mono text-slate-700">{unclassifiedCount}</span>
-              </button>
+              {rcaSelectedFilter !== 'all' && (
+                <span className="text-xs font-semibold text-slate-500 px-1.5">
+                  Filtered by: <strong className="text-slate-800">{rcaSelectedFilter === 'unclassified' ? 'Unclassified' : `[${rcaSelectedFilter}]`}</strong>
+                </span>
+              )}
             </>
           )}
         </div>
@@ -1671,29 +1503,6 @@ export const MockErrorsRcaCockpit: React.FC<MockErrorsRcaCockpitProps> = ({
       {/* ========================================================= */}
       {/* 5. ADVISORY FOOTER STRIP                                  */}
       {/* ========================================================= */}
-      <aside className="bg-indigo-50/60 border border-indigo-100/90 rounded-xl p-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 text-xs text-indigo-900 shadow-xs">
-        <div className="flex items-center gap-2.5">
-          <div className="w-6 h-6 rounded-lg bg-indigo-600/10 text-indigo-700 flex items-center justify-center shrink-0">
-            <Info className="w-3.5 h-3.5" />
-          </div>
-          <p className="leading-relaxed font-medium text-[11px] sm:text-xs">
-            <strong className="font-semibold text-indigo-950">Remediation Tip:</strong>{' '}
-            {isChaptersMode
-              ? 'Drill high-error chapters with timed sets of 25 questions to build pacing endurance.'
-              : 'Untangle marked Concept Gaps with visual explanations before attempting speed-timed drills.'}
-          </p>
-        </div>
-        {!isChaptersMode && (
-          <button
-            type="button"
-            onClick={() => setShowRcaRulesModal(true)}
-            className="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 underline underline-offset-2 shrink-0 cursor-pointer"
-          >
-            Review RCA Rules
-          </button>
-        )}
-      </aside>
-
       {/* Sets Floating Dropdown Menu */}
       {openSetDropdown && (() => {
         const dropdownWidth = 190;

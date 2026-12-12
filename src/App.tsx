@@ -29,7 +29,7 @@ import { purgeBloatedIdbSubjectData, setIdbKey } from './utils/cache';
 import { resolveQuestionSolution, initSolutionResolver } from './utils/solutionResolver';
 import { openAiWithScope } from './utils/aiScopeHelper';
 import { AiFocusedQuestion } from './types/aiScope';
-import { classifyTestType, TestScopeFilter } from './utils/testClassifier';
+import { classifyTestType, TestScopeFilter, MockBatchFilter } from './utils/testClassifier';
 import { MockChapterErrorsModal, MockChapterModalData, ModalFilterType } from './components/modals/MockChapterErrorsModal';
 import { SetPickerModal, SetPickerModalData } from './components/modals/SetPickerModal';
 import { CheatSheetModal } from './components/modals/CheatSheetModal';
@@ -337,6 +337,21 @@ export default function App() {
   const setMockTestTypeFilterPersisted = (filter: 'all' | 'full' | 'sectional') => {
     setMockTestTypeFilter(filter);
     try { safeStorage.setItem('mockTestTypeFilter', filter); } catch { }
+  };
+
+  // Mock Batch Filter: 'new' (New + Tier II) | 'last_year' (Archive) | 'all'
+  const [mockBatchFilter, setMockBatchFilter] = useState<MockBatchFilter>(() => {
+    try {
+      const saved = safeStorage.getItem('mockBatchFilter');
+      return (saved === 'new' || saved === 'last_year' || saved === 'all') ? saved : 'new';
+    } catch {
+      return 'new';
+    }
+  });
+
+  const setMockBatchFilterPersisted = (filter: MockBatchFilter) => {
+    setMockBatchFilter(filter);
+    try { safeStorage.setItem('mockBatchFilter', filter); } catch { }
   };
 
   const [activeMockChapterModal, setActiveMockChapterModal] = useState<MockChapterModalData | null>(null);
@@ -2269,11 +2284,12 @@ export default function App() {
       mockData,
       bundledQuestions: bundledMockQuestions,
       testScopeFilter: mockTestTypeFilter,
+      mockBatchFilter,
       gkFilter: mockGKFilter,
       selectedSubject,
       deletedQuestionIds
     });
-  }, [mockData, bundledMockQuestions, mockTestTypeFilter, mockGKFilter, selectedSubject, rcaVersion, deletedQuestionIds]);
+  }, [mockData, bundledMockQuestions, mockTestTypeFilter, mockBatchFilter, mockGKFilter, selectedSubject, rcaVersion, deletedQuestionIds]);
 
   // Test scope question counts for currently selected subject in Mock Errors
   const mockScopeCounts = useMemo(() => {
@@ -2716,6 +2732,19 @@ export default function App() {
                         <span className="text-[10px] opacity-70">↗</span>
                       </a>
 
+                      {isLocalhost && (
+                        <a
+                          href="/api/local-store-export"
+                          download
+                          onClick={() => setNavMoreOpen(false)}
+                          className="w-full px-3.5 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between"
+                          title="Download all local-data/*.json as one backup file"
+                        >
+                          <span>Backup Local Data</span>
+                          <span className="text-[10px] text-slate-400">.json</span>
+                        </a>
+                      )}
+
                       {deferredPrompt && !isAppInstalled && (
                         <button
                           type="button"
@@ -2811,68 +2840,32 @@ export default function App() {
               >
                 {!selectedSubject ? (
                   <>
-                    {/* Exam Track Switcher Bar: SSC CGL (active) vs Banking Track (Bank Corner) */}
-                    <div className="mb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-white px-4 py-3 shadow-xs">
-                      <div className="flex items-center gap-2.5 flex-wrap">
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-600 text-white text-[11px] font-bold tracking-wide">
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-300" />
-                          Active Track: SSC CGL
-                        </span>
-                        <span className="text-xs text-slate-500 font-medium">
-                          {category === 'chapterBank' ? 'Chapter Bank Practice' : 'Mock Error Revision'} · {quizMode === 'mock' ? 'Timed Mock Mode' : 'Practice Mode'}
-                        </span>
-                      </div>
-                      <div className="flex items-center gap-2.5 flex-wrap">
-                        <span className="text-[11px] font-semibold text-slate-500">Banking Exams (SBI PO Prelims):</span>
-                        <BankCorner owner={user?.uid ?? 'guest'} />
-                      </div>
-                    </div>
-                    <section className="bg-white rounded-2xl border border-slate-200/80 p-5 sm:p-6 shadow-xs relative overflow-hidden mb-5" data-purpose="hero-header">
-                      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600"></div>
-                      <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5">
-                        <div className="space-y-3 max-w-3xl">
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-[11px] font-bold tracking-wider uppercase shadow-xs">
-                              <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
-                              <span>DAILY MINDSET</span>
-                            </div>
-                            {dailyThought.focusTag && (
-                              <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-slate-100 border border-slate-200 text-slate-600 text-[10px] font-bold">
-                                {dailyThought.focusTag}
-                              </span>
-                            )}
-                            <div className="flex items-center gap-1.5 text-xs font-medium text-slate-400 pl-1">
-                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                              <span className="text-slate-500 font-semibold">Focused Mode</span>
-                            </div>
-                            {userResults.length > 0 && (
-                              <span className="text-xs text-slate-400 font-medium hidden sm:inline-block font-mono">
-                                • Last active: {userResults[0].subject}
-                              </span>
-                            )}
-                            <button
-                              type="button"
-                              onClick={() => setDailyThoughtSalt(prev => prev + 1)}
-                              className="ml-auto inline-flex items-center gap-1 text-[11px] font-semibold text-slate-400 hover:text-blue-600 transition-colors cursor-pointer px-1.5 py-0.5 rounded hover:bg-slate-100"
-                              title="Shuffle daily thought"
-                            >
-                              <RotateCcw className="w-3 h-3" />
-                              <span className="hidden sm:inline">New thought</span>
-                            </button>
-                          </div>
-                          <div>
-                            <blockquote className="text-xl sm:text-2xl lg:text-[25px] font-bold tracking-tight text-slate-900 leading-snug">
-                              <span className="text-blue-600 mr-1 font-serif">“</span>{dailyThought.quote}<span className="text-blue-600 ml-1 font-serif">”</span>
-                            </blockquote>
-                            <p className="mt-2 text-xs sm:text-sm font-medium text-slate-500 tracking-wide flex items-center gap-2">
-                              <span className="w-4 h-0.5 bg-blue-600 rounded-full inline-block"></span>
-                              {dailyThought.author}
-                            </p>
-                          </div>
+                    {/* Minimalist Study Hub Header */}
+                    <section className="mb-4 rounded-2xl border border-slate-200/90 bg-white px-4 py-3.5 shadow-2xs flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-600 text-white text-[11px] font-bold">
+                            SSC CGL
+                          </span>
+                          <span className="text-xs font-semibold text-slate-600">
+                            {category === 'chapterBank' ? 'Chapter Bank' : 'Mock Errors'} · {quizMode === 'mock' ? 'Timed Mock' : 'Practice'}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => setDailyThoughtSalt(prev => prev + 1)}
+                            className="inline-flex items-center gap-1 text-[11px] text-slate-400 hover:text-blue-600 transition-colors cursor-pointer"
+                            title="Shuffle daily thought"
+                          >
+                            <RotateCcw className="w-3 h-3" />
+                          </button>
                         </div>
+                        <p className="mt-1 text-xs text-slate-500 truncate max-w-2xl" title={`${dailyThought.quote} — ${dailyThought.author}`}>
+                          “{dailyThought.quote}” <span className="text-slate-400">— {dailyThought.author}</span>
+                        </p>
+                      </div>
 
-                        {/* Category Mode Switcher */}
-                        <div className="flex items-center gap-2.5 shrink-0 self-start">
+                      <div className="flex items-center gap-2 flex-wrap shrink-0">
+                        <div className="inline-flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200/80 text-xs font-semibold">
                           <button
                             type="button"
                             onClick={() => {
@@ -2883,13 +2876,13 @@ export default function App() {
                               setSelectedGKSubTopic('all');
                               setSelectedTopic(null);
                             }}
-                            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-bold tracking-wide transition-all shadow-xs cursor-pointer ${
+                            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                               category === 'chapterBank'
-                                ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
-                                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50 hover:border-slate-300'
+                                ? 'bg-slate-900 text-white font-bold shadow-2xs'
+                                : 'text-slate-600 hover:text-slate-900'
                             }`}
                           >
-                            <ListChecks className="w-4 h-4 text-blue-500" />
+                            <ListChecks className="w-3.5 h-3.5" />
                             <span>Chapter Bank</span>
                           </button>
                           <button
@@ -2902,16 +2895,17 @@ export default function App() {
                               setSelectedGKSubTopic('all');
                               setSelectedTopic(null);
                             }}
-                            className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-bold tracking-wide transition-all shadow-xs cursor-pointer ${
+                            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-all cursor-pointer ${
                               category === 'mockErrors'
-                                ? 'bg-rose-600 text-white border-rose-600 shadow-sm'
-                                : 'bg-rose-50/50 text-rose-700 border-rose-200 hover:bg-rose-100/60'
+                                ? 'bg-rose-600 text-white font-bold shadow-2xs'
+                                : 'text-slate-600 hover:text-rose-700'
                             }`}
                           >
-                            <AlertCircle className="w-4 h-4 text-rose-600" />
+                            <AlertCircle className="w-3.5 h-3.5" />
                             <span>Mock Errors</span>
                           </button>
                         </div>
+                        <BankCorner owner={user?.uid ?? 'guest'} />
                       </div>
                     </section>
 
@@ -3780,8 +3774,8 @@ export default function App() {
                       </div>
                     )}
 
-                    {/* Mock Errors: Controls Bar */}
-                    {category === 'mockErrors' && (currentData[selectedSubject] || []).length > 0 && (
+                    {/* Mock Errors: Controls Bar (only for buckets/silly modes; chapters/rca renders its own compact cockpit header) */}
+                    {category === 'mockErrors' && (mockViewMode === 'buckets' || mockViewMode === 'silly') && (currentData[selectedSubject] || []).length > 0 && (
                       <div className="bg-white rounded-xl border border-slate-200/80 p-3 sm:p-3.5 shadow-xs flex flex-col lg:flex-row lg:items-center justify-between gap-3">
                         <div>
                           <div className="flex items-center gap-2">
@@ -3961,10 +3955,32 @@ export default function App() {
                           <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-slate-50 text-slate-400 mb-2">
                             <AlertCircle className="h-5 w-5" />
                           </div>
-                          <h3 className="text-xs font-bold text-slate-800">No Mock Errors Recorded</h3>
+                          <h3 className="text-xs font-bold text-slate-800">
+                            {mockBatchFilter === 'new' ? `No New + Tier II Errors in ${selectedSubject} Yet` : 'No Mock Errors Recorded'}
+                          </h3>
                           <p className="mt-0.5 text-[11px] text-slate-500 max-w-md">
-                            There are currently no mock error questions for {selectedSubject}. Errors captured from mocks will appear here.
+                            {mockBatchFilter === 'new'
+                              ? `Newly scanned questions and Tier II mocks for ${selectedSubject} will appear here. Last year's questions are safely grouped in Last Year.`
+                              : `There are currently no mock error questions for ${selectedSubject}. Errors captured from mocks will appear here.`}
                           </p>
+                          {mockBatchFilter === 'new' && (
+                            <div className="mt-3 flex items-center gap-2">
+                              <button
+                                type="button"
+                                onClick={() => setMockBatchFilterPersisted('last_year')}
+                                className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-lg border border-slate-200 transition-all cursor-pointer"
+                              >
+                                View Last Year ({aggregatedMockErrorsData.mockBatchCounts.last_year})
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => setMockBatchFilterPersisted('all')}
+                                className="px-3 py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold rounded-lg border border-indigo-200 transition-all cursor-pointer"
+                              >
+                                View All ({aggregatedMockErrorsData.mockBatchCounts.all})
+                              </button>
+                            </div>
+                          )}
                         </div>
                       ) : clubbedMockChapters.length === 0 ? (
                         <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-slate-200 bg-white p-8 text-center shadow-xs">
@@ -4033,6 +4049,9 @@ export default function App() {
                           mockTestTypeFilter={mockTestTypeFilter}
                           setMockTestTypeFilter={setMockTestTypeFilterPersisted}
                           mockScopeCounts={mockScopeCounts}
+                          mockBatchFilter={mockBatchFilter}
+                          setMockBatchFilter={setMockBatchFilterPersisted}
+                          mockBatchCounts={aggregatedMockErrorsData.mockBatchCounts}
                           mockViewMode={mockViewMode}
                           setMockViewMode={setMockViewModePersisted}
                           rcaSelectedFilter={rcaSelectedFilter}
